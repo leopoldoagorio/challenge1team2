@@ -1,0 +1,4411 @@
+microregion_code,microregion,state,crop,year,planted_area_ha,production_t
+25001,Catolé do Rocha,PB,beans,1990,5700,158
+25001,Catolé do Rocha,PB,beans,1991,3900,945
+25001,Catolé do Rocha,PB,beans,1992,2590,728
+25001,Catolé do Rocha,PB,beans,1993,-,-
+25001,Catolé do Rocha,PB,beans,1994,5546,3461
+25001,Catolé do Rocha,PB,beans,1995,4200,2330
+25001,Catolé do Rocha,PB,beans,1996,8143,3178
+25001,Catolé do Rocha,PB,beans,1997,3755,1202
+25001,Catolé do Rocha,PB,beans,1998,1510,440
+25001,Catolé do Rocha,PB,beans,1999,1980,582
+25001,Catolé do Rocha,PB,beans,2000,2290,1747
+25001,Catolé do Rocha,PB,beans,2001,1325,430
+25001,Catolé do Rocha,PB,beans,2002,2670,1665
+25001,Catolé do Rocha,PB,beans,2003,3590,2037
+25001,Catolé do Rocha,PB,beans,2004,3645,1220
+25001,Catolé do Rocha,PB,beans,2005,2105,841
+25001,Catolé do Rocha,PB,beans,2006,4110,2977
+25001,Catolé do Rocha,PB,beans,2007,4690,1701
+25001,Catolé do Rocha,PB,beans,2008,3711,1381
+25001,Catolé do Rocha,PB,beans,2009,4083,1151
+25001,Catolé do Rocha,PB,beans,2010,4140,302
+25001,Catolé do Rocha,PB,beans,2011,2510,970
+25001,Catolé do Rocha,PB,beans,2012,1237,-
+25001,Catolé do Rocha,PB,beans,2013,10,3
+25001,Catolé do Rocha,PB,beans,2014,1762,946
+25001,Catolé do Rocha,PB,beans,2015,1290,114
+25001,Catolé do Rocha,PB,beans,2016,1514,130
+25001,Catolé do Rocha,PB,beans,2017,1942,297
+25001,Catolé do Rocha,PB,beans,2018,2565,1338
+25001,Catolé do Rocha,PB,beans,2019,2108,1002
+25001,Catolé do Rocha,PB,beans,2020,1828,1022
+25001,Catolé do Rocha,PB,beans,2021,1653,718
+25001,Catolé do Rocha,PB,beans,2022,1360,675
+25001,Catolé do Rocha,PB,beans,2023,1480,457
+25001,Catolé do Rocha,PB,beans,2024,1694,868
+25001,Catolé do Rocha,PB,cassava,1990,-,-
+25001,Catolé do Rocha,PB,cassava,1991,-,-
+25001,Catolé do Rocha,PB,cassava,1992,-,-
+25001,Catolé do Rocha,PB,cassava,1993,-,-
+25001,Catolé do Rocha,PB,cassava,1994,-,-
+25001,Catolé do Rocha,PB,cassava,1995,-,-
+25001,Catolé do Rocha,PB,cassava,1996,34,176
+25001,Catolé do Rocha,PB,cassava,1997,27,103
+25001,Catolé do Rocha,PB,cassava,1998,25,0
+25001,Catolé do Rocha,PB,cassava,1999,-,-
+25001,Catolé do Rocha,PB,cassava,2000,-,-
+25001,Catolé do Rocha,PB,cassava,2001,-,-
+25001,Catolé do Rocha,PB,cassava,2002,-,-
+25001,Catolé do Rocha,PB,cassava,2003,-,-
+25001,Catolé do Rocha,PB,cassava,2004,-,-
+25001,Catolé do Rocha,PB,cassava,2005,-,-
+25001,Catolé do Rocha,PB,cassava,2006,-,-
+25001,Catolé do Rocha,PB,cassava,2007,-,-
+25001,Catolé do Rocha,PB,cassava,2008,-,-
+25001,Catolé do Rocha,PB,cassava,2009,-,-
+25001,Catolé do Rocha,PB,cassava,2010,-,-
+25001,Catolé do Rocha,PB,cassava,2011,-,-
+25001,Catolé do Rocha,PB,cassava,2012,-,-
+25001,Catolé do Rocha,PB,cassava,2013,-,-
+25001,Catolé do Rocha,PB,cassava,2014,-,-
+25001,Catolé do Rocha,PB,cassava,2015,-,-
+25001,Catolé do Rocha,PB,cassava,2016,-,-
+25001,Catolé do Rocha,PB,cassava,2017,-,-
+25001,Catolé do Rocha,PB,cassava,2018,-,-
+25001,Catolé do Rocha,PB,cassava,2019,-,-
+25001,Catolé do Rocha,PB,cassava,2020,-,-
+25001,Catolé do Rocha,PB,cassava,2021,-,-
+25001,Catolé do Rocha,PB,cassava,2022,-,-
+25001,Catolé do Rocha,PB,cassava,2023,-,-
+25001,Catolé do Rocha,PB,cassava,2024,-,-
+25001,Catolé do Rocha,PB,maize,1990,3890,97
+25001,Catolé do Rocha,PB,maize,1991,2830,480
+25001,Catolé do Rocha,PB,maize,1992,2260,436
+25001,Catolé do Rocha,PB,maize,1993,-,-
+25001,Catolé do Rocha,PB,maize,1994,3950,3340
+25001,Catolé do Rocha,PB,maize,1995,3300,3115
+25001,Catolé do Rocha,PB,maize,1996,9380,5266
+25001,Catolé do Rocha,PB,maize,1997,4120,1488
+25001,Catolé do Rocha,PB,maize,1998,900,28
+25001,Catolé do Rocha,PB,maize,1999,2570,0
+25001,Catolé do Rocha,PB,maize,2000,2310,2478
+25001,Catolé do Rocha,PB,maize,2001,1620,40
+25001,Catolé do Rocha,PB,maize,2002,2080,2340
+25001,Catolé do Rocha,PB,maize,2003,3400,3405
+25001,Catolé do Rocha,PB,maize,2004,3360,1344
+25001,Catolé do Rocha,PB,maize,2005,1905,101
+25001,Catolé do Rocha,PB,maize,2006,3780,4573
+25001,Catolé do Rocha,PB,maize,2007,4500,1686
+25001,Catolé do Rocha,PB,maize,2008,4030,2106
+25001,Catolé do Rocha,PB,maize,2009,4156,1920
+25001,Catolé do Rocha,PB,maize,2010,4100,962
+25001,Catolé do Rocha,PB,maize,2011,3260,1288
+25001,Catolé do Rocha,PB,maize,2012,1538,-
+25001,Catolé do Rocha,PB,maize,2013,10,6
+25001,Catolé do Rocha,PB,maize,2014,2088,1450
+25001,Catolé do Rocha,PB,maize,2015,1930,65
+25001,Catolé do Rocha,PB,maize,2016,1810,113
+25001,Catolé do Rocha,PB,maize,2017,2569,417
+25001,Catolé do Rocha,PB,maize,2018,3386,2616
+25001,Catolé do Rocha,PB,maize,2019,2737,2269
+25001,Catolé do Rocha,PB,maize,2020,2864,2819
+25001,Catolé do Rocha,PB,maize,2021,2513,1621
+25001,Catolé do Rocha,PB,maize,2022,2188,1984
+25001,Catolé do Rocha,PB,maize,2023,2350,1256
+25001,Catolé do Rocha,PB,maize,2024,2611,2365
+25002,Cajazeiras,PB,beans,1990,14795,4
+25002,Cajazeiras,PB,beans,1991,16844,5053
+25002,Cajazeiras,PB,beans,1992,14099,1029
+25002,Cajazeiras,PB,beans,1993,-,-
+25002,Cajazeiras,PB,beans,1994,13487,7118
+25002,Cajazeiras,PB,beans,1995,11432,3992
+25002,Cajazeiras,PB,beans,1996,11540,3467
+25002,Cajazeiras,PB,beans,1997,12698,3863
+25002,Cajazeiras,PB,beans,1998,8850,147
+25002,Cajazeiras,PB,beans,1999,10423,2420
+25002,Cajazeiras,PB,beans,2000,10376,5387
+25002,Cajazeiras,PB,beans,2001,10235,296
+25002,Cajazeiras,PB,beans,2002,11138,4909
+25002,Cajazeiras,PB,beans,2003,9015,4033
+25002,Cajazeiras,PB,beans,2004,8356,1742
+25002,Cajazeiras,PB,beans,2005,6746,975
+25002,Cajazeiras,PB,beans,2006,7759,3878
+25002,Cajazeiras,PB,beans,2007,4599,439
+25002,Cajazeiras,PB,beans,2008,7498,1576
+25002,Cajazeiras,PB,beans,2009,7150,1406
+25002,Cajazeiras,PB,beans,2010,4880,57
+25002,Cajazeiras,PB,beans,2011,7726,2406
+25002,Cajazeiras,PB,beans,2012,4512,17
+25002,Cajazeiras,PB,beans,2013,3596,193
+25002,Cajazeiras,PB,beans,2014,4251,681
+25002,Cajazeiras,PB,beans,2015,3858,191
+25002,Cajazeiras,PB,beans,2016,3706,362
+25002,Cajazeiras,PB,beans,2017,3983,630
+25002,Cajazeiras,PB,beans,2018,4355,1835
+25002,Cajazeiras,PB,beans,2019,3725,1036
+25002,Cajazeiras,PB,beans,2020,3962,1574
+25002,Cajazeiras,PB,beans,2021,3728,1796
+25002,Cajazeiras,PB,beans,2022,4198,1622
+25002,Cajazeiras,PB,beans,2023,4032,1009
+25002,Cajazeiras,PB,beans,2024,3942,1126
+25002,Cajazeiras,PB,cassava,1990,732,2958
+25002,Cajazeiras,PB,cassava,1991,751,5939
+25002,Cajazeiras,PB,cassava,1992,340,2576
+25002,Cajazeiras,PB,cassava,1993,171,569
+25002,Cajazeiras,PB,cassava,1994,94,651
+25002,Cajazeiras,PB,cassava,1995,115,980
+25002,Cajazeiras,PB,cassava,1996,143,800
+25002,Cajazeiras,PB,cassava,1997,269,746
+25002,Cajazeiras,PB,cassava,1998,72,260
+25002,Cajazeiras,PB,cassava,1999,53,312
+25002,Cajazeiras,PB,cassava,2000,61,379
+25002,Cajazeiras,PB,cassava,2001,55,106
+25002,Cajazeiras,PB,cassava,2002,60,411
+25002,Cajazeiras,PB,cassava,2003,75,588
+25002,Cajazeiras,PB,cassava,2004,63,499
+25002,Cajazeiras,PB,cassava,2005,48,362
+25002,Cajazeiras,PB,cassava,2006,81,684
+25002,Cajazeiras,PB,cassava,2007,81,690
+25002,Cajazeiras,PB,cassava,2008,81,695
+25002,Cajazeiras,PB,cassava,2009,98,895
+25002,Cajazeiras,PB,cassava,2010,33,305
+25002,Cajazeiras,PB,cassava,2011,80,775
+25002,Cajazeiras,PB,cassava,2012,65,469
+25002,Cajazeiras,PB,cassava,2013,58,133
+25002,Cajazeiras,PB,cassava,2014,20,180
+25002,Cajazeiras,PB,cassava,2015,30,124
+25002,Cajazeiras,PB,cassava,2016,23,186
+25002,Cajazeiras,PB,cassava,2017,2,30
+25002,Cajazeiras,PB,cassava,2018,17,146
+25002,Cajazeiras,PB,cassava,2019,21,155
+25002,Cajazeiras,PB,cassava,2020,17,139
+25002,Cajazeiras,PB,cassava,2021,22,220
+25002,Cajazeiras,PB,cassava,2022,20,180
+25002,Cajazeiras,PB,cassava,2023,20,160
+25002,Cajazeiras,PB,cassava,2024,50,470
+25002,Cajazeiras,PB,maize,1990,14348,0
+25002,Cajazeiras,PB,maize,1991,18509,9592
+25002,Cajazeiras,PB,maize,1992,18156,4537
+25002,Cajazeiras,PB,maize,1993,-,-
+25002,Cajazeiras,PB,maize,1994,13687,12441
+25002,Cajazeiras,PB,maize,1995,12202,11360
+25002,Cajazeiras,PB,maize,1996,14539,12093
+25002,Cajazeiras,PB,maize,1997,14443,8108
+25002,Cajazeiras,PB,maize,1998,9445,46
+25002,Cajazeiras,PB,maize,1999,11748,3025
+25002,Cajazeiras,PB,maize,2000,12376,12028
+25002,Cajazeiras,PB,maize,2001,12264,456
+25002,Cajazeiras,PB,maize,2002,12968,12033
+25002,Cajazeiras,PB,maize,2003,13660,11258
+25002,Cajazeiras,PB,maize,2004,13153,5170
+25002,Cajazeiras,PB,maize,2005,9836,2192
+25002,Cajazeiras,PB,maize,2006,10903,10681
+25002,Cajazeiras,PB,maize,2007,5710,756
+25002,Cajazeiras,PB,maize,2008,8610,3973
+25002,Cajazeiras,PB,maize,2009,9125,4842
+25002,Cajazeiras,PB,maize,2010,3653,16
+25002,Cajazeiras,PB,maize,2011,9986,4895
+25002,Cajazeiras,PB,maize,2012,6664,-
+25002,Cajazeiras,PB,maize,2013,3625,128
+25002,Cajazeiras,PB,maize,2014,4988,999
+25002,Cajazeiras,PB,maize,2015,4702,241
+25002,Cajazeiras,PB,maize,2016,4804,886
+25002,Cajazeiras,PB,maize,2017,5667,962
+25002,Cajazeiras,PB,maize,2018,6354,4381
+25002,Cajazeiras,PB,maize,2019,5399,3192
+25002,Cajazeiras,PB,maize,2020,6571,7125
+25002,Cajazeiras,PB,maize,2021,7334,7226
+25002,Cajazeiras,PB,maize,2022,10180,8326
+25002,Cajazeiras,PB,maize,2023,11096,6520
+25002,Cajazeiras,PB,maize,2024,10926,5275
+25003,Sousa,PB,beans,1990,17097,76
+25003,Sousa,PB,beans,1991,18183,6045
+25003,Sousa,PB,beans,1992,18111,611
+25003,Sousa,PB,beans,1993,12,12
+25003,Sousa,PB,beans,1994,9727,5041
+25003,Sousa,PB,beans,1995,6305,2765
+25003,Sousa,PB,beans,1996,7486,2979
+25003,Sousa,PB,beans,1997,6221,2251
+25003,Sousa,PB,beans,1998,4456,327
+25003,Sousa,PB,beans,1999,4810,915
+25003,Sousa,PB,beans,2000,5379,3512
+25003,Sousa,PB,beans,2001,4286,574
+25003,Sousa,PB,beans,2002,5298,2980
+25003,Sousa,PB,beans,2003,6495,3375
+25003,Sousa,PB,beans,2004,6220,2172
+25003,Sousa,PB,beans,2005,4071,1155
+25003,Sousa,PB,beans,2006,5691,3731
+25003,Sousa,PB,beans,2007,4915,1504
+25003,Sousa,PB,beans,2008,7703,1868
+25003,Sousa,PB,beans,2009,5480,1696
+25003,Sousa,PB,beans,2010,4095,342
+25003,Sousa,PB,beans,2011,5121,2401
+25003,Sousa,PB,beans,2012,2481,13
+25003,Sousa,PB,beans,2013,1824,185
+25003,Sousa,PB,beans,2014,3262,663
+25003,Sousa,PB,beans,2015,2606,129
+25003,Sousa,PB,beans,2016,2792,311
+25003,Sousa,PB,beans,2017,3402,514
+25003,Sousa,PB,beans,2018,3394,1753
+25003,Sousa,PB,beans,2019,3254,1532
+25003,Sousa,PB,beans,2020,2491,1591
+25003,Sousa,PB,beans,2021,2497,1288
+25003,Sousa,PB,beans,2022,2438,965
+25003,Sousa,PB,beans,2023,2691,956
+25003,Sousa,PB,beans,2024,2984,1340
+25003,Sousa,PB,cassava,1990,34,204
+25003,Sousa,PB,cassava,1991,34,272
+25003,Sousa,PB,cassava,1992,34,272
+25003,Sousa,PB,cassava,1993,4,18
+25003,Sousa,PB,cassava,1994,4,32
+25003,Sousa,PB,cassava,1995,4,32
+25003,Sousa,PB,cassava,1996,27,143
+25003,Sousa,PB,cassava,1997,12,59
+25003,Sousa,PB,cassava,1998,10,20
+25003,Sousa,PB,cassava,1999,-,-
+25003,Sousa,PB,cassava,2000,-,-
+25003,Sousa,PB,cassava,2001,-,-
+25003,Sousa,PB,cassava,2002,-,-
+25003,Sousa,PB,cassava,2003,-,-
+25003,Sousa,PB,cassava,2004,-,-
+25003,Sousa,PB,cassava,2005,-,-
+25003,Sousa,PB,cassava,2006,10,100
+25003,Sousa,PB,cassava,2007,10,100
+25003,Sousa,PB,cassava,2008,52,416
+25003,Sousa,PB,cassava,2009,62,496
+25003,Sousa,PB,cassava,2010,31,310
+25003,Sousa,PB,cassava,2011,20,180
+25003,Sousa,PB,cassava,2012,-,-
+25003,Sousa,PB,cassava,2013,-,-
+25003,Sousa,PB,cassava,2014,20,100
+25003,Sousa,PB,cassava,2015,20,120
+25003,Sousa,PB,cassava,2016,3,27
+25003,Sousa,PB,cassava,2017,2,17
+25003,Sousa,PB,cassava,2018,20,180
+25003,Sousa,PB,cassava,2019,9,72
+25003,Sousa,PB,cassava,2020,6,48
+25003,Sousa,PB,cassava,2021,-,-
+25003,Sousa,PB,cassava,2022,-,-
+25003,Sousa,PB,cassava,2023,-,-
+25003,Sousa,PB,cassava,2024,2,20
+25003,Sousa,PB,maize,1990,18032,172
+25003,Sousa,PB,maize,1991,17315,8975
+25003,Sousa,PB,maize,1992,18378,3401
+25003,Sousa,PB,maize,1993,49,47
+25003,Sousa,PB,maize,1994,8715,7878
+25003,Sousa,PB,maize,1995,6112,5009
+25003,Sousa,PB,maize,1996,10494,8571
+25003,Sousa,PB,maize,1997,8551,4040
+25003,Sousa,PB,maize,1998,5568,360
+25003,Sousa,PB,maize,1999,5694,893
+25003,Sousa,PB,maize,2000,5966,5495
+25003,Sousa,PB,maize,2001,5170,229
+25003,Sousa,PB,maize,2002,5898,6136
+25003,Sousa,PB,maize,2003,7915,6534
+25003,Sousa,PB,maize,2004,8580,4067
+25003,Sousa,PB,maize,2005,5800,1088
+25003,Sousa,PB,maize,2006,7780,7854
+25003,Sousa,PB,maize,2007,6120,1252
+25003,Sousa,PB,maize,2008,8910,2528
+25003,Sousa,PB,maize,2009,6595,3026
+25003,Sousa,PB,maize,2010,4247,810
+25003,Sousa,PB,maize,2011,6913,5735
+25003,Sousa,PB,maize,2012,4584,1024
+25003,Sousa,PB,maize,2013,1820,159
+25003,Sousa,PB,maize,2014,4402,1388
+25003,Sousa,PB,maize,2015,3408,997
+25003,Sousa,PB,maize,2016,3493,544
+25003,Sousa,PB,maize,2017,4528,717
+25003,Sousa,PB,maize,2018,4347,3661
+25003,Sousa,PB,maize,2019,4122,3129
+25003,Sousa,PB,maize,2020,3351,4036
+25003,Sousa,PB,maize,2021,3753,3681
+25003,Sousa,PB,maize,2022,3594,3225
+25003,Sousa,PB,maize,2023,3786,3652
+25003,Sousa,PB,maize,2024,4304,4935
+25004,Patos,PB,beans,1990,7490,79
+25004,Patos,PB,beans,1991,5210,1323
+25004,Patos,PB,beans,1992,5989,479
+25004,Patos,PB,beans,1993,-,-
+25004,Patos,PB,beans,1994,4978,1669
+25004,Patos,PB,beans,1995,4159,1392
+25004,Patos,PB,beans,1996,3805,915
+25004,Patos,PB,beans,1997,3658,967
+25004,Patos,PB,beans,1998,1517,9
+25004,Patos,PB,beans,1999,935,48
+25004,Patos,PB,beans,2000,1918,680
+25004,Patos,PB,beans,2001,1280,27
+25004,Patos,PB,beans,2002,2424,1062
+25004,Patos,PB,beans,2003,2190,952
+25004,Patos,PB,beans,2004,2118,428
+25004,Patos,PB,beans,2005,1426,211
+25004,Patos,PB,beans,2006,2390,1370
+25004,Patos,PB,beans,2007,2475,548
+25004,Patos,PB,beans,2008,2391,611
+25004,Patos,PB,beans,2009,2518,419
+25004,Patos,PB,beans,2010,1270,121
+25004,Patos,PB,beans,2011,2875,700
+25004,Patos,PB,beans,2012,417,10
+25004,Patos,PB,beans,2013,70,14
+25004,Patos,PB,beans,2014,2440,714
+25004,Patos,PB,beans,2015,1885,89
+25004,Patos,PB,beans,2016,2127,211
+25004,Patos,PB,beans,2017,1967,206
+25004,Patos,PB,beans,2018,1992,756
+25004,Patos,PB,beans,2019,2120,863
+25004,Patos,PB,beans,2020,2219,862
+25004,Patos,PB,beans,2021,1968,876
+25004,Patos,PB,beans,2022,2119,869
+25004,Patos,PB,beans,2023,2700,276
+25004,Patos,PB,beans,2024,2896,670
+25004,Patos,PB,cassava,1990,20,3
+25004,Patos,PB,cassava,1991,20,120
+25004,Patos,PB,cassava,1992,20,120
+25004,Patos,PB,cassava,1993,-,-
+25004,Patos,PB,cassava,1994,10,60
+25004,Patos,PB,cassava,1995,10,60
+25004,Patos,PB,cassava,1996,12,80
+25004,Patos,PB,cassava,1997,12,8
+25004,Patos,PB,cassava,1998,12,0
+25004,Patos,PB,cassava,1999,6,36
+25004,Patos,PB,cassava,2000,6,36
+25004,Patos,PB,cassava,2001,6,30
+25004,Patos,PB,cassava,2002,6,60
+25004,Patos,PB,cassava,2003,6,59
+25004,Patos,PB,cassava,2004,6,57
+25004,Patos,PB,cassava,2005,6,57
+25004,Patos,PB,cassava,2006,6,57
+25004,Patos,PB,cassava,2007,6,57
+25004,Patos,PB,cassava,2008,6,57
+25004,Patos,PB,cassava,2009,6,57
+25004,Patos,PB,cassava,2010,6,36
+25004,Patos,PB,cassava,2011,10,100
+25004,Patos,PB,cassava,2012,-,-
+25004,Patos,PB,cassava,2013,-,-
+25004,Patos,PB,cassava,2014,-,-
+25004,Patos,PB,cassava,2015,-,-
+25004,Patos,PB,cassava,2016,2,30
+25004,Patos,PB,cassava,2017,8,72
+25004,Patos,PB,cassava,2018,9,81
+25004,Patos,PB,cassava,2019,9,75
+25004,Patos,PB,cassava,2020,12,96
+25004,Patos,PB,cassava,2021,13,103
+25004,Patos,PB,cassava,2022,21,163
+25004,Patos,PB,cassava,2023,27,221
+25004,Patos,PB,cassava,2024,23,187
+25004,Patos,PB,maize,1990,7705,116
+25004,Patos,PB,maize,1991,5420,2028
+25004,Patos,PB,maize,1992,6244,671
+25004,Patos,PB,maize,1993,-,-
+25004,Patos,PB,maize,1994,5860,4341
+25004,Patos,PB,maize,1995,4899,3145
+25004,Patos,PB,maize,1996,5376,3571
+25004,Patos,PB,maize,1997,4954,3181
+25004,Patos,PB,maize,1998,2113,6
+25004,Patos,PB,maize,1999,2445,50
+25004,Patos,PB,maize,2000,3466,1644
+25004,Patos,PB,maize,2001,1698,45
+25004,Patos,PB,maize,2002,3202,2529
+25004,Patos,PB,maize,2003,3360,2634
+25004,Patos,PB,maize,2004,3504,816
+25004,Patos,PB,maize,2005,1908,250
+25004,Patos,PB,maize,2006,3660,3830
+25004,Patos,PB,maize,2007,3745,674
+25004,Patos,PB,maize,2008,2825,969
+25004,Patos,PB,maize,2009,3664,1618
+25004,Patos,PB,maize,2010,1760,118
+25004,Patos,PB,maize,2011,3315,1221
+25004,Patos,PB,maize,2012,1890,-
+25004,Patos,PB,maize,2013,90,-
+25004,Patos,PB,maize,2014,2460,752
+25004,Patos,PB,maize,2015,1885,57
+25004,Patos,PB,maize,2016,2160,270
+25004,Patos,PB,maize,2017,2335,331
+25004,Patos,PB,maize,2018,2020,1530
+25004,Patos,PB,maize,2019,2590,1788
+25004,Patos,PB,maize,2020,3199,2443
+25004,Patos,PB,maize,2021,2669,2176
+25004,Patos,PB,maize,2022,2568,1937
+25004,Patos,PB,maize,2023,3980,491
+25004,Patos,PB,maize,2024,3116,1166
+25005,Piancó,PB,beans,1990,10009,318
+25005,Piancó,PB,beans,1991,8001,2515
+25005,Piancó,PB,beans,1992,8465,393
+25005,Piancó,PB,beans,1993,-,-
+25005,Piancó,PB,beans,1994,8797,3432
+25005,Piancó,PB,beans,1995,7664,1303
+25005,Piancó,PB,beans,1996,7622,1462
+25005,Piancó,PB,beans,1997,7337,1243
+25005,Piancó,PB,beans,1998,6126,48
+25005,Piancó,PB,beans,1999,6048,69
+25005,Piancó,PB,beans,2000,7676,1956
+25005,Piancó,PB,beans,2001,7713,22
+25005,Piancó,PB,beans,2002,8407,2013
+25005,Piancó,PB,beans,2003,10133,2774
+25005,Piancó,PB,beans,2004,10152,1352
+25005,Piancó,PB,beans,2005,7940,1102
+25005,Piancó,PB,beans,2006,10691,4208
+25005,Piancó,PB,beans,2007,9637,874
+25005,Piancó,PB,beans,2008,9808,2427
+25005,Piancó,PB,beans,2009,9977,1408
+25005,Piancó,PB,beans,2010,4330,190
+25005,Piancó,PB,beans,2011,5168,1005
+25005,Piancó,PB,beans,2012,2388,2
+25005,Piancó,PB,beans,2013,620,16
+25005,Piancó,PB,beans,2014,2992,572
+25005,Piancó,PB,beans,2015,2550,153
+25005,Piancó,PB,beans,2016,1560,95
+25005,Piancó,PB,beans,2017,2120,190
+25005,Piancó,PB,beans,2018,2660,865
+25005,Piancó,PB,beans,2019,3120,743
+25005,Piancó,PB,beans,2020,3120,1135
+25005,Piancó,PB,beans,2021,2140,739
+25005,Piancó,PB,beans,2022,2456,849
+25005,Piancó,PB,beans,2023,2385,177
+25005,Piancó,PB,beans,2024,3235,628
+25005,Piancó,PB,cassava,1990,-,-
+25005,Piancó,PB,cassava,1991,-,-
+25005,Piancó,PB,cassava,1992,-,-
+25005,Piancó,PB,cassava,1993,-,-
+25005,Piancó,PB,cassava,1994,-,-
+25005,Piancó,PB,cassava,1995,-,-
+25005,Piancó,PB,cassava,1996,53,113
+25005,Piancó,PB,cassava,1997,50,119
+25005,Piancó,PB,cassava,1998,35,45
+25005,Piancó,PB,cassava,1999,15,65
+25005,Piancó,PB,cassava,2000,15,75
+25005,Piancó,PB,cassava,2001,10,48
+25005,Piancó,PB,cassava,2002,8,64
+25005,Piancó,PB,cassava,2003,5,40
+25005,Piancó,PB,cassava,2004,5,42
+25005,Piancó,PB,cassava,2005,5,35
+25005,Piancó,PB,cassava,2006,5,40
+25005,Piancó,PB,cassava,2007,5,40
+25005,Piancó,PB,cassava,2008,5,40
+25005,Piancó,PB,cassava,2009,5,40
+25005,Piancó,PB,cassava,2010,5,50
+25005,Piancó,PB,cassava,2011,6,54
+25005,Piancó,PB,cassava,2012,6,37
+25005,Piancó,PB,cassava,2013,6,42
+25005,Piancó,PB,cassava,2014,-,-
+25005,Piancó,PB,cassava,2015,-,-
+25005,Piancó,PB,cassava,2016,2,30
+25005,Piancó,PB,cassava,2017,1,8
+25005,Piancó,PB,cassava,2018,-,-
+25005,Piancó,PB,cassava,2019,-,-
+25005,Piancó,PB,cassava,2020,-,-
+25005,Piancó,PB,cassava,2021,-,-
+25005,Piancó,PB,cassava,2022,2,16
+25005,Piancó,PB,cassava,2023,2,16
+25005,Piancó,PB,cassava,2024,2,16
+25005,Piancó,PB,maize,1990,11150,713
+25005,Piancó,PB,maize,1991,8813,5925
+25005,Piancó,PB,maize,1992,9670,2802
+25005,Piancó,PB,maize,1993,-,-
+25005,Piancó,PB,maize,1994,9231,8918
+25005,Piancó,PB,maize,1995,8434,4456
+25005,Piancó,PB,maize,1996,9826,7057
+25005,Piancó,PB,maize,1997,8808,3017
+25005,Piancó,PB,maize,1998,7089,27
+25005,Piancó,PB,maize,1999,6993,193
+25005,Piancó,PB,maize,2000,8516,8505
+25005,Piancó,PB,maize,2001,8418,82
+25005,Piancó,PB,maize,2002,9753,8307
+25005,Piancó,PB,maize,2003,11071,9720
+25005,Piancó,PB,maize,2004,11559,4736
+25005,Piancó,PB,maize,2005,8422,1987
+25005,Piancó,PB,maize,2006,11566,11747
+25005,Piancó,PB,maize,2007,10785,2185
+25005,Piancó,PB,maize,2008,10600,7178
+25005,Piancó,PB,maize,2009,10516,6036
+25005,Piancó,PB,maize,2010,4950,303
+25005,Piancó,PB,maize,2011,6130,2447
+25005,Piancó,PB,maize,2012,3490,-
+25005,Piancó,PB,maize,2013,850,29
+25005,Piancó,PB,maize,2014,3585,859
+25005,Piancó,PB,maize,2015,3130,189
+25005,Piancó,PB,maize,2016,2270,243
+25005,Piancó,PB,maize,2017,2800,510
+25005,Piancó,PB,maize,2018,3380,2238
+25005,Piancó,PB,maize,2019,4040,2258
+25005,Piancó,PB,maize,2020,4350,3627
+25005,Piancó,PB,maize,2021,3120,2689
+25005,Piancó,PB,maize,2022,3359,3097
+25005,Piancó,PB,maize,2023,3191,535
+25005,Piancó,PB,maize,2024,5090,2564
+25006,Itaporanga,PB,beans,1990,10873,381
+25006,Itaporanga,PB,beans,1991,10873,3261
+25006,Itaporanga,PB,beans,1992,12031,1167
+25006,Itaporanga,PB,beans,1993,-,-
+25006,Itaporanga,PB,beans,1994,14804,4765
+25006,Itaporanga,PB,beans,1995,17458,4577
+25006,Itaporanga,PB,beans,1996,16029,3421
+25006,Itaporanga,PB,beans,1997,18322,3665
+25006,Itaporanga,PB,beans,1998,15691,132
+25006,Itaporanga,PB,beans,1999,14687,350
+25006,Itaporanga,PB,beans,2000,19842,4800
+25006,Itaporanga,PB,beans,2001,19775,191
+25006,Itaporanga,PB,beans,2002,21757,3971
+25006,Itaporanga,PB,beans,2003,23389,6009
+25006,Itaporanga,PB,beans,2004,25355,2918
+25006,Itaporanga,PB,beans,2005,19092,2649
+25006,Itaporanga,PB,beans,2006,24185,8713
+25006,Itaporanga,PB,beans,2007,21142,1296
+25006,Itaporanga,PB,beans,2008,23752,6914
+25006,Itaporanga,PB,beans,2009,23265,3119
+25006,Itaporanga,PB,beans,2010,10760,360
+25006,Itaporanga,PB,beans,2011,14572,3255
+25006,Itaporanga,PB,beans,2012,9075,17
+25006,Itaporanga,PB,beans,2013,2425,31
+25006,Itaporanga,PB,beans,2014,3030,689
+25006,Itaporanga,PB,beans,2015,2480,149
+25006,Itaporanga,PB,beans,2016,3104,217
+25006,Itaporanga,PB,beans,2017,3870,281
+25006,Itaporanga,PB,beans,2018,4530,1432
+25006,Itaporanga,PB,beans,2019,4650,833
+25006,Itaporanga,PB,beans,2020,4465,1297
+25006,Itaporanga,PB,beans,2021,3640,1317
+25006,Itaporanga,PB,beans,2022,2835,1265
+25006,Itaporanga,PB,beans,2023,2440,275
+25006,Itaporanga,PB,beans,2024,3240,351
+25006,Itaporanga,PB,cassava,1990,156,1009
+25006,Itaporanga,PB,cassava,1991,156,957
+25006,Itaporanga,PB,cassava,1992,156,936
+25006,Itaporanga,PB,cassava,1993,156,468
+25006,Itaporanga,PB,cassava,1994,120,600
+25006,Itaporanga,PB,cassava,1995,128,1024
+25006,Itaporanga,PB,cassava,1996,137,288
+25006,Itaporanga,PB,cassava,1997,132,342
+25006,Itaporanga,PB,cassava,1998,116,581
+25006,Itaporanga,PB,cassava,1999,109,557
+25006,Itaporanga,PB,cassava,2000,114,639
+25006,Itaporanga,PB,cassava,2001,88,435
+25006,Itaporanga,PB,cassava,2002,91,732
+25006,Itaporanga,PB,cassava,2003,77,612
+25006,Itaporanga,PB,cassava,2004,57,448
+25006,Itaporanga,PB,cassava,2005,44,355
+25006,Itaporanga,PB,cassava,2006,46,378
+25006,Itaporanga,PB,cassava,2007,46,378
+25006,Itaporanga,PB,cassava,2008,46,438
+25006,Itaporanga,PB,cassava,2009,49,465
+25006,Itaporanga,PB,cassava,2010,49,579
+25006,Itaporanga,PB,cassava,2011,68,665
+25006,Itaporanga,PB,cassava,2012,43,270
+25006,Itaporanga,PB,cassava,2013,23,131
+25006,Itaporanga,PB,cassava,2014,30,240
+25006,Itaporanga,PB,cassava,2015,21,168
+25006,Itaporanga,PB,cassava,2016,20,160
+25006,Itaporanga,PB,cassava,2017,15,150
+25006,Itaporanga,PB,cassava,2018,10,80
+25006,Itaporanga,PB,cassava,2019,10,80
+25006,Itaporanga,PB,cassava,2020,10,80
+25006,Itaporanga,PB,cassava,2021,10,80
+25006,Itaporanga,PB,cassava,2022,10,80
+25006,Itaporanga,PB,cassava,2023,8,80
+25006,Itaporanga,PB,cassava,2024,8,69
+25006,Itaporanga,PB,maize,1990,13251,987
+25006,Itaporanga,PB,maize,1991,13251,9274
+25006,Itaporanga,PB,maize,1992,13160,5530
+25006,Itaporanga,PB,maize,1993,-,-
+25006,Itaporanga,PB,maize,1994,15473,17230
+25006,Itaporanga,PB,maize,1995,17628,10489
+25006,Itaporanga,PB,maize,1996,18811,13950
+25006,Itaporanga,PB,maize,1997,18991,9230
+25006,Itaporanga,PB,maize,1998,16225,42
+25006,Itaporanga,PB,maize,1999,15282,870
+25006,Itaporanga,PB,maize,2000,20171,22716
+25006,Itaporanga,PB,maize,2001,20026,189
+25006,Itaporanga,PB,maize,2002,21586,14880
+25006,Itaporanga,PB,maize,2003,23317,20462
+25006,Itaporanga,PB,maize,2004,25498,9480
+25006,Itaporanga,PB,maize,2005,19214,4744
+25006,Itaporanga,PB,maize,2006,24356,24324
+25006,Itaporanga,PB,maize,2007,21615,2377
+25006,Itaporanga,PB,maize,2008,23830,19649
+25006,Itaporanga,PB,maize,2009,23740,12636
+25006,Itaporanga,PB,maize,2010,11070,599
+25006,Itaporanga,PB,maize,2011,15096,6734
+25006,Itaporanga,PB,maize,2012,9410,32
+25006,Itaporanga,PB,maize,2013,2790,50
+25006,Itaporanga,PB,maize,2014,3600,762
+25006,Itaporanga,PB,maize,2015,2770,166
+25006,Itaporanga,PB,maize,2016,3607,270
+25006,Itaporanga,PB,maize,2017,4380,985
+25006,Itaporanga,PB,maize,2018,5230,3613
+25006,Itaporanga,PB,maize,2019,5450,2543
+25006,Itaporanga,PB,maize,2020,5370,4914
+25006,Itaporanga,PB,maize,2021,4590,4313
+25006,Itaporanga,PB,maize,2022,4198,4186
+25006,Itaporanga,PB,maize,2023,3790,1095
+25006,Itaporanga,PB,maize,2024,4650,2099
+25007,Serra do Teixeira,PB,beans,1990,64115,1508
+25007,Serra do Teixeira,PB,beans,1991,56120,17609
+25007,Serra do Teixeira,PB,beans,1992,59985,16377
+25007,Serra do Teixeira,PB,beans,1993,-,-
+25007,Serra do Teixeira,PB,beans,1994,42314,14378
+25007,Serra do Teixeira,PB,beans,1995,45869,17250
+25007,Serra do Teixeira,PB,beans,1996,26954,7624
+25007,Serra do Teixeira,PB,beans,1997,26906,7950
+25007,Serra do Teixeira,PB,beans,1998,21975,3
+25007,Serra do Teixeira,PB,beans,1999,21315,570
+25007,Serra do Teixeira,PB,beans,2000,22795,12359
+25007,Serra do Teixeira,PB,beans,2001,12272,2216
+25007,Serra do Teixeira,PB,beans,2002,22925,9950
+25007,Serra do Teixeira,PB,beans,2003,29832,13245
+25007,Serra do Teixeira,PB,beans,2004,28909,8419
+25007,Serra do Teixeira,PB,beans,2005,25814,6645
+25007,Serra do Teixeira,PB,beans,2006,30944,18049
+25007,Serra do Teixeira,PB,beans,2007,30744,5103
+25007,Serra do Teixeira,PB,beans,2008,28224,5418
+25007,Serra do Teixeira,PB,beans,2009,31044,6107
+25007,Serra do Teixeira,PB,beans,2010,22020,970
+25007,Serra do Teixeira,PB,beans,2011,20259,2416
+25007,Serra do Teixeira,PB,beans,2012,3665,-
+25007,Serra do Teixeira,PB,beans,2013,963,-
+25007,Serra do Teixeira,PB,beans,2014,10580,3210
+25007,Serra do Teixeira,PB,beans,2015,9682,451
+25007,Serra do Teixeira,PB,beans,2016,10019,1528
+25007,Serra do Teixeira,PB,beans,2017,11736,1664
+25007,Serra do Teixeira,PB,beans,2018,10439,3804
+25007,Serra do Teixeira,PB,beans,2019,10716,3421
+25007,Serra do Teixeira,PB,beans,2020,11467,4915
+25007,Serra do Teixeira,PB,beans,2021,10952,3150
+25007,Serra do Teixeira,PB,beans,2022,10265,4280
+25007,Serra do Teixeira,PB,beans,2023,9650,977
+25007,Serra do Teixeira,PB,beans,2024,11330,2130
+25007,Serra do Teixeira,PB,cassava,1990,2750,726
+25007,Serra do Teixeira,PB,cassava,1991,2750,28880
+25007,Serra do Teixeira,PB,cassava,1992,2790,22280
+25007,Serra do Teixeira,PB,cassava,1993,-,-
+25007,Serra do Teixeira,PB,cassava,1994,1840,14560
+25007,Serra do Teixeira,PB,cassava,1995,1885,18215
+25007,Serra do Teixeira,PB,cassava,1996,836,2090
+25007,Serra do Teixeira,PB,cassava,1997,838,2250
+25007,Serra do Teixeira,PB,cassava,1998,726,140
+25007,Serra do Teixeira,PB,cassava,1999,474,1766
+25007,Serra do Teixeira,PB,cassava,2000,479,4124
+25007,Serra do Teixeira,PB,cassava,2001,584,4888
+25007,Serra do Teixeira,PB,cassava,2002,651,6788
+25007,Serra do Teixeira,PB,cassava,2003,812,8385
+25007,Serra do Teixeira,PB,cassava,2004,972,10211
+25007,Serra do Teixeira,PB,cassava,2005,977,11186
+25007,Serra do Teixeira,PB,cassava,2006,957,10084
+25007,Serra do Teixeira,PB,cassava,2007,922,9789
+25007,Serra do Teixeira,PB,cassava,2008,944,10079
+25007,Serra do Teixeira,PB,cassava,2009,923,8228
+25007,Serra do Teixeira,PB,cassava,2010,898,6156
+25007,Serra do Teixeira,PB,cassava,2011,758,8144
+25007,Serra do Teixeira,PB,cassava,2012,638,4596
+25007,Serra do Teixeira,PB,cassava,2013,256,1804
+25007,Serra do Teixeira,PB,cassava,2014,380,3481
+25007,Serra do Teixeira,PB,cassava,2015,271,2158
+25007,Serra do Teixeira,PB,cassava,2016,349,3096
+25007,Serra do Teixeira,PB,cassava,2017,390,3510
+25007,Serra do Teixeira,PB,cassava,2018,548,4928
+25007,Serra do Teixeira,PB,cassava,2019,527,4696
+25007,Serra do Teixeira,PB,cassava,2020,511,4553
+25007,Serra do Teixeira,PB,cassava,2021,517,4627
+25007,Serra do Teixeira,PB,cassava,2022,549,4889
+25007,Serra do Teixeira,PB,cassava,2023,521,4833
+25007,Serra do Teixeira,PB,cassava,2024,530,5055
+25007,Serra do Teixeira,PB,maize,1990,66280,1639
+25007,Serra do Teixeira,PB,maize,1991,56335,39945
+25007,Serra do Teixeira,PB,maize,1992,59440,33126
+25007,Serra do Teixeira,PB,maize,1993,-,-
+25007,Serra do Teixeira,PB,maize,1994,48930,64076
+25007,Serra do Teixeira,PB,maize,1995,52350,41580
+25007,Serra do Teixeira,PB,maize,1996,29536,17841
+25007,Serra do Teixeira,PB,maize,1997,29909,16971
+25007,Serra do Teixeira,PB,maize,1998,24080,104
+25007,Serra do Teixeira,PB,maize,1999,22243,854
+25007,Serra do Teixeira,PB,maize,2000,23813,17388
+25007,Serra do Teixeira,PB,maize,2001,11510,2150
+25007,Serra do Teixeira,PB,maize,2002,23450,20171
+25007,Serra do Teixeira,PB,maize,2003,30230,32194
+25007,Serra do Teixeira,PB,maize,2004,29170,14194
+25007,Serra do Teixeira,PB,maize,2005,25120,13434
+25007,Serra do Teixeira,PB,maize,2006,31520,38280
+25007,Serra do Teixeira,PB,maize,2007,31520,14259
+25007,Serra do Teixeira,PB,maize,2008,29920,15440
+25007,Serra do Teixeira,PB,maize,2009,30500,26315
+25007,Serra do Teixeira,PB,maize,2010,22420,1410
+25007,Serra do Teixeira,PB,maize,2011,24920,8553
+25007,Serra do Teixeira,PB,maize,2012,11400,-
+25007,Serra do Teixeira,PB,maize,2013,260,-
+25007,Serra do Teixeira,PB,maize,2014,12230,5662
+25007,Serra do Teixeira,PB,maize,2015,8262,434
+25007,Serra do Teixeira,PB,maize,2016,11944,2774
+25007,Serra do Teixeira,PB,maize,2017,13076,3046
+25007,Serra do Teixeira,PB,maize,2018,12700,9470
+25007,Serra do Teixeira,PB,maize,2019,12750,9530
+25007,Serra do Teixeira,PB,maize,2020,14013,14842
+25007,Serra do Teixeira,PB,maize,2021,13970,8822
+25007,Serra do Teixeira,PB,maize,2022,14530,10785
+25007,Serra do Teixeira,PB,maize,2023,13370,2679
+25007,Serra do Teixeira,PB,maize,2024,15550,6363
+25008,Seridó Ocidental Paraibano,PB,beans,1990,6650,0
+25008,Seridó Ocidental Paraibano,PB,beans,1991,6000,1664
+25008,Seridó Ocidental Paraibano,PB,beans,1992,6160,671
+25008,Seridó Ocidental Paraibano,PB,beans,1993,-,-
+25008,Seridó Ocidental Paraibano,PB,beans,1994,7300,2720
+25008,Seridó Ocidental Paraibano,PB,beans,1995,6760,1691
+25008,Seridó Ocidental Paraibano,PB,beans,1996,3778,934
+25008,Seridó Ocidental Paraibano,PB,beans,1997,4200,1896
+25008,Seridó Ocidental Paraibano,PB,beans,1998,240,0
+25008,Seridó Ocidental Paraibano,PB,beans,1999,585,0
+25008,Seridó Ocidental Paraibano,PB,beans,2000,1490,597
+25008,Seridó Ocidental Paraibano,PB,beans,2001,2155,15
+25008,Seridó Ocidental Paraibano,PB,beans,2002,3200,1168
+25008,Seridó Ocidental Paraibano,PB,beans,2003,3400,247
+25008,Seridó Ocidental Paraibano,PB,beans,2004,2520,170
+25008,Seridó Ocidental Paraibano,PB,beans,2005,2020,155
+25008,Seridó Ocidental Paraibano,PB,beans,2006,3015,1156
+25008,Seridó Ocidental Paraibano,PB,beans,2007,3100,302
+25008,Seridó Ocidental Paraibano,PB,beans,2008,2800,127
+25008,Seridó Ocidental Paraibano,PB,beans,2009,2850,1028
+25008,Seridó Ocidental Paraibano,PB,beans,2010,936,40
+25008,Seridó Ocidental Paraibano,PB,beans,2011,2650,287
+25008,Seridó Ocidental Paraibano,PB,beans,2012,100,-
+25008,Seridó Ocidental Paraibano,PB,beans,2013,50,-
+25008,Seridó Ocidental Paraibano,PB,beans,2014,1910,111
+25008,Seridó Ocidental Paraibano,PB,beans,2015,1059,16
+25008,Seridó Ocidental Paraibano,PB,beans,2016,1450,52
+25008,Seridó Ocidental Paraibano,PB,beans,2017,1710,18
+25008,Seridó Ocidental Paraibano,PB,beans,2018,1953,443
+25008,Seridó Ocidental Paraibano,PB,beans,2019,2180,745
+25008,Seridó Ocidental Paraibano,PB,beans,2020,1700,588
+25008,Seridó Ocidental Paraibano,PB,beans,2021,1650,605
+25008,Seridó Ocidental Paraibano,PB,beans,2022,1860,592
+25008,Seridó Ocidental Paraibano,PB,beans,2023,1900,142
+25008,Seridó Ocidental Paraibano,PB,beans,2024,2160,391
+25008,Seridó Ocidental Paraibano,PB,cassava,1990,330,800
+25008,Seridó Ocidental Paraibano,PB,cassava,1991,230,1840
+25008,Seridó Ocidental Paraibano,PB,cassava,1992,220,2000
+25008,Seridó Ocidental Paraibano,PB,cassava,1993,-,-
+25008,Seridó Ocidental Paraibano,PB,cassava,1994,90,800
+25008,Seridó Ocidental Paraibano,PB,cassava,1995,170,1450
+25008,Seridó Ocidental Paraibano,PB,cassava,1996,170,1026
+25008,Seridó Ocidental Paraibano,PB,cassava,1997,181,1114
+25008,Seridó Ocidental Paraibano,PB,cassava,1998,40,60
+25008,Seridó Ocidental Paraibano,PB,cassava,1999,40,0
+25008,Seridó Ocidental Paraibano,PB,cassava,2000,65,590
+25008,Seridó Ocidental Paraibano,PB,cassava,2001,45,375
+25008,Seridó Ocidental Paraibano,PB,cassava,2002,60,600
+25008,Seridó Ocidental Paraibano,PB,cassava,2003,60,598
+25008,Seridó Ocidental Paraibano,PB,cassava,2004,60,590
+25008,Seridó Ocidental Paraibano,PB,cassava,2005,80,790
+25008,Seridó Ocidental Paraibano,PB,cassava,2006,90,880
+25008,Seridó Ocidental Paraibano,PB,cassava,2007,120,1120
+25008,Seridó Ocidental Paraibano,PB,cassava,2008,120,1180
+25008,Seridó Ocidental Paraibano,PB,cassava,2009,100,980
+25008,Seridó Ocidental Paraibano,PB,cassava,2010,70,600
+25008,Seridó Ocidental Paraibano,PB,cassava,2011,90,880
+25008,Seridó Ocidental Paraibano,PB,cassava,2012,90,480
+25008,Seridó Ocidental Paraibano,PB,cassava,2013,17,126
+25008,Seridó Ocidental Paraibano,PB,cassava,2014,15,120
+25008,Seridó Ocidental Paraibano,PB,cassava,2015,30,255
+25008,Seridó Ocidental Paraibano,PB,cassava,2016,30,255
+25008,Seridó Ocidental Paraibano,PB,cassava,2017,28,214
+25008,Seridó Ocidental Paraibano,PB,cassava,2018,20,168
+25008,Seridó Ocidental Paraibano,PB,cassava,2019,17,132
+25008,Seridó Ocidental Paraibano,PB,cassava,2020,24,188
+25008,Seridó Ocidental Paraibano,PB,cassava,2021,23,181
+25008,Seridó Ocidental Paraibano,PB,cassava,2022,17,136
+25008,Seridó Ocidental Paraibano,PB,cassava,2023,17,136
+25008,Seridó Ocidental Paraibano,PB,cassava,2024,17,136
+25008,Seridó Ocidental Paraibano,PB,maize,1990,4700,0
+25008,Seridó Ocidental Paraibano,PB,maize,1991,3740,1400
+25008,Seridó Ocidental Paraibano,PB,maize,1992,2856,425
+25008,Seridó Ocidental Paraibano,PB,maize,1993,-,-
+25008,Seridó Ocidental Paraibano,PB,maize,1994,4400,2440
+25008,Seridó Ocidental Paraibano,PB,maize,1995,3760,1706
+25008,Seridó Ocidental Paraibano,PB,maize,1996,3423,1539
+25008,Seridó Ocidental Paraibano,PB,maize,1997,3660,1654
+25008,Seridó Ocidental Paraibano,PB,maize,1998,240,0
+25008,Seridó Ocidental Paraibano,PB,maize,1999,1000,0
+25008,Seridó Ocidental Paraibano,PB,maize,2000,1502,945
+25008,Seridó Ocidental Paraibano,PB,maize,2001,2230,0
+25008,Seridó Ocidental Paraibano,PB,maize,2002,3450,1850
+25008,Seridó Ocidental Paraibano,PB,maize,2003,3450,56
+25008,Seridó Ocidental Paraibano,PB,maize,2004,2210,70
+25008,Seridó Ocidental Paraibano,PB,maize,2005,1800,204
+25008,Seridó Ocidental Paraibano,PB,maize,2006,2835,1679
+25008,Seridó Ocidental Paraibano,PB,maize,2007,2850,204
+25008,Seridó Ocidental Paraibano,PB,maize,2008,2700,230
+25008,Seridó Ocidental Paraibano,PB,maize,2009,2750,1314
+25008,Seridó Ocidental Paraibano,PB,maize,2010,765,62
+25008,Seridó Ocidental Paraibano,PB,maize,2011,2750,459
+25008,Seridó Ocidental Paraibano,PB,maize,2012,857,-
+25008,Seridó Ocidental Paraibano,PB,maize,2013,-,-
+25008,Seridó Ocidental Paraibano,PB,maize,2014,1890,131
+25008,Seridó Ocidental Paraibano,PB,maize,2015,1290,3
+25008,Seridó Ocidental Paraibano,PB,maize,2016,1425,46
+25008,Seridó Ocidental Paraibano,PB,maize,2017,1690,4
+25008,Seridó Ocidental Paraibano,PB,maize,2018,1950,489
+25008,Seridó Ocidental Paraibano,PB,maize,2019,2100,1028
+25008,Seridó Ocidental Paraibano,PB,maize,2020,1800,858
+25008,Seridó Ocidental Paraibano,PB,maize,2021,1735,1076
+25008,Seridó Ocidental Paraibano,PB,maize,2022,1900,801
+25008,Seridó Ocidental Paraibano,PB,maize,2023,1900,251
+25008,Seridó Ocidental Paraibano,PB,maize,2024,2160,439
+25009,Seridó Oriental Paraibano,PB,beans,1990,19480,267
+25009,Seridó Oriental Paraibano,PB,beans,1991,10840,4439
+25009,Seridó Oriental Paraibano,PB,beans,1992,20470,3374
+25009,Seridó Oriental Paraibano,PB,beans,1993,650,85
+25009,Seridó Oriental Paraibano,PB,beans,1994,18630,7212
+25009,Seridó Oriental Paraibano,PB,beans,1995,18228,6008
+25009,Seridó Oriental Paraibano,PB,beans,1996,17192,4751
+25009,Seridó Oriental Paraibano,PB,beans,1997,19117,8670
+25009,Seridó Oriental Paraibano,PB,beans,1998,2520,70
+25009,Seridó Oriental Paraibano,PB,beans,1999,4200,622
+25009,Seridó Oriental Paraibano,PB,beans,2000,11670,6527
+25009,Seridó Oriental Paraibano,PB,beans,2001,13110,366
+25009,Seridó Oriental Paraibano,PB,beans,2002,16585,4365
+25009,Seridó Oriental Paraibano,PB,beans,2003,12053,2511
+25009,Seridó Oriental Paraibano,PB,beans,2004,15325,1773
+25009,Seridó Oriental Paraibano,PB,beans,2005,11170,1731
+25009,Seridó Oriental Paraibano,PB,beans,2006,13882,6085
+25009,Seridó Oriental Paraibano,PB,beans,2007,10580,3739
+25009,Seridó Oriental Paraibano,PB,beans,2008,13700,4217
+25009,Seridó Oriental Paraibano,PB,beans,2009,12800,4029
+25009,Seridó Oriental Paraibano,PB,beans,2010,3029,422
+25009,Seridó Oriental Paraibano,PB,beans,2011,11700,1990
+25009,Seridó Oriental Paraibano,PB,beans,2012,510,-
+25009,Seridó Oriental Paraibano,PB,beans,2013,1590,191
+25009,Seridó Oriental Paraibano,PB,beans,2014,4820,272
+25009,Seridó Oriental Paraibano,PB,beans,2015,5240,110
+25009,Seridó Oriental Paraibano,PB,beans,2016,3215,166
+25009,Seridó Oriental Paraibano,PB,beans,2017,4430,427
+25009,Seridó Oriental Paraibano,PB,beans,2018,7530,2525
+25009,Seridó Oriental Paraibano,PB,beans,2019,6230,1004
+25009,Seridó Oriental Paraibano,PB,beans,2020,6985,2275
+25009,Seridó Oriental Paraibano,PB,beans,2021,4578,305
+25009,Seridó Oriental Paraibano,PB,beans,2022,4230,1443
+25009,Seridó Oriental Paraibano,PB,beans,2023,3825,945
+25009,Seridó Oriental Paraibano,PB,beans,2024,3638,359
+25009,Seridó Oriental Paraibano,PB,cassava,1990,2600,6520
+25009,Seridó Oriental Paraibano,PB,cassava,1991,1790,14320
+25009,Seridó Oriental Paraibano,PB,cassava,1992,1290,10320
+25009,Seridó Oriental Paraibano,PB,cassava,1993,170,850
+25009,Seridó Oriental Paraibano,PB,cassava,1994,1370,10960
+25009,Seridó Oriental Paraibano,PB,cassava,1995,1265,10240
+25009,Seridó Oriental Paraibano,PB,cassava,1996,549,4392
+25009,Seridó Oriental Paraibano,PB,cassava,1997,684,4832
+25009,Seridó Oriental Paraibano,PB,cassava,1998,120,660
+25009,Seridó Oriental Paraibano,PB,cassava,1999,320,1280
+25009,Seridó Oriental Paraibano,PB,cassava,2000,575,4850
+25009,Seridó Oriental Paraibano,PB,cassava,2001,245,1890
+25009,Seridó Oriental Paraibano,PB,cassava,2002,540,5050
+25009,Seridó Oriental Paraibano,PB,cassava,2003,390,3449
+25009,Seridó Oriental Paraibano,PB,cassava,2004,347,3150
+25009,Seridó Oriental Paraibano,PB,cassava,2005,355,3090
+25009,Seridó Oriental Paraibano,PB,cassava,2006,375,3600
+25009,Seridó Oriental Paraibano,PB,cassava,2007,445,4150
+25009,Seridó Oriental Paraibano,PB,cassava,2008,355,3440
+25009,Seridó Oriental Paraibano,PB,cassava,2009,290,2780
+25009,Seridó Oriental Paraibano,PB,cassava,2010,230,1810
+25009,Seridó Oriental Paraibano,PB,cassava,2011,305,2920
+25009,Seridó Oriental Paraibano,PB,cassava,2012,300,1555
+25009,Seridó Oriental Paraibano,PB,cassava,2013,70,290
+25009,Seridó Oriental Paraibano,PB,cassava,2014,85,620
+25009,Seridó Oriental Paraibano,PB,cassava,2015,85,560
+25009,Seridó Oriental Paraibano,PB,cassava,2016,85,380
+25009,Seridó Oriental Paraibano,PB,cassava,2017,15,120
+25009,Seridó Oriental Paraibano,PB,cassava,2018,35,265
+25009,Seridó Oriental Paraibano,PB,cassava,2019,33,242
+25009,Seridó Oriental Paraibano,PB,cassava,2020,40,320
+25009,Seridó Oriental Paraibano,PB,cassava,2021,19,58
+25009,Seridó Oriental Paraibano,PB,cassava,2022,27,137
+25009,Seridó Oriental Paraibano,PB,cassava,2023,32,258
+25009,Seridó Oriental Paraibano,PB,cassava,2024,128,966
+25009,Seridó Oriental Paraibano,PB,maize,1990,10500,0
+25009,Seridó Oriental Paraibano,PB,maize,1991,11280,5640
+25009,Seridó Oriental Paraibano,PB,maize,1992,17360,3183
+25009,Seridó Oriental Paraibano,PB,maize,1993,300,45
+25009,Seridó Oriental Paraibano,PB,maize,1994,12700,6920
+25009,Seridó Oriental Paraibano,PB,maize,1995,14588,5366
+25009,Seridó Oriental Paraibano,PB,maize,1996,13056,4013
+25009,Seridó Oriental Paraibano,PB,maize,1997,14739,7310
+25009,Seridó Oriental Paraibano,PB,maize,1998,700,21
+25009,Seridó Oriental Paraibano,PB,maize,1999,3300,314
+25009,Seridó Oriental Paraibano,PB,maize,2000,6350,3600
+25009,Seridó Oriental Paraibano,PB,maize,2001,8080,25
+25009,Seridó Oriental Paraibano,PB,maize,2002,12320,3469
+25009,Seridó Oriental Paraibano,PB,maize,2003,8910,1316
+25009,Seridó Oriental Paraibano,PB,maize,2004,9100,350
+25009,Seridó Oriental Paraibano,PB,maize,2005,6550,835
+25009,Seridó Oriental Paraibano,PB,maize,2006,9800,5290
+25009,Seridó Oriental Paraibano,PB,maize,2007,7400,2474
+25009,Seridó Oriental Paraibano,PB,maize,2008,9600,2943
+25009,Seridó Oriental Paraibano,PB,maize,2009,10200,3734
+25009,Seridó Oriental Paraibano,PB,maize,2010,2980,601
+25009,Seridó Oriental Paraibano,PB,maize,2011,9300,2150
+25009,Seridó Oriental Paraibano,PB,maize,2012,2540,7
+25009,Seridó Oriental Paraibano,PB,maize,2013,1480,90
+25009,Seridó Oriental Paraibano,PB,maize,2014,4300,229
+25009,Seridó Oriental Paraibano,PB,maize,2015,4200,50
+25009,Seridó Oriental Paraibano,PB,maize,2016,3365,70
+25009,Seridó Oriental Paraibano,PB,maize,2017,5280,464
+25009,Seridó Oriental Paraibano,PB,maize,2018,6150,1972
+25009,Seridó Oriental Paraibano,PB,maize,2019,6380,947
+25009,Seridó Oriental Paraibano,PB,maize,2020,6430,4972
+25009,Seridó Oriental Paraibano,PB,maize,2021,4790,453
+25009,Seridó Oriental Paraibano,PB,maize,2022,5170,2814
+25009,Seridó Oriental Paraibano,PB,maize,2023,4380,2980
+25009,Seridó Oriental Paraibano,PB,maize,2024,4060,602
+25010,Cariri Ocidental,PB,beans,1990,33590,0
+25010,Cariri Ocidental,PB,beans,1991,21600,2819
+25010,Cariri Ocidental,PB,beans,1992,27700,2802
+25010,Cariri Ocidental,PB,beans,1993,325,21
+25010,Cariri Ocidental,PB,beans,1994,21590,4570
+25010,Cariri Ocidental,PB,beans,1995,23153,6682
+25010,Cariri Ocidental,PB,beans,1996,21505,4517
+25010,Cariri Ocidental,PB,beans,1997,24162,8341
+25010,Cariri Ocidental,PB,beans,1998,1782,9
+25010,Cariri Ocidental,PB,beans,1999,11911,107
+25010,Cariri Ocidental,PB,beans,2000,14535,5449
+25010,Cariri Ocidental,PB,beans,2001,11320,263
+25010,Cariri Ocidental,PB,beans,2002,13330,2649
+25010,Cariri Ocidental,PB,beans,2003,15480,1204
+25010,Cariri Ocidental,PB,beans,2004,18960,1342
+25010,Cariri Ocidental,PB,beans,2005,17760,4503
+25010,Cariri Ocidental,PB,beans,2006,19780,6275
+25010,Cariri Ocidental,PB,beans,2007,9340,2611
+25010,Cariri Ocidental,PB,beans,2008,19850,5094
+25010,Cariri Ocidental,PB,beans,2009,19700,5557
+25010,Cariri Ocidental,PB,beans,2010,6550,742
+25010,Cariri Ocidental,PB,beans,2011,17269,1853
+25010,Cariri Ocidental,PB,beans,2012,1820,37
+25010,Cariri Ocidental,PB,beans,2013,30,8
+25010,Cariri Ocidental,PB,beans,2014,3760,160
+25010,Cariri Ocidental,PB,beans,2015,1587,48
+25010,Cariri Ocidental,PB,beans,2016,5847,192
+25010,Cariri Ocidental,PB,beans,2017,4472,385
+25010,Cariri Ocidental,PB,beans,2018,8380,1399
+25010,Cariri Ocidental,PB,beans,2019,8732,881
+25010,Cariri Ocidental,PB,beans,2020,9007,3207
+25010,Cariri Ocidental,PB,beans,2021,8746,900
+25010,Cariri Ocidental,PB,beans,2022,7000,930
+25010,Cariri Ocidental,PB,beans,2023,8877,262
+25010,Cariri Ocidental,PB,beans,2024,9332,630
+25010,Cariri Ocidental,PB,cassava,1990,100,900
+25010,Cariri Ocidental,PB,cassava,1991,110,1020
+25010,Cariri Ocidental,PB,cassava,1992,340,2940
+25010,Cariri Ocidental,PB,cassava,1993,160,980
+25010,Cariri Ocidental,PB,cassava,1994,86,335
+25010,Cariri Ocidental,PB,cassava,1995,296,1518
+25010,Cariri Ocidental,PB,cassava,1996,191,1252
+25010,Cariri Ocidental,PB,cassava,1997,172,1142
+25010,Cariri Ocidental,PB,cassava,1998,80,207
+25010,Cariri Ocidental,PB,cassava,1999,66,54
+25010,Cariri Ocidental,PB,cassava,2000,76,646
+25010,Cariri Ocidental,PB,cassava,2001,126,1180
+25010,Cariri Ocidental,PB,cassava,2002,126,1226
+25010,Cariri Ocidental,PB,cassava,2003,178,1744
+25010,Cariri Ocidental,PB,cassava,2004,226,2208
+25010,Cariri Ocidental,PB,cassava,2005,240,2360
+25010,Cariri Ocidental,PB,cassava,2006,250,2460
+25010,Cariri Ocidental,PB,cassava,2007,200,1960
+25010,Cariri Ocidental,PB,cassava,2008,290,2940
+25010,Cariri Ocidental,PB,cassava,2009,280,2860
+25010,Cariri Ocidental,PB,cassava,2010,155,1410
+25010,Cariri Ocidental,PB,cassava,2011,159,1490
+25010,Cariri Ocidental,PB,cassava,2012,403,2584
+25010,Cariri Ocidental,PB,cassava,2013,180,960
+25010,Cariri Ocidental,PB,cassava,2014,60,540
+25010,Cariri Ocidental,PB,cassava,2015,60,540
+25010,Cariri Ocidental,PB,cassava,2016,66,549
+25010,Cariri Ocidental,PB,cassava,2017,12,72
+25010,Cariri Ocidental,PB,cassava,2018,46,332
+25010,Cariri Ocidental,PB,cassava,2019,37,241
+25010,Cariri Ocidental,PB,cassava,2020,33,236
+25010,Cariri Ocidental,PB,cassava,2021,24,169
+25010,Cariri Ocidental,PB,cassava,2022,36,231
+25010,Cariri Ocidental,PB,cassava,2023,40,304
+25010,Cariri Ocidental,PB,cassava,2024,36,256
+25010,Cariri Ocidental,PB,maize,1990,34560,0
+25010,Cariri Ocidental,PB,maize,1991,23200,5154
+25010,Cariri Ocidental,PB,maize,1992,24400,4796
+25010,Cariri Ocidental,PB,maize,1993,314,15
+25010,Cariri Ocidental,PB,maize,1994,22600,11347
+25010,Cariri Ocidental,PB,maize,1995,24700,15970
+25010,Cariri Ocidental,PB,maize,1996,28925,13806
+25010,Cariri Ocidental,PB,maize,1997,27595,12198
+25010,Cariri Ocidental,PB,maize,1998,2155,18
+25010,Cariri Ocidental,PB,maize,1999,11754,84
+25010,Cariri Ocidental,PB,maize,2000,16545,7584
+25010,Cariri Ocidental,PB,maize,2001,12578,109
+25010,Cariri Ocidental,PB,maize,2002,14430,4444
+25010,Cariri Ocidental,PB,maize,2003,15630,2176
+25010,Cariri Ocidental,PB,maize,2004,19300,1558
+25010,Cariri Ocidental,PB,maize,2005,18000,6031
+25010,Cariri Ocidental,PB,maize,2006,20030,12108
+25010,Cariri Ocidental,PB,maize,2007,9530,3136
+25010,Cariri Ocidental,PB,maize,2008,19500,11147
+25010,Cariri Ocidental,PB,maize,2009,19700,7451
+25010,Cariri Ocidental,PB,maize,2010,7950,853
+25010,Cariri Ocidental,PB,maize,2011,17164,4027
+25010,Cariri Ocidental,PB,maize,2012,4340,-
+25010,Cariri Ocidental,PB,maize,2013,-,-
+25010,Cariri Ocidental,PB,maize,2014,5270,299
+25010,Cariri Ocidental,PB,maize,2015,1306,25
+25010,Cariri Ocidental,PB,maize,2016,5980,373
+25010,Cariri Ocidental,PB,maize,2017,4577,511
+25010,Cariri Ocidental,PB,maize,2018,10600,2734
+25010,Cariri Ocidental,PB,maize,2019,9232,1748
+25010,Cariri Ocidental,PB,maize,2020,9257,6873
+25010,Cariri Ocidental,PB,maize,2021,9106,1830
+25010,Cariri Ocidental,PB,maize,2022,7750,1565
+25010,Cariri Ocidental,PB,maize,2023,10732,698
+25010,Cariri Ocidental,PB,maize,2024,10282,929
+25011,Cariri Oriental,PB,beans,1990,15292,1277
+25011,Cariri Oriental,PB,beans,1991,10455,1405
+25011,Cariri Oriental,PB,beans,1992,10220,1109
+25011,Cariri Oriental,PB,beans,1993,140,8
+25011,Cariri Oriental,PB,beans,1994,8555,2143
+25011,Cariri Oriental,PB,beans,1995,9765,1474
+25011,Cariri Oriental,PB,beans,1996,2150,460
+25011,Cariri Oriental,PB,beans,1997,6176,1554
+25011,Cariri Oriental,PB,beans,1998,512,5
+25011,Cariri Oriental,PB,beans,1999,3718,69
+25011,Cariri Oriental,PB,beans,2000,6525,2240
+25011,Cariri Oriental,PB,beans,2001,6140,334
+25011,Cariri Oriental,PB,beans,2002,5450,803
+25011,Cariri Oriental,PB,beans,2003,7950,838
+25011,Cariri Oriental,PB,beans,2004,7800,1174
+25011,Cariri Oriental,PB,beans,2005,7900,1765
+25011,Cariri Oriental,PB,beans,2006,5720,1698
+25011,Cariri Oriental,PB,beans,2007,3500,1274
+25011,Cariri Oriental,PB,beans,2008,7950,2108
+25011,Cariri Oriental,PB,beans,2009,7910,2383
+25011,Cariri Oriental,PB,beans,2010,2790,460
+25011,Cariri Oriental,PB,beans,2011,7350,1461
+25011,Cariri Oriental,PB,beans,2012,1540,94
+25011,Cariri Oriental,PB,beans,2013,920,89
+25011,Cariri Oriental,PB,beans,2014,3300,219
+25011,Cariri Oriental,PB,beans,2015,475,21
+25011,Cariri Oriental,PB,beans,2016,3035,69
+25011,Cariri Oriental,PB,beans,2017,540,23
+25011,Cariri Oriental,PB,beans,2018,3710,330
+25011,Cariri Oriental,PB,beans,2019,2684,166
+25011,Cariri Oriental,PB,beans,2020,2860,803
+25011,Cariri Oriental,PB,beans,2021,1384,32
+25011,Cariri Oriental,PB,beans,2022,2444,356
+25011,Cariri Oriental,PB,beans,2023,2906,321
+25011,Cariri Oriental,PB,beans,2024,2807,413
+25011,Cariri Oriental,PB,cassava,1990,-,-
+25011,Cariri Oriental,PB,cassava,1991,-,-
+25011,Cariri Oriental,PB,cassava,1992,-,-
+25011,Cariri Oriental,PB,cassava,1993,-,-
+25011,Cariri Oriental,PB,cassava,1994,34,144
+25011,Cariri Oriental,PB,cassava,1995,14,64
+25011,Cariri Oriental,PB,cassava,1996,94,544
+25011,Cariri Oriental,PB,cassava,1997,26,200
+25011,Cariri Oriental,PB,cassava,1998,20,98
+25011,Cariri Oriental,PB,cassava,1999,4,4
+25011,Cariri Oriental,PB,cassava,2000,-,-
+25011,Cariri Oriental,PB,cassava,2001,-,-
+25011,Cariri Oriental,PB,cassava,2002,-,-
+25011,Cariri Oriental,PB,cassava,2003,-,-
+25011,Cariri Oriental,PB,cassava,2004,-,-
+25011,Cariri Oriental,PB,cassava,2005,5,50
+25011,Cariri Oriental,PB,cassava,2006,5,50
+25011,Cariri Oriental,PB,cassava,2007,7,66
+25011,Cariri Oriental,PB,cassava,2008,12,116
+25011,Cariri Oriental,PB,cassava,2009,30,280
+25011,Cariri Oriental,PB,cassava,2010,30,240
+25011,Cariri Oriental,PB,cassava,2011,27,260
+25011,Cariri Oriental,PB,cassava,2012,30,240
+25011,Cariri Oriental,PB,cassava,2013,22,174
+25011,Cariri Oriental,PB,cassava,2014,2,20
+25011,Cariri Oriental,PB,cassava,2015,8,62
+25011,Cariri Oriental,PB,cassava,2016,8,69
+25011,Cariri Oriental,PB,cassava,2017,1,7
+25011,Cariri Oriental,PB,cassava,2018,9,70
+25011,Cariri Oriental,PB,cassava,2019,9,69
+25011,Cariri Oriental,PB,cassava,2020,10,76
+25011,Cariri Oriental,PB,cassava,2021,4,26
+25011,Cariri Oriental,PB,cassava,2022,4,31
+25011,Cariri Oriental,PB,cassava,2023,5,38
+25011,Cariri Oriental,PB,cassava,2024,5,38
+25011,Cariri Oriental,PB,maize,1990,13562,2474
+25011,Cariri Oriental,PB,maize,1991,10180,1349
+25011,Cariri Oriental,PB,maize,1992,10200,1718
+25011,Cariri Oriental,PB,maize,1993,105,6
+25011,Cariri Oriental,PB,maize,1994,9950,6600
+25011,Cariri Oriental,PB,maize,1995,11605,2516
+25011,Cariri Oriental,PB,maize,1996,2450,779
+25011,Cariri Oriental,PB,maize,1997,7255,2031
+25011,Cariri Oriental,PB,maize,1998,530,0
+25011,Cariri Oriental,PB,maize,1999,3972,51
+25011,Cariri Oriental,PB,maize,2000,7586,2564
+25011,Cariri Oriental,PB,maize,2001,6790,264
+25011,Cariri Oriental,PB,maize,2002,6050,937
+25011,Cariri Oriental,PB,maize,2003,8350,978
+25011,Cariri Oriental,PB,maize,2004,8400,1469
+25011,Cariri Oriental,PB,maize,2005,8200,2465
+25011,Cariri Oriental,PB,maize,2006,6440,2711
+25011,Cariri Oriental,PB,maize,2007,3785,1572
+25011,Cariri Oriental,PB,maize,2008,8350,3705
+25011,Cariri Oriental,PB,maize,2009,8200,2875
+25011,Cariri Oriental,PB,maize,2010,2930,408
+25011,Cariri Oriental,PB,maize,2011,8300,2710
+25011,Cariri Oriental,PB,maize,2012,2850,78
+25011,Cariri Oriental,PB,maize,2013,970,164
+25011,Cariri Oriental,PB,maize,2014,3820,433
+25011,Cariri Oriental,PB,maize,2015,511,9
+25011,Cariri Oriental,PB,maize,2016,3585,169
+25011,Cariri Oriental,PB,maize,2017,726,45
+25011,Cariri Oriental,PB,maize,2018,4050,427
+25011,Cariri Oriental,PB,maize,2019,3515,287
+25011,Cariri Oriental,PB,maize,2020,3435,1678
+25011,Cariri Oriental,PB,maize,2021,2058,73
+25011,Cariri Oriental,PB,maize,2022,3440,1033
+25011,Cariri Oriental,PB,maize,2023,4050,926
+25011,Cariri Oriental,PB,maize,2024,3640,924
+25012,Curimataú Ocidental,PB,beans,1990,33740,3600
+25012,Curimataú Ocidental,PB,beans,1991,21980,8984
+25012,Curimataú Ocidental,PB,beans,1992,24380,7067
+25012,Curimataú Ocidental,PB,beans,1993,4360,414
+25012,Curimataú Ocidental,PB,beans,1994,23650,11125
+25012,Curimataú Ocidental,PB,beans,1995,20080,6814
+25012,Curimataú Ocidental,PB,beans,1996,18402,5100
+25012,Curimataú Ocidental,PB,beans,1997,14550,7785
+25012,Curimataú Ocidental,PB,beans,1998,10580,275
+25012,Curimataú Ocidental,PB,beans,1999,13815,2605
+25012,Curimataú Ocidental,PB,beans,2000,20290,11524
+25012,Curimataú Ocidental,PB,beans,2001,12173,539
+25012,Curimataú Ocidental,PB,beans,2002,11548,1150
+25012,Curimataú Ocidental,PB,beans,2003,14204,3335
+25012,Curimataú Ocidental,PB,beans,2004,16450,5374
+25012,Curimataú Ocidental,PB,beans,2005,14680,5607
+25012,Curimataú Ocidental,PB,beans,2006,16090,6580
+25012,Curimataú Ocidental,PB,beans,2007,13860,8182
+25012,Curimataú Ocidental,PB,beans,2008,14360,8627
+25012,Curimataú Ocidental,PB,beans,2009,16175,4268
+25012,Curimataú Ocidental,PB,beans,2010,6375,571
+25012,Curimataú Ocidental,PB,beans,2011,14065,2989
+25012,Curimataú Ocidental,PB,beans,2012,4560,243
+25012,Curimataú Ocidental,PB,beans,2013,6230,2448
+25012,Curimataú Ocidental,PB,beans,2014,6005,625
+25012,Curimataú Ocidental,PB,beans,2015,3725,691
+25012,Curimataú Ocidental,PB,beans,2016,6535,650
+25012,Curimataú Ocidental,PB,beans,2017,5592,1574
+25012,Curimataú Ocidental,PB,beans,2018,8385,2940
+25012,Curimataú Ocidental,PB,beans,2019,6882,1388
+25012,Curimataú Ocidental,PB,beans,2020,6945,2537
+25012,Curimataú Ocidental,PB,beans,2021,3120,278
+25012,Curimataú Ocidental,PB,beans,2022,6310,1513
+25012,Curimataú Ocidental,PB,beans,2023,5993,1906
+25012,Curimataú Ocidental,PB,beans,2024,6252,479
+25012,Curimataú Ocidental,PB,cassava,1990,5700,19760
+25012,Curimataú Ocidental,PB,cassava,1991,2830,21840
+25012,Curimataú Ocidental,PB,cassava,1992,3280,25540
+25012,Curimataú Ocidental,PB,cassava,1993,2400,14200
+25012,Curimataú Ocidental,PB,cassava,1994,4520,39260
+25012,Curimataú Ocidental,PB,cassava,1995,3025,24490
+25012,Curimataú Ocidental,PB,cassava,1996,2569,20702
+25012,Curimataú Ocidental,PB,cassava,1997,1919,13112
+25012,Curimataú Ocidental,PB,cassava,1998,1610,9310
+25012,Curimataú Ocidental,PB,cassava,1999,1340,10240
+25012,Curimataú Ocidental,PB,cassava,2000,1810,14280
+25012,Curimataú Ocidental,PB,cassava,2001,1080,9000
+25012,Curimataú Ocidental,PB,cassava,2002,1403,9710
+25012,Curimataú Ocidental,PB,cassava,2003,1545,12645
+25012,Curimataú Ocidental,PB,cassava,2004,1565,12805
+25012,Curimataú Ocidental,PB,cassava,2005,981,7306
+25012,Curimataú Ocidental,PB,cassava,2006,871,7068
+25012,Curimataú Ocidental,PB,cassava,2007,1460,11840
+25012,Curimataú Ocidental,PB,cassava,2008,940,7675
+25012,Curimataú Ocidental,PB,cassava,2009,600,5040
+25012,Curimataú Ocidental,PB,cassava,2010,542,3625
+25012,Curimataú Ocidental,PB,cassava,2011,622,5456
+25012,Curimataú Ocidental,PB,cassava,2012,430,1865
+25012,Curimataú Ocidental,PB,cassava,2013,340,2480
+25012,Curimataú Ocidental,PB,cassava,2014,185,1545
+25012,Curimataú Ocidental,PB,cassava,2015,250,1710
+25012,Curimataú Ocidental,PB,cassava,2016,173,994
+25012,Curimataú Ocidental,PB,cassava,2017,160,1039
+25012,Curimataú Ocidental,PB,cassava,2018,195,1565
+25012,Curimataú Ocidental,PB,cassava,2019,215,1595
+25012,Curimataú Ocidental,PB,cassava,2020,195,1480
+25012,Curimataú Ocidental,PB,cassava,2021,187,1193
+25012,Curimataú Ocidental,PB,cassava,2022,210,1690
+25012,Curimataú Ocidental,PB,cassava,2023,210,1356
+25012,Curimataú Ocidental,PB,cassava,2024,181,1601
+25012,Curimataú Ocidental,PB,maize,1990,23000,1860
+25012,Curimataú Ocidental,PB,maize,1991,16300,7475
+25012,Curimataú Ocidental,PB,maize,1992,15400,3755
+25012,Curimataú Ocidental,PB,maize,1993,3030,554
+25012,Curimataú Ocidental,PB,maize,1994,17500,9850
+25012,Curimataú Ocidental,PB,maize,1995,18500,6920
+25012,Curimataú Ocidental,PB,maize,1996,15471,5100
+25012,Curimataú Ocidental,PB,maize,1997,13300,7028
+25012,Curimataú Ocidental,PB,maize,1998,9920,224
+25012,Curimataú Ocidental,PB,maize,1999,10790,1689
+25012,Curimataú Ocidental,PB,maize,2000,15900,9970
+25012,Curimataú Ocidental,PB,maize,2001,9633,255
+25012,Curimataú Ocidental,PB,maize,2002,12460,839
+25012,Curimataú Ocidental,PB,maize,2003,12816,2970
+25012,Curimataú Ocidental,PB,maize,2004,12800,2925
+25012,Curimataú Ocidental,PB,maize,2005,10900,4275
+25012,Curimataú Ocidental,PB,maize,2006,12400,5420
+25012,Curimataú Ocidental,PB,maize,2007,10900,6775
+25012,Curimataú Ocidental,PB,maize,2008,11850,7032
+25012,Curimataú Ocidental,PB,maize,2009,11500,4229
+25012,Curimataú Ocidental,PB,maize,2010,5980,402
+25012,Curimataú Ocidental,PB,maize,2011,10970,3579
+25012,Curimataú Ocidental,PB,maize,2012,4720,95
+25012,Curimataú Ocidental,PB,maize,2013,5530,2307
+25012,Curimataú Ocidental,PB,maize,2014,5670,975
+25012,Curimataú Ocidental,PB,maize,2015,3020,314
+25012,Curimataú Ocidental,PB,maize,2016,5910,599
+25012,Curimataú Ocidental,PB,maize,2017,4940,1584
+25012,Curimataú Ocidental,PB,maize,2018,8000,3661
+25012,Curimataú Ocidental,PB,maize,2019,7600,1452
+25012,Curimataú Ocidental,PB,maize,2020,7870,4188
+25012,Curimataú Ocidental,PB,maize,2021,3440,584
+25012,Curimataú Ocidental,PB,maize,2022,7089,3799
+25012,Curimataú Ocidental,PB,maize,2023,6805,4362
+25012,Curimataú Ocidental,PB,maize,2024,6465,1176
+25013,Curimataú Oriental,PB,beans,1990,15850,8285
+25013,Curimataú Oriental,PB,beans,1991,15350,8090
+25013,Curimataú Oriental,PB,beans,1992,15350,8090
+25013,Curimataú Oriental,PB,beans,1993,4340,868
+25013,Curimataú Oriental,PB,beans,1994,8600,3505
+25013,Curimataú Oriental,PB,beans,1995,13200,8420
+25013,Curimataú Oriental,PB,beans,1996,18340,6050
+25013,Curimataú Oriental,PB,beans,1997,15750,13115
+25013,Curimataú Oriental,PB,beans,1998,11380,655
+25013,Curimataú Oriental,PB,beans,1999,13305,4375
+25013,Curimataú Oriental,PB,beans,2000,14066,8853
+25013,Curimataú Oriental,PB,beans,2001,8626,582
+25013,Curimataú Oriental,PB,beans,2002,13245,3134
+25013,Curimataú Oriental,PB,beans,2003,12756,9240
+25013,Curimataú Oriental,PB,beans,2004,15290,10832
+25013,Curimataú Oriental,PB,beans,2005,11455,7901
+25013,Curimataú Oriental,PB,beans,2006,11220,8549
+25013,Curimataú Oriental,PB,beans,2007,18565,13679
+25013,Curimataú Oriental,PB,beans,2008,15245,11048
+25013,Curimataú Oriental,PB,beans,2009,15995,3652
+25013,Curimataú Oriental,PB,beans,2010,6242,511
+25013,Curimataú Oriental,PB,beans,2011,15610,4048
+25013,Curimataú Oriental,PB,beans,2012,4110,439
+25013,Curimataú Oriental,PB,beans,2013,6050,3770
+25013,Curimataú Oriental,PB,beans,2014,3860,510
+25013,Curimataú Oriental,PB,beans,2015,4496,534
+25013,Curimataú Oriental,PB,beans,2016,11945,1420
+25013,Curimataú Oriental,PB,beans,2017,9110,3389
+25013,Curimataú Oriental,PB,beans,2018,9550,5232
+25013,Curimataú Oriental,PB,beans,2019,9390,2185
+25013,Curimataú Oriental,PB,beans,2020,9925,2650
+25013,Curimataú Oriental,PB,beans,2021,6680,3680
+25013,Curimataú Oriental,PB,beans,2022,11320,2365
+25013,Curimataú Oriental,PB,beans,2023,9005,1367
+25013,Curimataú Oriental,PB,beans,2024,11145,2504
+25013,Curimataú Oriental,PB,cassava,1990,5100,38400
+25013,Curimataú Oriental,PB,cassava,1991,5000,40000
+25013,Curimataú Oriental,PB,cassava,1992,5000,40000
+25013,Curimataú Oriental,PB,cassava,1993,1520,7600
+25013,Curimataú Oriental,PB,cassava,1994,1930,16340
+25013,Curimataú Oriental,PB,cassava,1995,3900,35200
+25013,Curimataú Oriental,PB,cassava,1996,2340,14543
+25013,Curimataú Oriental,PB,cassava,1997,4110,34100
+25013,Curimataú Oriental,PB,cassava,1998,2770,20110
+25013,Curimataú Oriental,PB,cassava,1999,3180,27050
+25013,Curimataú Oriental,PB,cassava,2000,3320,28170
+25013,Curimataú Oriental,PB,cassava,2001,2070,17370
+25013,Curimataú Oriental,PB,cassava,2002,2215,16670
+25013,Curimataú Oriental,PB,cassava,2003,2740,27232
+25013,Curimataú Oriental,PB,cassava,2004,2690,26735
+25013,Curimataú Oriental,PB,cassava,2005,2520,24975
+25013,Curimataú Oriental,PB,cassava,2006,1870,18475
+25013,Curimataú Oriental,PB,cassava,2007,4143,40555
+25013,Curimataú Oriental,PB,cassava,2008,3130,30855
+25013,Curimataú Oriental,PB,cassava,2009,2330,21055
+25013,Curimataú Oriental,PB,cassava,2010,2730,21655
+25013,Curimataú Oriental,PB,cassava,2011,1970,16720
+25013,Curimataú Oriental,PB,cassava,2012,1503,11012
+25013,Curimataú Oriental,PB,cassava,2013,853,7812
+25013,Curimataú Oriental,PB,cassava,2014,622,5122
+25013,Curimataú Oriental,PB,cassava,2015,857,6842
+25013,Curimataú Oriental,PB,cassava,2016,850,7742
+25013,Curimataú Oriental,PB,cassava,2017,720,7580
+25013,Curimataú Oriental,PB,cassava,2018,620,5820
+25013,Curimataú Oriental,PB,cassava,2019,650,5854
+25013,Curimataú Oriental,PB,cassava,2020,650,5760
+25013,Curimataú Oriental,PB,cassava,2021,730,6450
+25013,Curimataú Oriental,PB,cassava,2022,734,6567
+25013,Curimataú Oriental,PB,cassava,2023,643,5754
+25013,Curimataú Oriental,PB,cassava,2024,665,5720
+25013,Curimataú Oriental,PB,maize,1990,9800,4710
+25013,Curimataú Oriental,PB,maize,1991,9200,4670
+25013,Curimataú Oriental,PB,maize,1992,9200,4670
+25013,Curimataú Oriental,PB,maize,1993,2750,687
+25013,Curimataú Oriental,PB,maize,1994,6400,3560
+25013,Curimataú Oriental,PB,maize,1995,9900,6450
+25013,Curimataú Oriental,PB,maize,1996,17296,6979
+25013,Curimataú Oriental,PB,maize,1997,9100,8250
+25013,Curimataú Oriental,PB,maize,1998,5970,361
+25013,Curimataú Oriental,PB,maize,1999,5020,2264
+25013,Curimataú Oriental,PB,maize,2000,6610,5175
+25013,Curimataú Oriental,PB,maize,2001,5640,721
+25013,Curimataú Oriental,PB,maize,2002,7370,1595
+25013,Curimataú Oriental,PB,maize,2003,6437,5039
+25013,Curimataú Oriental,PB,maize,2004,8200,6850
+25013,Curimataú Oriental,PB,maize,2005,8200,6400
+25013,Curimataú Oriental,PB,maize,2006,7000,5980
+25013,Curimataú Oriental,PB,maize,2007,12723,8254
+25013,Curimataú Oriental,PB,maize,2008,12300,9940
+25013,Curimataú Oriental,PB,maize,2009,12200,3872
+25013,Curimataú Oriental,PB,maize,2010,6430,590
+25013,Curimataú Oriental,PB,maize,2011,9139,3570
+25013,Curimataú Oriental,PB,maize,2012,3320,1236
+25013,Curimataú Oriental,PB,maize,2013,5550,3805
+25013,Curimataú Oriental,PB,maize,2014,4630,613
+25013,Curimataú Oriental,PB,maize,2015,5122,1017
+25013,Curimataú Oriental,PB,maize,2016,9200,1578
+25013,Curimataú Oriental,PB,maize,2017,7630,3274
+25013,Curimataú Oriental,PB,maize,2018,7500,4925
+25013,Curimataú Oriental,PB,maize,2019,7700,3490
+25013,Curimataú Oriental,PB,maize,2020,7700,3215
+25013,Curimataú Oriental,PB,maize,2021,5530,5070
+25013,Curimataú Oriental,PB,maize,2022,8800,4826
+25013,Curimataú Oriental,PB,maize,2023,7570,1595
+25013,Curimataú Oriental,PB,maize,2024,10250,5796
+25014,Esperança,PB,beans,1990,6600,3690
+25014,Esperança,PB,beans,1991,6650,3445
+25014,Esperança,PB,beans,1992,6700,3085
+25014,Esperança,PB,beans,1993,4610,762
+25014,Esperança,PB,beans,1994,5290,2211
+25014,Esperança,PB,beans,1995,5130,1431
+25014,Esperança,PB,beans,1996,4905,1870
+25014,Esperança,PB,beans,1997,6880,3028
+25014,Esperança,PB,beans,1998,6480,246
+25014,Esperança,PB,beans,1999,6855,1665
+25014,Esperança,PB,beans,2000,9000,5290
+25014,Esperança,PB,beans,2001,5570,1500
+25014,Esperança,PB,beans,2002,6900,1319
+25014,Esperança,PB,beans,2003,5570,2001
+25014,Esperança,PB,beans,2004,7370,4442
+25014,Esperança,PB,beans,2005,7167,3601
+25014,Esperança,PB,beans,2006,7475,5635
+25014,Esperança,PB,beans,2007,6475,5130
+25014,Esperança,PB,beans,2008,6770,4488
+25014,Esperança,PB,beans,2009,6450,1229
+25014,Esperança,PB,beans,2010,2160,182
+25014,Esperança,PB,beans,2011,6320,974
+25014,Esperança,PB,beans,2012,2410,313
+25014,Esperança,PB,beans,2013,2300,880
+25014,Esperança,PB,beans,2014,3870,1092
+25014,Esperança,PB,beans,2015,2049,605
+25014,Esperança,PB,beans,2016,2985,384
+25014,Esperança,PB,beans,2017,3290,1917
+25014,Esperança,PB,beans,2018,3635,1678
+25014,Esperança,PB,beans,2019,3145,516
+25014,Esperança,PB,beans,2020,3600,1928
+25014,Esperança,PB,beans,2021,3555,672
+25014,Esperança,PB,beans,2022,3635,1962
+25014,Esperança,PB,beans,2023,3795,1230
+25014,Esperança,PB,beans,2024,3610,575
+25014,Esperança,PB,cassava,1990,1900,14700
+25014,Esperança,PB,cassava,1991,1700,13100
+25014,Esperança,PB,cassava,1992,1700,14300
+25014,Esperança,PB,cassava,1993,1400,10600
+25014,Esperança,PB,cassava,1994,1700,11800
+25014,Esperança,PB,cassava,1995,930,7440
+25014,Esperança,PB,cassava,1996,990,8520
+25014,Esperança,PB,cassava,1997,1450,13200
+25014,Esperança,PB,cassava,1998,1350,6800
+25014,Esperança,PB,cassava,1999,1150,9200
+25014,Esperança,PB,cassava,2000,1150,9200
+25014,Esperança,PB,cassava,2001,1510,12880
+25014,Esperança,PB,cassava,2002,2033,13131
+25014,Esperança,PB,cassava,2003,1813,13769
+25014,Esperança,PB,cassava,2004,1400,11000
+25014,Esperança,PB,cassava,2005,1250,9500
+25014,Esperança,PB,cassava,2006,1240,9630
+25014,Esperança,PB,cassava,2007,1950,14400
+25014,Esperança,PB,cassava,2008,1110,8880
+25014,Esperança,PB,cassava,2009,900,7200
+25014,Esperança,PB,cassava,2010,750,4500
+25014,Esperança,PB,cassava,2011,650,5200
+25014,Esperança,PB,cassava,2012,380,1420
+25014,Esperança,PB,cassava,2013,100,730
+25014,Esperança,PB,cassava,2014,120,840
+25014,Esperança,PB,cassava,2015,220,1990
+25014,Esperança,PB,cassava,2016,170,1150
+25014,Esperança,PB,cassava,2017,185,1025
+25014,Esperança,PB,cassava,2018,150,1095
+25014,Esperança,PB,cassava,2019,160,1110
+25014,Esperança,PB,cassava,2020,180,1470
+25014,Esperança,PB,cassava,2021,185,4285
+25014,Esperança,PB,cassava,2022,206,1913
+25014,Esperança,PB,cassava,2023,200,1940
+25014,Esperança,PB,cassava,2024,240,2150
+25014,Esperança,PB,maize,1990,630,285
+25014,Esperança,PB,maize,1991,700,325
+25014,Esperança,PB,maize,1992,615,186
+25014,Esperança,PB,maize,1993,220,31
+25014,Esperança,PB,maize,1994,720,352
+25014,Esperança,PB,maize,1995,520,129
+25014,Esperança,PB,maize,1996,1260,386
+25014,Esperança,PB,maize,1997,580,173
+25014,Esperança,PB,maize,1998,470,16
+25014,Esperança,PB,maize,1999,345,79
+25014,Esperança,PB,maize,2000,1300,920
+25014,Esperança,PB,maize,2001,1270,108
+25014,Esperança,PB,maize,2002,722,166
+25014,Esperança,PB,maize,2003,650,277
+25014,Esperança,PB,maize,2004,1480,808
+25014,Esperança,PB,maize,2005,2695,653
+25014,Esperança,PB,maize,2006,1635,1024
+25014,Esperança,PB,maize,2007,2840,2218
+25014,Esperança,PB,maize,2008,3010,1947
+25014,Esperança,PB,maize,2009,1980,432
+25014,Esperança,PB,maize,2010,746,159
+25014,Esperança,PB,maize,2011,2200,620
+25014,Esperança,PB,maize,2012,990,102
+25014,Esperança,PB,maize,2013,1400,722
+25014,Esperança,PB,maize,2014,1500,382
+25014,Esperança,PB,maize,2015,1300,398
+25014,Esperança,PB,maize,2016,1537,355
+25014,Esperança,PB,maize,2017,2350,1080
+25014,Esperança,PB,maize,2018,1440,570
+25014,Esperança,PB,maize,2019,720,90
+25014,Esperança,PB,maize,2020,1640,1195
+25014,Esperança,PB,maize,2021,1650,440
+25014,Esperança,PB,maize,2022,1870,1310
+25014,Esperança,PB,maize,2023,2780,1116
+25014,Esperança,PB,maize,2024,2410,437
+25015,Brejo Paraibano,PB,beans,1990,13467,6445
+25015,Brejo Paraibano,PB,beans,1991,12610,6199
+25015,Brejo Paraibano,PB,beans,1992,13310,5594
+25015,Brejo Paraibano,PB,beans,1993,5580,1007
+25015,Brejo Paraibano,PB,beans,1994,11000,2785
+25015,Brejo Paraibano,PB,beans,1995,13400,4875
+25015,Brejo Paraibano,PB,beans,1996,5550,1706
+25015,Brejo Paraibano,PB,beans,1997,14900,8770
+25015,Brejo Paraibano,PB,beans,1998,8180,636
+25015,Brejo Paraibano,PB,beans,1999,7336,2033
+25015,Brejo Paraibano,PB,beans,2000,9886,4810
+25015,Brejo Paraibano,PB,beans,2001,11110,1922
+25015,Brejo Paraibano,PB,beans,2002,5870,2085
+25015,Brejo Paraibano,PB,beans,2003,9460,4778
+25015,Brejo Paraibano,PB,beans,2004,10835,5724
+25015,Brejo Paraibano,PB,beans,2005,7330,3340
+25015,Brejo Paraibano,PB,beans,2006,8430,5517
+25015,Brejo Paraibano,PB,beans,2007,8150,5782
+25015,Brejo Paraibano,PB,beans,2008,7990,4986
+25015,Brejo Paraibano,PB,beans,2009,8005,2638
+25015,Brejo Paraibano,PB,beans,2010,5820,1253
+25015,Brejo Paraibano,PB,beans,2011,9430,2376
+25015,Brejo Paraibano,PB,beans,2012,3520,476
+25015,Brejo Paraibano,PB,beans,2013,4920,2899
+25015,Brejo Paraibano,PB,beans,2014,5265,1749
+25015,Brejo Paraibano,PB,beans,2015,3805,789
+25015,Brejo Paraibano,PB,beans,2016,4960,951
+25015,Brejo Paraibano,PB,beans,2017,5430,2549
+25015,Brejo Paraibano,PB,beans,2018,5255,2236
+25015,Brejo Paraibano,PB,beans,2019,5315,1810
+25015,Brejo Paraibano,PB,beans,2020,5570,2844
+25015,Brejo Paraibano,PB,beans,2021,4180,1426
+25015,Brejo Paraibano,PB,beans,2022,5362,1917
+25015,Brejo Paraibano,PB,beans,2023,4850,1544
+25015,Brejo Paraibano,PB,beans,2024,5574,1998
+25015,Brejo Paraibano,PB,cassava,1990,7520,58160
+25015,Brejo Paraibano,PB,cassava,1991,8050,63900
+25015,Brejo Paraibano,PB,cassava,1992,10050,82800
+25015,Brejo Paraibano,PB,cassava,1993,7680,54300
+25015,Brejo Paraibano,PB,cassava,1994,7860,68380
+25015,Brejo Paraibano,PB,cassava,1995,10960,89180
+25015,Brejo Paraibano,PB,cassava,1996,3525,20865
+25015,Brejo Paraibano,PB,cassava,1997,9870,80900
+25015,Brejo Paraibano,PB,cassava,1998,3840,16120
+25015,Brejo Paraibano,PB,cassava,1999,5810,46580
+25015,Brejo Paraibano,PB,cassava,2000,6467,52590
+25015,Brejo Paraibano,PB,cassava,2001,5857,45910
+25015,Brejo Paraibano,PB,cassava,2002,5860,45340
+25015,Brejo Paraibano,PB,cassava,2003,6044,48705
+25015,Brejo Paraibano,PB,cassava,2004,6328,44930
+25015,Brejo Paraibano,PB,cassava,2005,5550,46600
+25015,Brejo Paraibano,PB,cassava,2006,5910,50500
+25015,Brejo Paraibano,PB,cassava,2007,5076,43258
+25015,Brejo Paraibano,PB,cassava,2008,5005,43470
+25015,Brejo Paraibano,PB,cassava,2009,4125,34000
+25015,Brejo Paraibano,PB,cassava,2010,4225,36460
+25015,Brejo Paraibano,PB,cassava,2011,3590,31880
+25015,Brejo Paraibano,PB,cassava,2012,2710,20640
+25015,Brejo Paraibano,PB,cassava,2013,1600,14550
+25015,Brejo Paraibano,PB,cassava,2014,1520,14080
+25015,Brejo Paraibano,PB,cassava,2015,1980,15720
+25015,Brejo Paraibano,PB,cassava,2016,1840,15990
+25015,Brejo Paraibano,PB,cassava,2017,1794,15840
+25015,Brejo Paraibano,PB,cassava,2018,1430,12350
+25015,Brejo Paraibano,PB,cassava,2019,1240,10842
+25015,Brejo Paraibano,PB,cassava,2020,1181,10349
+25015,Brejo Paraibano,PB,cassava,2021,1130,9380
+25015,Brejo Paraibano,PB,cassava,2022,1170,10145
+25015,Brejo Paraibano,PB,cassava,2023,1075,9150
+25015,Brejo Paraibano,PB,cassava,2024,1307,11693
+25015,Brejo Paraibano,PB,maize,1990,9600,5035
+25015,Brejo Paraibano,PB,maize,1991,9850,5315
+25015,Brejo Paraibano,PB,maize,1992,10050,5115
+25015,Brejo Paraibano,PB,maize,1993,3920,870
+25015,Brejo Paraibano,PB,maize,1994,9360,5960
+25015,Brejo Paraibano,PB,maize,1995,10700,5450
+25015,Brejo Paraibano,PB,maize,1996,5293,2610
+25015,Brejo Paraibano,PB,maize,1997,11050,10020
+25015,Brejo Paraibano,PB,maize,1998,4500,420
+25015,Brejo Paraibano,PB,maize,1999,5050,1601
+25015,Brejo Paraibano,PB,maize,2000,7260,4610
+25015,Brejo Paraibano,PB,maize,2001,5784,665
+25015,Brejo Paraibano,PB,maize,2002,4690,2141
+25015,Brejo Paraibano,PB,maize,2003,5650,3211
+25015,Brejo Paraibano,PB,maize,2004,6073,3161
+25015,Brejo Paraibano,PB,maize,2005,4490,2834
+25015,Brejo Paraibano,PB,maize,2006,4700,3682
+25015,Brejo Paraibano,PB,maize,2007,4770,3641
+25015,Brejo Paraibano,PB,maize,2008,5050,3565
+25015,Brejo Paraibano,PB,maize,2009,5020,1910
+25015,Brejo Paraibano,PB,maize,2010,3990,704
+25015,Brejo Paraibano,PB,maize,2011,4730,1768
+25015,Brejo Paraibano,PB,maize,2012,2160,383
+25015,Brejo Paraibano,PB,maize,2013,3200,2045
+25015,Brejo Paraibano,PB,maize,2014,3230,1132
+25015,Brejo Paraibano,PB,maize,2015,3870,536
+25015,Brejo Paraibano,PB,maize,2016,4190,1044
+25015,Brejo Paraibano,PB,maize,2017,3440,1966
+25015,Brejo Paraibano,PB,maize,2018,3920,2342
+25015,Brejo Paraibano,PB,maize,2019,2360,1501
+25015,Brejo Paraibano,PB,maize,2020,2780,2692
+25015,Brejo Paraibano,PB,maize,2021,3190,1888
+25015,Brejo Paraibano,PB,maize,2022,3330,2866
+25015,Brejo Paraibano,PB,maize,2023,3250,2502
+25015,Brejo Paraibano,PB,maize,2024,4530,2960
+25016,Guarabira,PB,beans,1990,14900,5422
+25016,Guarabira,PB,beans,1991,12480,5502
+25016,Guarabira,PB,beans,1992,12280,5472
+25016,Guarabira,PB,beans,1993,4810,1058
+25016,Guarabira,PB,beans,1994,8660,2704
+25016,Guarabira,PB,beans,1995,11280,5075
+25016,Guarabira,PB,beans,1996,4740,1500
+25016,Guarabira,PB,beans,1997,9150,4965
+25016,Guarabira,PB,beans,1998,2760,876
+25016,Guarabira,PB,beans,1999,2645,898
+25016,Guarabira,PB,beans,2000,3930,987
+25016,Guarabira,PB,beans,2001,3180,477
+25016,Guarabira,PB,beans,2002,3630,1288
+25016,Guarabira,PB,beans,2003,4190,2031
+25016,Guarabira,PB,beans,2004,4520,2253
+25016,Guarabira,PB,beans,2005,3720,1748
+25016,Guarabira,PB,beans,2006,3505,1684
+25016,Guarabira,PB,beans,2007,3571,1702
+25016,Guarabira,PB,beans,2008,3930,1866
+25016,Guarabira,PB,beans,2009,3870,889
+25016,Guarabira,PB,beans,2010,965,235
+25016,Guarabira,PB,beans,2011,4700,2115
+25016,Guarabira,PB,beans,2012,3163,322
+25016,Guarabira,PB,beans,2013,4275,2638
+25016,Guarabira,PB,beans,2014,4360,433
+25016,Guarabira,PB,beans,2015,3655,590
+25016,Guarabira,PB,beans,2016,3480,748
+25016,Guarabira,PB,beans,2017,3415,1883
+25016,Guarabira,PB,beans,2018,2985,1373
+25016,Guarabira,PB,beans,2019,2280,983
+25016,Guarabira,PB,beans,2020,3350,1764
+25016,Guarabira,PB,beans,2021,3214,1792
+25016,Guarabira,PB,beans,2022,3439,827
+25016,Guarabira,PB,beans,2023,3470,1395
+25016,Guarabira,PB,beans,2024,2740,1111
+25016,Guarabira,PB,cassava,1990,9000,88000
+25016,Guarabira,PB,cassava,1991,7700,67650
+25016,Guarabira,PB,cassava,1992,7700,67650
+25016,Guarabira,PB,cassava,1993,2930,15400
+25016,Guarabira,PB,cassava,1994,5150,44820
+25016,Guarabira,PB,cassava,1995,7030,59020
+25016,Guarabira,PB,cassava,1996,3920,17620
+25016,Guarabira,PB,cassava,1997,5830,36480
+25016,Guarabira,PB,cassava,1998,2185,16060
+25016,Guarabira,PB,cassava,1999,2910,29020
+25016,Guarabira,PB,cassava,2000,3180,31160
+25016,Guarabira,PB,cassava,2001,2176,20238
+25016,Guarabira,PB,cassava,2002,2870,28620
+25016,Guarabira,PB,cassava,2003,3213,31877
+25016,Guarabira,PB,cassava,2004,3213,31884
+25016,Guarabira,PB,cassava,2005,4103,41404
+25016,Guarabira,PB,cassava,2006,4103,41404
+25016,Guarabira,PB,cassava,2007,4103,41404
+25016,Guarabira,PB,cassava,2008,4161,42024
+25016,Guarabira,PB,cassava,2009,4201,37275
+25016,Guarabira,PB,cassava,2010,3401,31960
+25016,Guarabira,PB,cassava,2011,3478,35110
+25016,Guarabira,PB,cassava,2012,3313,30134
+25016,Guarabira,PB,cassava,2013,2370,21220
+25016,Guarabira,PB,cassava,2014,2170,14340
+25016,Guarabira,PB,cassava,2015,2400,17350
+25016,Guarabira,PB,cassava,2016,2200,20460
+25016,Guarabira,PB,cassava,2017,2255,21320
+25016,Guarabira,PB,cassava,2018,2420,23590
+25016,Guarabira,PB,cassava,2019,2445,22070
+25016,Guarabira,PB,cassava,2020,2240,19240
+25016,Guarabira,PB,cassava,2021,2074,17688
+25016,Guarabira,PB,cassava,2022,2189,18971
+25016,Guarabira,PB,cassava,2023,2250,19330
+25016,Guarabira,PB,cassava,2024,2095,18205
+25016,Guarabira,PB,maize,1990,9600,4400
+25016,Guarabira,PB,maize,1991,7900,3950
+25016,Guarabira,PB,maize,1992,8000,4000
+25016,Guarabira,PB,maize,1993,3390,971
+25016,Guarabira,PB,maize,1994,7000,3950
+25016,Guarabira,PB,maize,1995,10050,5190
+25016,Guarabira,PB,maize,1996,5740,4302
+25016,Guarabira,PB,maize,1997,8380,6104
+25016,Guarabira,PB,maize,1998,2180,699
+25016,Guarabira,PB,maize,1999,2415,1354
+25016,Guarabira,PB,maize,2000,3385,1520
+25016,Guarabira,PB,maize,2001,3855,392
+25016,Guarabira,PB,maize,2002,4440,2210
+25016,Guarabira,PB,maize,2003,4620,3008
+25016,Guarabira,PB,maize,2004,4770,2987
+25016,Guarabira,PB,maize,2005,2880,1740
+25016,Guarabira,PB,maize,2006,3110,1889
+25016,Guarabira,PB,maize,2007,2845,1725
+25016,Guarabira,PB,maize,2008,3190,1944
+25016,Guarabira,PB,maize,2009,3400,1250
+25016,Guarabira,PB,maize,2010,755,178
+25016,Guarabira,PB,maize,2011,5050,3265
+25016,Guarabira,PB,maize,2012,2790,2697
+25016,Guarabira,PB,maize,2013,5780,9510
+25016,Guarabira,PB,maize,2014,4180,4572
+25016,Guarabira,PB,maize,2015,3537,1282
+25016,Guarabira,PB,maize,2016,3840,984
+25016,Guarabira,PB,maize,2017,3390,2354
+25016,Guarabira,PB,maize,2018,2345,1564
+25016,Guarabira,PB,maize,2019,2385,1583
+25016,Guarabira,PB,maize,2020,2430,2198
+25016,Guarabira,PB,maize,2021,2950,2400
+25016,Guarabira,PB,maize,2022,3330,2279
+25016,Guarabira,PB,maize,2023,3200,2194
+25016,Guarabira,PB,maize,2024,2890,2706
+25017,Campina Grande,PB,beans,1990,15640,5358
+25017,Campina Grande,PB,beans,1991,14650,4213
+25017,Campina Grande,PB,beans,1992,18950,6482
+25017,Campina Grande,PB,beans,1993,14430,2498
+25017,Campina Grande,PB,beans,1994,23970,8058
+25017,Campina Grande,PB,beans,1995,19870,3771
+25017,Campina Grande,PB,beans,1996,14250,3225
+25017,Campina Grande,PB,beans,1997,12430,3318
+25017,Campina Grande,PB,beans,1998,11681,446
+25017,Campina Grande,PB,beans,1999,11260,981
+25017,Campina Grande,PB,beans,2000,19135,9804
+25017,Campina Grande,PB,beans,2001,18030,976
+25017,Campina Grande,PB,beans,2002,15000,4985
+25017,Campina Grande,PB,beans,2003,16070,5207
+25017,Campina Grande,PB,beans,2004,18950,6271
+25017,Campina Grande,PB,beans,2005,16070,5769
+25017,Campina Grande,PB,beans,2006,16420,9923
+25017,Campina Grande,PB,beans,2007,10170,5720
+25017,Campina Grande,PB,beans,2008,14300,7640
+25017,Campina Grande,PB,beans,2009,14700,6750
+25017,Campina Grande,PB,beans,2010,9450,2595
+25017,Campina Grande,PB,beans,2011,14200,3570
+25017,Campina Grande,PB,beans,2012,10710,459
+25017,Campina Grande,PB,beans,2013,10448,3873
+25017,Campina Grande,PB,beans,2014,10690,2684
+25017,Campina Grande,PB,beans,2015,5954,552
+25017,Campina Grande,PB,beans,2016,5890,543
+25017,Campina Grande,PB,beans,2017,5835,1726
+25017,Campina Grande,PB,beans,2018,7320,1566
+25017,Campina Grande,PB,beans,2019,6145,639
+25017,Campina Grande,PB,beans,2020,5959,1906
+25017,Campina Grande,PB,beans,2021,5470,417
+25017,Campina Grande,PB,beans,2022,6270,2050
+25017,Campina Grande,PB,beans,2023,5835,1403
+25017,Campina Grande,PB,beans,2024,5669,1595
+25017,Campina Grande,PB,cassava,1990,4220,29310
+25017,Campina Grande,PB,cassava,1991,3970,29310
+25017,Campina Grande,PB,cassava,1992,5640,45920
+25017,Campina Grande,PB,cassava,1993,4470,33650
+25017,Campina Grande,PB,cassava,1994,4820,41620
+25017,Campina Grande,PB,cassava,1995,3470,21720
+25017,Campina Grande,PB,cassava,1996,3040,21700
+25017,Campina Grande,PB,cassava,1997,1950,15170
+25017,Campina Grande,PB,cassava,1998,2650,6462
+25017,Campina Grande,PB,cassava,1999,2806,4398
+25017,Campina Grande,PB,cassava,2000,969,6456
+25017,Campina Grande,PB,cassava,2001,2151,13076
+25017,Campina Grande,PB,cassava,2002,2186,19043
+25017,Campina Grande,PB,cassava,2003,2108,18170
+25017,Campina Grande,PB,cassava,2004,2760,23595
+25017,Campina Grande,PB,cassava,2005,2440,20995
+25017,Campina Grande,PB,cassava,2006,2647,23050
+25017,Campina Grande,PB,cassava,2007,2647,23050
+25017,Campina Grande,PB,cassava,2008,3920,39480
+25017,Campina Grande,PB,cassava,2009,3900,39160
+25017,Campina Grande,PB,cassava,2010,3850,38660
+25017,Campina Grande,PB,cassava,2011,3190,31900
+25017,Campina Grande,PB,cassava,2012,2375,12450
+25017,Campina Grande,PB,cassava,2013,970,8480
+25017,Campina Grande,PB,cassava,2014,1110,10000
+25017,Campina Grande,PB,cassava,2015,1135,6135
+25017,Campina Grande,PB,cassava,2016,735,6034
+25017,Campina Grande,PB,cassava,2017,1260,11890
+25017,Campina Grande,PB,cassava,2018,1415,13175
+25017,Campina Grande,PB,cassava,2019,1577,14010
+25017,Campina Grande,PB,cassava,2020,1477,13377
+25017,Campina Grande,PB,cassava,2021,1267,9472
+25017,Campina Grande,PB,cassava,2022,1140,9670
+25017,Campina Grande,PB,cassava,2023,1161,10570
+25017,Campina Grande,PB,cassava,2024,1238,11432
+25017,Campina Grande,PB,maize,1990,16900,6224
+25017,Campina Grande,PB,maize,1991,15350,5280
+25017,Campina Grande,PB,maize,1992,14900,4730
+25017,Campina Grande,PB,maize,1993,10720,970
+25017,Campina Grande,PB,maize,1994,21350,15295
+25017,Campina Grande,PB,maize,1995,15190,9845
+25017,Campina Grande,PB,maize,1996,14305,7692
+25017,Campina Grande,PB,maize,1997,12450,5934
+25017,Campina Grande,PB,maize,1998,7100,84
+25017,Campina Grande,PB,maize,1999,8172,328
+25017,Campina Grande,PB,maize,2000,14270,8982
+25017,Campina Grande,PB,maize,2001,13630,802
+25017,Campina Grande,PB,maize,2002,10300,4466
+25017,Campina Grande,PB,maize,2003,10750,6323
+25017,Campina Grande,PB,maize,2004,13400,5020
+25017,Campina Grande,PB,maize,2005,13450,5380
+25017,Campina Grande,PB,maize,2006,12335,8621
+25017,Campina Grande,PB,maize,2007,8325,4918
+25017,Campina Grande,PB,maize,2008,11400,7910
+25017,Campina Grande,PB,maize,2009,11250,5488
+25017,Campina Grande,PB,maize,2010,9200,2530
+25017,Campina Grande,PB,maize,2011,10050,3068
+25017,Campina Grande,PB,maize,2012,8310,218
+25017,Campina Grande,PB,maize,2013,7300,2779
+25017,Campina Grande,PB,maize,2014,8550,2345
+25017,Campina Grande,PB,maize,2015,4875,543
+25017,Campina Grande,PB,maize,2016,5930,531
+25017,Campina Grande,PB,maize,2017,5096,2239
+25017,Campina Grande,PB,maize,2018,6980,1962
+25017,Campina Grande,PB,maize,2019,4050,356
+25017,Campina Grande,PB,maize,2020,5412,2207
+25017,Campina Grande,PB,maize,2021,5630,382
+25017,Campina Grande,PB,maize,2022,6150,5200
+25017,Campina Grande,PB,maize,2023,5870,2949
+25017,Campina Grande,PB,maize,2024,5370,2187
+25018,Itabaiana,PB,beans,1990,15560,5916
+25018,Itabaiana,PB,beans,1991,16030,6759
+25018,Itabaiana,PB,beans,1992,16380,2145
+25018,Itabaiana,PB,beans,1993,8250,989
+25018,Itabaiana,PB,beans,1994,11750,2580
+25018,Itabaiana,PB,beans,1995,10960,2917
+25018,Itabaiana,PB,beans,1996,9650,2564
+25018,Itabaiana,PB,beans,1997,14600,7817
+25018,Itabaiana,PB,beans,1998,2477,227
+25018,Itabaiana,PB,beans,1999,4872,331
+25018,Itabaiana,PB,beans,2000,10060,3099
+25018,Itabaiana,PB,beans,2001,4342,921
+25018,Itabaiana,PB,beans,2002,3037,1003
+25018,Itabaiana,PB,beans,2003,5020,2668
+25018,Itabaiana,PB,beans,2004,6200,2097
+25018,Itabaiana,PB,beans,2005,5440,1608
+25018,Itabaiana,PB,beans,2006,5920,2368
+25018,Itabaiana,PB,beans,2007,5870,2764
+25018,Itabaiana,PB,beans,2008,6950,2519
+25018,Itabaiana,PB,beans,2009,6650,1647
+25018,Itabaiana,PB,beans,2010,3420,209
+25018,Itabaiana,PB,beans,2011,5893,1057
+25018,Itabaiana,PB,beans,2012,2150,254
+25018,Itabaiana,PB,beans,2013,5500,2655
+25018,Itabaiana,PB,beans,2014,4255,1281
+25018,Itabaiana,PB,beans,2015,4447,1024
+25018,Itabaiana,PB,beans,2016,4030,498
+25018,Itabaiana,PB,beans,2017,4550,1364
+25018,Itabaiana,PB,beans,2018,3535,1358
+25018,Itabaiana,PB,beans,2019,3199,657
+25018,Itabaiana,PB,beans,2020,4405,1778
+25018,Itabaiana,PB,beans,2021,3322,583
+25018,Itabaiana,PB,beans,2022,3806,977
+25018,Itabaiana,PB,beans,2023,3202,760
+25018,Itabaiana,PB,beans,2024,2836,766
+25018,Itabaiana,PB,cassava,1990,2960,30030
+25018,Itabaiana,PB,cassava,1991,3010,33230
+25018,Itabaiana,PB,cassava,1992,2980,31380
+25018,Itabaiana,PB,cassava,1993,2095,15811
+25018,Itabaiana,PB,cassava,1994,2355,24080
+25018,Itabaiana,PB,cassava,1995,2157,21213
+25018,Itabaiana,PB,cassava,1996,1587,13888
+25018,Itabaiana,PB,cassava,1997,2542,29828
+25018,Itabaiana,PB,cassava,1998,1127,3680
+25018,Itabaiana,PB,cassava,1999,1048,2616
+25018,Itabaiana,PB,cassava,2000,1860,7682
+25018,Itabaiana,PB,cassava,2001,1035,7037
+25018,Itabaiana,PB,cassava,2002,861,7946
+25018,Itabaiana,PB,cassava,2003,732,7388
+25018,Itabaiana,PB,cassava,2004,1019,11944
+25018,Itabaiana,PB,cassava,2005,1044,9672
+25018,Itabaiana,PB,cassava,2006,1680,19660
+25018,Itabaiana,PB,cassava,2007,970,10530
+25018,Itabaiana,PB,cassava,2008,1545,20760
+25018,Itabaiana,PB,cassava,2009,1465,20120
+25018,Itabaiana,PB,cassava,2010,1375,16280
+25018,Itabaiana,PB,cassava,2011,970,9750
+25018,Itabaiana,PB,cassava,2012,844,6602
+25018,Itabaiana,PB,cassava,2013,844,9527
+25018,Itabaiana,PB,cassava,2014,933,7255
+25018,Itabaiana,PB,cassava,2015,1277,13270
+25018,Itabaiana,PB,cassava,2016,1017,7895
+25018,Itabaiana,PB,cassava,2017,985,7988
+25018,Itabaiana,PB,cassava,2018,800,6417
+25018,Itabaiana,PB,cassava,2019,751,6447
+25018,Itabaiana,PB,cassava,2020,822,8100
+25018,Itabaiana,PB,cassava,2021,581,4924
+25018,Itabaiana,PB,cassava,2022,679,5810
+25018,Itabaiana,PB,cassava,2023,758,8569
+25018,Itabaiana,PB,cassava,2024,693,7895
+25018,Itabaiana,PB,maize,1990,17100,10600
+25018,Itabaiana,PB,maize,1991,17000,7810
+25018,Itabaiana,PB,maize,1992,17850,5320
+25018,Itabaiana,PB,maize,1993,5250,317
+25018,Itabaiana,PB,maize,1994,15100,20730
+25018,Itabaiana,PB,maize,1995,14700,9370
+25018,Itabaiana,PB,maize,1996,13066,11441
+25018,Itabaiana,PB,maize,1997,18500,20350
+25018,Itabaiana,PB,maize,1998,2575,112
+25018,Itabaiana,PB,maize,1999,7912,297
+25018,Itabaiana,PB,maize,2000,13060,6990
+25018,Itabaiana,PB,maize,2001,4867,463
+25018,Itabaiana,PB,maize,2002,6060,2030
+25018,Itabaiana,PB,maize,2003,8175,9705
+25018,Itabaiana,PB,maize,2004,9150,5578
+25018,Itabaiana,PB,maize,2005,8750,4427
+25018,Itabaiana,PB,maize,2006,6700,4174
+25018,Itabaiana,PB,maize,2007,8760,11022
+25018,Itabaiana,PB,maize,2008,10850,11500
+25018,Itabaiana,PB,maize,2009,11050,7910
+25018,Itabaiana,PB,maize,2010,3140,429
+25018,Itabaiana,PB,maize,2011,9340,3510
+25018,Itabaiana,PB,maize,2012,2815,260
+25018,Itabaiana,PB,maize,2013,5230,3108
+25018,Itabaiana,PB,maize,2014,5433,3678
+25018,Itabaiana,PB,maize,2015,7072,3806
+25018,Itabaiana,PB,maize,2016,5780,822
+25018,Itabaiana,PB,maize,2017,6020,3837
+25018,Itabaiana,PB,maize,2018,6090,5098
+25018,Itabaiana,PB,maize,2019,6590,1221
+25018,Itabaiana,PB,maize,2020,5710,4947
+25018,Itabaiana,PB,maize,2021,5275,2027
+25018,Itabaiana,PB,maize,2022,6620,7801
+25018,Itabaiana,PB,maize,2023,6180,4376
+25018,Itabaiana,PB,maize,2024,5900,3214
+25019,Umbuzeiro,PB,beans,1990,7500,2535
+25019,Umbuzeiro,PB,beans,1991,7500,1595
+25019,Umbuzeiro,PB,beans,1992,7180,769
+25019,Umbuzeiro,PB,beans,1993,1610,73
+25019,Umbuzeiro,PB,beans,1994,6400,2213
+25019,Umbuzeiro,PB,beans,1995,6680,1719
+25019,Umbuzeiro,PB,beans,1996,4180,1268
+25019,Umbuzeiro,PB,beans,1997,4300,1680
+25019,Umbuzeiro,PB,beans,1998,500,4
+25019,Umbuzeiro,PB,beans,1999,3190,96
+25019,Umbuzeiro,PB,beans,2000,3450,953
+25019,Umbuzeiro,PB,beans,2001,2750,248
+25019,Umbuzeiro,PB,beans,2002,2300,352
+25019,Umbuzeiro,PB,beans,2003,3150,645
+25019,Umbuzeiro,PB,beans,2004,3240,991
+25019,Umbuzeiro,PB,beans,2005,3240,745
+25019,Umbuzeiro,PB,beans,2006,3120,1210
+25019,Umbuzeiro,PB,beans,2007,1965,724
+25019,Umbuzeiro,PB,beans,2008,3590,1076
+25019,Umbuzeiro,PB,beans,2009,3590,1050
+25019,Umbuzeiro,PB,beans,2010,1180,126
+25019,Umbuzeiro,PB,beans,2011,4260,1118
+25019,Umbuzeiro,PB,beans,2012,2320,173
+25019,Umbuzeiro,PB,beans,2013,2170,729
+25019,Umbuzeiro,PB,beans,2014,1760,290
+25019,Umbuzeiro,PB,beans,2015,1839,191
+25019,Umbuzeiro,PB,beans,2016,1850,162
+25019,Umbuzeiro,PB,beans,2017,3220,678
+25019,Umbuzeiro,PB,beans,2018,2400,204
+25019,Umbuzeiro,PB,beans,2019,1645,82
+25019,Umbuzeiro,PB,beans,2020,1500,347
+25019,Umbuzeiro,PB,beans,2021,1034,96
+25019,Umbuzeiro,PB,beans,2022,1680,381
+25019,Umbuzeiro,PB,beans,2023,1710,368
+25019,Umbuzeiro,PB,beans,2024,1731,444
+25019,Umbuzeiro,PB,cassava,1990,420,2610
+25019,Umbuzeiro,PB,cassava,1991,420,2610
+25019,Umbuzeiro,PB,cassava,1992,420,2710
+25019,Umbuzeiro,PB,cassava,1993,370,1555
+25019,Umbuzeiro,PB,cassava,1994,320,2560
+25019,Umbuzeiro,PB,cassava,1995,310,2280
+25019,Umbuzeiro,PB,cassava,1996,200,1510
+25019,Umbuzeiro,PB,cassava,1997,190,1490
+25019,Umbuzeiro,PB,cassava,1998,105,326
+25019,Umbuzeiro,PB,cassava,1999,25,114
+25019,Umbuzeiro,PB,cassava,2000,65,310
+25019,Umbuzeiro,PB,cassava,2001,32,198
+25019,Umbuzeiro,PB,cassava,2002,60,560
+25019,Umbuzeiro,PB,cassava,2003,40,380
+25019,Umbuzeiro,PB,cassava,2004,46,400
+25019,Umbuzeiro,PB,cassava,2005,54,472
+25019,Umbuzeiro,PB,cassava,2006,64,640
+25019,Umbuzeiro,PB,cassava,2007,74,740
+25019,Umbuzeiro,PB,cassava,2008,114,1140
+25019,Umbuzeiro,PB,cassava,2009,124,1240
+25019,Umbuzeiro,PB,cassava,2010,125,1050
+25019,Umbuzeiro,PB,cassava,2011,93,872
+25019,Umbuzeiro,PB,cassava,2012,88,632
+25019,Umbuzeiro,PB,cassava,2013,68,542
+25019,Umbuzeiro,PB,cassava,2014,161,1308
+25019,Umbuzeiro,PB,cassava,2015,39,234
+25019,Umbuzeiro,PB,cassava,2016,98,812
+25019,Umbuzeiro,PB,cassava,2017,145,785
+25019,Umbuzeiro,PB,cassava,2018,80,477
+25019,Umbuzeiro,PB,cassava,2019,80,580
+25019,Umbuzeiro,PB,cassava,2020,79,628
+25019,Umbuzeiro,PB,cassava,2021,54,422
+25019,Umbuzeiro,PB,cassava,2022,43,304
+25019,Umbuzeiro,PB,cassava,2023,28,221
+25019,Umbuzeiro,PB,cassava,2024,32,274
+25019,Umbuzeiro,PB,maize,1990,8200,3420
+25019,Umbuzeiro,PB,maize,1991,8200,2460
+25019,Umbuzeiro,PB,maize,1992,7300,820
+25019,Umbuzeiro,PB,maize,1993,1260,65
+25019,Umbuzeiro,PB,maize,1994,5800,3700
+25019,Umbuzeiro,PB,maize,1995,6100,2436
+25019,Umbuzeiro,PB,maize,1996,4400,1380
+25019,Umbuzeiro,PB,maize,1997,4800,3170
+25019,Umbuzeiro,PB,maize,1998,580,2
+25019,Umbuzeiro,PB,maize,1999,3190,31
+25019,Umbuzeiro,PB,maize,2000,3500,1050
+25019,Umbuzeiro,PB,maize,2001,3065,443
+25019,Umbuzeiro,PB,maize,2002,2120,340
+25019,Umbuzeiro,PB,maize,2003,2540,767
+25019,Umbuzeiro,PB,maize,2004,2500,726
+25019,Umbuzeiro,PB,maize,2005,2500,830
+25019,Umbuzeiro,PB,maize,2006,2300,770
+25019,Umbuzeiro,PB,maize,2007,1380,732
+25019,Umbuzeiro,PB,maize,2008,2800,2010
+25019,Umbuzeiro,PB,maize,2009,2800,1220
+25019,Umbuzeiro,PB,maize,2010,1120,124
+25019,Umbuzeiro,PB,maize,2011,3600,1541
+25019,Umbuzeiro,PB,maize,2012,2240,89
+25019,Umbuzeiro,PB,maize,2013,2050,792
+25019,Umbuzeiro,PB,maize,2014,1750,325
+25019,Umbuzeiro,PB,maize,2015,1547,142
+25019,Umbuzeiro,PB,maize,2016,1650,183
+25019,Umbuzeiro,PB,maize,2017,2600,821
+25019,Umbuzeiro,PB,maize,2018,2380,389
+25019,Umbuzeiro,PB,maize,2019,1755,161
+25019,Umbuzeiro,PB,maize,2020,1860,875
+25019,Umbuzeiro,PB,maize,2021,1423,130
+25019,Umbuzeiro,PB,maize,2022,1700,566
+25019,Umbuzeiro,PB,maize,2023,1710,658
+25019,Umbuzeiro,PB,maize,2024,1390,583
+25020,Litoral Norte,PB,beans,1990,1577,723
+25020,Litoral Norte,PB,beans,1991,1487,723
+25020,Litoral Norte,PB,beans,1992,1487,723
+25020,Litoral Norte,PB,beans,1993,1487,723
+25020,Litoral Norte,PB,beans,1994,2042,829
+25020,Litoral Norte,PB,beans,1995,2252,937
+25020,Litoral Norte,PB,beans,1996,1407,420
+25020,Litoral Norte,PB,beans,1997,1724,694
+25020,Litoral Norte,PB,beans,1998,597,290
+25020,Litoral Norte,PB,beans,1999,260,120
+25020,Litoral Norte,PB,beans,2000,788,221
+25020,Litoral Norte,PB,beans,2001,990,274
+25020,Litoral Norte,PB,beans,2002,1167,460
+25020,Litoral Norte,PB,beans,2003,1186,518
+25020,Litoral Norte,PB,beans,2004,1325,584
+25020,Litoral Norte,PB,beans,2005,968,430
+25020,Litoral Norte,PB,beans,2006,1059,464
+25020,Litoral Norte,PB,beans,2007,1109,484
+25020,Litoral Norte,PB,beans,2008,1034,449
+25020,Litoral Norte,PB,beans,2009,957,362
+25020,Litoral Norte,PB,beans,2010,514,153
+25020,Litoral Norte,PB,beans,2011,793,365
+25020,Litoral Norte,PB,beans,2012,538,147
+25020,Litoral Norte,PB,beans,2013,831,471
+25020,Litoral Norte,PB,beans,2014,792,358
+25020,Litoral Norte,PB,beans,2015,491,203
+25020,Litoral Norte,PB,beans,2016,562,196
+25020,Litoral Norte,PB,beans,2017,601,359
+25020,Litoral Norte,PB,beans,2018,547,327
+25020,Litoral Norte,PB,beans,2019,495,286
+25020,Litoral Norte,PB,beans,2020,487,307
+25020,Litoral Norte,PB,beans,2021,477,229
+25020,Litoral Norte,PB,beans,2022,518,294
+25020,Litoral Norte,PB,beans,2023,534,303
+25020,Litoral Norte,PB,beans,2024,436,245
+25020,Litoral Norte,PB,cassava,1990,3700,37000
+25020,Litoral Norte,PB,cassava,1991,3700,37000
+25020,Litoral Norte,PB,cassava,1992,3700,37000
+25020,Litoral Norte,PB,cassava,1993,3700,37000
+25020,Litoral Norte,PB,cassava,1994,4300,43000
+25020,Litoral Norte,PB,cassava,1995,2660,26450
+25020,Litoral Norte,PB,cassava,1996,2056,10178
+25020,Litoral Norte,PB,cassava,1997,2232,13761
+25020,Litoral Norte,PB,cassava,1998,2015,17455
+25020,Litoral Norte,PB,cassava,1999,1555,12380
+25020,Litoral Norte,PB,cassava,2000,2225,17950
+25020,Litoral Norte,PB,cassava,2001,2615,24396
+25020,Litoral Norte,PB,cassava,2002,2403,22526
+25020,Litoral Norte,PB,cassava,2003,2366,22269
+25020,Litoral Norte,PB,cassava,2004,2512,23820
+25020,Litoral Norte,PB,cassava,2005,2648,23920
+25020,Litoral Norte,PB,cassava,2006,2170,20250
+25020,Litoral Norte,PB,cassava,2007,2190,20450
+25020,Litoral Norte,PB,cassava,2008,1960,18120
+25020,Litoral Norte,PB,cassava,2009,1910,17270
+25020,Litoral Norte,PB,cassava,2010,1860,16340
+25020,Litoral Norte,PB,cassava,2011,1760,16440
+25020,Litoral Norte,PB,cassava,2012,1680,12810
+25020,Litoral Norte,PB,cassava,2013,1830,15700
+25020,Litoral Norte,PB,cassava,2014,1770,17120
+25020,Litoral Norte,PB,cassava,2015,1620,14590
+25020,Litoral Norte,PB,cassava,2016,1540,14350
+25020,Litoral Norte,PB,cassava,2017,1605,15965
+25020,Litoral Norte,PB,cassava,2018,1615,16065
+25020,Litoral Norte,PB,cassava,2019,1635,15690
+25020,Litoral Norte,PB,cassava,2020,1440,13860
+25020,Litoral Norte,PB,cassava,2021,1430,13650
+25020,Litoral Norte,PB,cassava,2022,1341,13206
+25020,Litoral Norte,PB,cassava,2023,1341,14153
+25020,Litoral Norte,PB,cassava,2024,1350,14035
+25020,Litoral Norte,PB,maize,1990,2402,1546
+25020,Litoral Norte,PB,maize,1991,2282,1546
+25020,Litoral Norte,PB,maize,1992,2282,1546
+25020,Litoral Norte,PB,maize,1993,2282,1546
+25020,Litoral Norte,PB,maize,1994,1882,1221
+25020,Litoral Norte,PB,maize,1995,1802,1165
+25020,Litoral Norte,PB,maize,1996,844,424
+25020,Litoral Norte,PB,maize,1997,1449,658
+25020,Litoral Norte,PB,maize,1998,511,295
+25020,Litoral Norte,PB,maize,1999,310,182
+25020,Litoral Norte,PB,maize,2000,793,444
+25020,Litoral Norte,PB,maize,2001,695,205
+25020,Litoral Norte,PB,maize,2002,975,717
+25020,Litoral Norte,PB,maize,2003,955,713
+25020,Litoral Norte,PB,maize,2004,1100,746
+25020,Litoral Norte,PB,maize,2005,805,571
+25020,Litoral Norte,PB,maize,2006,576,429
+25020,Litoral Norte,PB,maize,2007,766,551
+25020,Litoral Norte,PB,maize,2008,718,514
+25020,Litoral Norte,PB,maize,2009,750,492
+25020,Litoral Norte,PB,maize,2010,135,51
+25020,Litoral Norte,PB,maize,2011,615,429
+25020,Litoral Norte,PB,maize,2012,369,135
+25020,Litoral Norte,PB,maize,2013,645,551
+25020,Litoral Norte,PB,maize,2014,750,403
+25020,Litoral Norte,PB,maize,2015,324,212
+25020,Litoral Norte,PB,maize,2016,563,288
+25020,Litoral Norte,PB,maize,2017,365,317
+25020,Litoral Norte,PB,maize,2018,294,277
+25020,Litoral Norte,PB,maize,2019,294,268
+25020,Litoral Norte,PB,maize,2020,271,299
+25020,Litoral Norte,PB,maize,2021,281,251
+25020,Litoral Norte,PB,maize,2022,318,300
+25020,Litoral Norte,PB,maize,2023,312,295
+25020,Litoral Norte,PB,maize,2024,317,367
+25021,Sapé,PB,beans,1990,3245,1219
+25021,Sapé,PB,beans,1991,3110,1225
+25021,Sapé,PB,beans,1992,3160,423
+25021,Sapé,PB,beans,1993,1800,232
+25021,Sapé,PB,beans,1994,3460,1299
+25021,Sapé,PB,beans,1995,4060,1330
+25021,Sapé,PB,beans,1996,2340,794
+25021,Sapé,PB,beans,1997,2737,1749
+25021,Sapé,PB,beans,1998,453,80
+25021,Sapé,PB,beans,1999,672,55
+25021,Sapé,PB,beans,2000,1760,775
+25021,Sapé,PB,beans,2001,498,86
+25021,Sapé,PB,beans,2002,600,147
+25021,Sapé,PB,beans,2003,995,589
+25021,Sapé,PB,beans,2004,1302,501
+25021,Sapé,PB,beans,2005,1271,426
+25021,Sapé,PB,beans,2006,1538,742
+25021,Sapé,PB,beans,2007,1608,794
+25021,Sapé,PB,beans,2008,1608,692
+25021,Sapé,PB,beans,2009,1575,612
+25021,Sapé,PB,beans,2010,829,103
+25021,Sapé,PB,beans,2011,1303,326
+25021,Sapé,PB,beans,2012,350,100
+25021,Sapé,PB,beans,2013,1361,687
+25021,Sapé,PB,beans,2014,967,412
+25021,Sapé,PB,beans,2015,1065,310
+25021,Sapé,PB,beans,2016,821,343
+25021,Sapé,PB,beans,2017,768,348
+25021,Sapé,PB,beans,2018,1069,382
+25021,Sapé,PB,beans,2019,606,170
+25021,Sapé,PB,beans,2020,781,514
+25021,Sapé,PB,beans,2021,549,263
+25021,Sapé,PB,beans,2022,740,397
+25021,Sapé,PB,beans,2023,481,235
+25021,Sapé,PB,beans,2024,643,263
+25021,Sapé,PB,cassava,1990,3290,35480
+25021,Sapé,PB,cassava,1991,2940,39980
+25021,Sapé,PB,cassava,1992,2940,39980
+25021,Sapé,PB,cassava,1993,2940,25830
+25021,Sapé,PB,cassava,1994,5900,81880
+25021,Sapé,PB,cassava,1995,4700,68780
+25021,Sapé,PB,cassava,1996,4188,33389
+25021,Sapé,PB,cassava,1997,4223,38156
+25021,Sapé,PB,cassava,1998,4425,20165
+25021,Sapé,PB,cassava,1999,3935,30495
+25021,Sapé,PB,cassava,2000,6770,55570
+25021,Sapé,PB,cassava,2001,2886,25920
+25021,Sapé,PB,cassava,2002,2544,22635
+25021,Sapé,PB,cassava,2003,3429,33124
+25021,Sapé,PB,cassava,2004,4067,38565
+25021,Sapé,PB,cassava,2005,4762,43730
+25021,Sapé,PB,cassava,2006,4763,44885
+25021,Sapé,PB,cassava,2007,4793,45395
+25021,Sapé,PB,cassava,2008,4413,41285
+25021,Sapé,PB,cassava,2009,4013,37285
+25021,Sapé,PB,cassava,2010,3803,30780
+25021,Sapé,PB,cassava,2011,3790,34988
+25021,Sapé,PB,cassava,2012,3670,30610
+25021,Sapé,PB,cassava,2013,3570,30831
+25021,Sapé,PB,cassava,2014,2815,25093
+25021,Sapé,PB,cassava,2015,2825,27730
+25021,Sapé,PB,cassava,2016,2620,26400
+25021,Sapé,PB,cassava,2017,2588,26366
+25021,Sapé,PB,cassava,2018,2480,24505
+25021,Sapé,PB,cassava,2019,2550,26190
+25021,Sapé,PB,cassava,2020,2345,24360
+25021,Sapé,PB,cassava,2021,2466,22910
+25021,Sapé,PB,cassava,2022,2880,28080
+25021,Sapé,PB,cassava,2023,2895,28610
+25021,Sapé,PB,cassava,2024,3105,33490
+25021,Sapé,PB,maize,1990,2970,1863
+25021,Sapé,PB,maize,1991,2920,1377
+25021,Sapé,PB,maize,1992,2920,633
+25021,Sapé,PB,maize,1993,745,86
+25021,Sapé,PB,maize,1994,2510,1652
+25021,Sapé,PB,maize,1995,3210,2062
+25021,Sapé,PB,maize,1996,2148,1818
+25021,Sapé,PB,maize,1997,4755,5068
+25021,Sapé,PB,maize,1998,626,153
+25021,Sapé,PB,maize,1999,885,48
+25021,Sapé,PB,maize,2000,705,568
+25021,Sapé,PB,maize,2001,580,74
+25021,Sapé,PB,maize,2002,460,240
+25021,Sapé,PB,maize,2003,700,1104
+25021,Sapé,PB,maize,2004,990,706
+25021,Sapé,PB,maize,2005,1600,738
+25021,Sapé,PB,maize,2006,1365,1428
+25021,Sapé,PB,maize,2007,2115,2922
+25021,Sapé,PB,maize,2008,2525,2612
+25021,Sapé,PB,maize,2009,2505,2383
+25021,Sapé,PB,maize,2010,527,187
+25021,Sapé,PB,maize,2011,1550,587
+25021,Sapé,PB,maize,2012,1045,92
+25021,Sapé,PB,maize,2013,1291,847
+25021,Sapé,PB,maize,2014,1260,810
+25021,Sapé,PB,maize,2015,1205,438
+25021,Sapé,PB,maize,2016,655,391
+25021,Sapé,PB,maize,2017,965,748
+25021,Sapé,PB,maize,2018,1124,799
+25021,Sapé,PB,maize,2019,722,273
+25021,Sapé,PB,maize,2020,1212,1294
+25021,Sapé,PB,maize,2021,1042,715
+25021,Sapé,PB,maize,2022,467,429
+25021,Sapé,PB,maize,2023,412,426
+25021,Sapé,PB,maize,2024,632,381
+25022,João Pessoa,PB,beans,1990,497,207
+25022,João Pessoa,PB,beans,1991,520,219
+25022,João Pessoa,PB,beans,1992,520,218
+25022,João Pessoa,PB,beans,1993,520,218
+25022,João Pessoa,PB,beans,1994,520,219
+25022,João Pessoa,PB,beans,1995,531,223
+25022,João Pessoa,PB,beans,1996,165,121
+25022,João Pessoa,PB,beans,1997,151,111
+25022,João Pessoa,PB,beans,1998,-,-
+25022,João Pessoa,PB,beans,1999,15,11
+25022,João Pessoa,PB,beans,2000,45,20
+25022,João Pessoa,PB,beans,2001,12,15
+25022,João Pessoa,PB,beans,2002,12,10
+25022,João Pessoa,PB,beans,2003,14,8
+25022,João Pessoa,PB,beans,2004,41,21
+25022,João Pessoa,PB,beans,2005,41,21
+25022,João Pessoa,PB,beans,2006,30,16
+25022,João Pessoa,PB,beans,2007,30,16
+25022,João Pessoa,PB,beans,2008,21,11
+25022,João Pessoa,PB,beans,2009,17,9
+25022,João Pessoa,PB,beans,2010,23,10
+25022,João Pessoa,PB,beans,2011,23,12
+25022,João Pessoa,PB,beans,2012,25,10
+25022,João Pessoa,PB,beans,2013,46,24
+25022,João Pessoa,PB,beans,2014,33,17
+25022,João Pessoa,PB,beans,2015,10,6
+25022,João Pessoa,PB,beans,2016,32,20
+25022,João Pessoa,PB,beans,2017,27,16
+25022,João Pessoa,PB,beans,2018,29,17
+25022,João Pessoa,PB,beans,2019,33,20
+25022,João Pessoa,PB,beans,2020,32,19
+25022,João Pessoa,PB,beans,2021,37,22
+25022,João Pessoa,PB,beans,2022,39,23
+25022,João Pessoa,PB,beans,2023,39,23
+25022,João Pessoa,PB,beans,2024,43,25
+25022,João Pessoa,PB,cassava,1990,818,7760
+25022,João Pessoa,PB,cassava,1991,818,7763
+25022,João Pessoa,PB,cassava,1992,818,7760
+25022,João Pessoa,PB,cassava,1993,818,7760
+25022,João Pessoa,PB,cassava,1994,818,7760
+25022,João Pessoa,PB,cassava,1995,838,7660
+25022,João Pessoa,PB,cassava,1996,629,3681
+25022,João Pessoa,PB,cassava,1997,600,1374
+25022,João Pessoa,PB,cassava,1998,623,5000
+25022,João Pessoa,PB,cassava,1999,898,7200
+25022,João Pessoa,PB,cassava,2000,978,7840
+25022,João Pessoa,PB,cassava,2001,887,7506
+25022,João Pessoa,PB,cassava,2002,887,7506
+25022,João Pessoa,PB,cassava,2003,668,5748
+25022,João Pessoa,PB,cassava,2004,462,3926
+25022,João Pessoa,PB,cassava,2005,587,5062
+25022,João Pessoa,PB,cassava,2006,598,5150
+25022,João Pessoa,PB,cassava,2007,598,5150
+25022,João Pessoa,PB,cassava,2008,538,4610
+25022,João Pessoa,PB,cassava,2009,518,4450
+25022,João Pessoa,PB,cassava,2010,515,4420
+25022,João Pessoa,PB,cassava,2011,530,5090
+25022,João Pessoa,PB,cassava,2012,600,5990
+25022,João Pessoa,PB,cassava,2013,570,5120
+25022,João Pessoa,PB,cassava,2014,608,5710
+25022,João Pessoa,PB,cassava,2015,683,7415
+25022,João Pessoa,PB,cassava,2016,818,9080
+25022,João Pessoa,PB,cassava,2017,724,7320
+25022,João Pessoa,PB,cassava,2018,742,7360
+25022,João Pessoa,PB,cassava,2019,912,9040
+25022,João Pessoa,PB,cassava,2020,1001,10340
+25022,João Pessoa,PB,cassava,2021,1055,9953
+25022,João Pessoa,PB,cassava,2022,993,9820
+25022,João Pessoa,PB,cassava,2023,883,8710
+25022,João Pessoa,PB,cassava,2024,1273,12630
+25022,João Pessoa,PB,maize,1990,100,30
+25022,João Pessoa,PB,maize,1991,114,37
+25022,João Pessoa,PB,maize,1992,124,42
+25022,João Pessoa,PB,maize,1993,124,42
+25022,João Pessoa,PB,maize,1994,120,40
+25022,João Pessoa,PB,maize,1995,129,43
+25022,João Pessoa,PB,maize,1996,93,66
+25022,João Pessoa,PB,maize,1997,84,58
+25022,João Pessoa,PB,maize,1998,29,16
+25022,João Pessoa,PB,maize,1999,20,10
+25022,João Pessoa,PB,maize,2000,20,10
+25022,João Pessoa,PB,maize,2001,-,-
+25022,João Pessoa,PB,maize,2002,-,-
+25022,João Pessoa,PB,maize,2003,-,-
+25022,João Pessoa,PB,maize,2004,-,-
+25022,João Pessoa,PB,maize,2005,-,-
+25022,João Pessoa,PB,maize,2006,-,-
+25022,João Pessoa,PB,maize,2007,-,-
+25022,João Pessoa,PB,maize,2008,-,-
+25022,João Pessoa,PB,maize,2009,-,-
+25022,João Pessoa,PB,maize,2010,-,-
+25022,João Pessoa,PB,maize,2011,-,-
+25022,João Pessoa,PB,maize,2012,-,-
+25022,João Pessoa,PB,maize,2013,-,-
+25022,João Pessoa,PB,maize,2014,-,-
+25022,João Pessoa,PB,maize,2015,-,-
+25022,João Pessoa,PB,maize,2016,-,-
+25022,João Pessoa,PB,maize,2017,-,-
+25022,João Pessoa,PB,maize,2018,-,-
+25022,João Pessoa,PB,maize,2019,-,-
+25022,João Pessoa,PB,maize,2020,-,-
+25022,João Pessoa,PB,maize,2021,-,-
+25022,João Pessoa,PB,maize,2022,-,-
+25022,João Pessoa,PB,maize,2023,-,-
+25022,João Pessoa,PB,maize,2024,-,-
+25023,Litoral Sul,PB,beans,1990,872,426
+25023,Litoral Sul,PB,beans,1991,856,424
+25023,Litoral Sul,PB,beans,1992,856,424
+25023,Litoral Sul,PB,beans,1993,856,424
+25023,Litoral Sul,PB,beans,1994,1166,649
+25023,Litoral Sul,PB,beans,1995,1516,842
+25023,Litoral Sul,PB,beans,1996,522,239
+25023,Litoral Sul,PB,beans,1997,913,562
+25023,Litoral Sul,PB,beans,1998,260,148
+25023,Litoral Sul,PB,beans,1999,1415,446
+25023,Litoral Sul,PB,beans,2000,320,74
+25023,Litoral Sul,PB,beans,2001,99,30
+25023,Litoral Sul,PB,beans,2002,250,171
+25023,Litoral Sul,PB,beans,2003,352,127
+25023,Litoral Sul,PB,beans,2004,495,218
+25023,Litoral Sul,PB,beans,2005,495,283
+25023,Litoral Sul,PB,beans,2006,489,318
+25023,Litoral Sul,PB,beans,2007,491,304
+25023,Litoral Sul,PB,beans,2008,595,328
+25023,Litoral Sul,PB,beans,2009,775,355
+25023,Litoral Sul,PB,beans,2010,1099,222
+25023,Litoral Sul,PB,beans,2011,418,196
+25023,Litoral Sul,PB,beans,2012,247,73
+25023,Litoral Sul,PB,beans,2013,590,403
+25023,Litoral Sul,PB,beans,2014,332,186
+25023,Litoral Sul,PB,beans,2015,102,53
+25023,Litoral Sul,PB,beans,2016,237,101
+25023,Litoral Sul,PB,beans,2017,149,89
+25023,Litoral Sul,PB,beans,2018,175,85
+25023,Litoral Sul,PB,beans,2019,360,181
+25023,Litoral Sul,PB,beans,2020,405,240
+25023,Litoral Sul,PB,beans,2021,372,182
+25023,Litoral Sul,PB,beans,2022,318,197
+25023,Litoral Sul,PB,beans,2023,321,213
+25023,Litoral Sul,PB,beans,2024,346,208
+25023,Litoral Sul,PB,cassava,1990,1291,12010
+25023,Litoral Sul,PB,cassava,1991,1291,12010
+25023,Litoral Sul,PB,cassava,1992,1291,12010
+25023,Litoral Sul,PB,cassava,1993,1291,12010
+25023,Litoral Sul,PB,cassava,1994,2840,26500
+25023,Litoral Sul,PB,cassava,1995,4370,45430
+25023,Litoral Sul,PB,cassava,1996,1615,10341
+25023,Litoral Sul,PB,cassava,1997,2240,23013
+25023,Litoral Sul,PB,cassava,1998,1975,11150
+25023,Litoral Sul,PB,cassava,1999,2575,13900
+25023,Litoral Sul,PB,cassava,2000,2575,21000
+25023,Litoral Sul,PB,cassava,2001,1467,16340
+25023,Litoral Sul,PB,cassava,2002,820,8200
+25023,Litoral Sul,PB,cassava,2003,1626,18986
+25023,Litoral Sul,PB,cassava,2004,1159,11827
+25023,Litoral Sul,PB,cassava,2005,1809,17181
+25023,Litoral Sul,PB,cassava,2006,1090,11170
+25023,Litoral Sul,PB,cassava,2007,1090,11170
+25023,Litoral Sul,PB,cassava,2008,1900,21700
+25023,Litoral Sul,PB,cassava,2009,1820,20900
+25023,Litoral Sul,PB,cassava,2010,1100,10900
+25023,Litoral Sul,PB,cassava,2011,1150,12000
+25023,Litoral Sul,PB,cassava,2012,1500,13480
+25023,Litoral Sul,PB,cassava,2013,1500,14400
+25023,Litoral Sul,PB,cassava,2014,2740,27400
+25023,Litoral Sul,PB,cassava,2015,1410,14100
+25023,Litoral Sul,PB,cassava,2016,2970,31200
+25023,Litoral Sul,PB,cassava,2017,2585,24850
+25023,Litoral Sul,PB,cassava,2018,2240,20400
+25023,Litoral Sul,PB,cassava,2019,2500,24800
+25023,Litoral Sul,PB,cassava,2020,2570,27210
+25023,Litoral Sul,PB,cassava,2021,2530,26020
+25023,Litoral Sul,PB,cassava,2022,2645,27200
+25023,Litoral Sul,PB,cassava,2023,2900,30150
+25023,Litoral Sul,PB,cassava,2024,3141,38634
+25023,Litoral Sul,PB,maize,1990,282,141
+25023,Litoral Sul,PB,maize,1991,282,141
+25023,Litoral Sul,PB,maize,1992,310,155
+25023,Litoral Sul,PB,maize,1993,310,155
+25023,Litoral Sul,PB,maize,1994,710,355
+25023,Litoral Sul,PB,maize,1995,660,281
+25023,Litoral Sul,PB,maize,1996,316,164
+25023,Litoral Sul,PB,maize,1997,409,209
+25023,Litoral Sul,PB,maize,1998,190,80
+25023,Litoral Sul,PB,maize,1999,-,-
+25023,Litoral Sul,PB,maize,2000,80,56
+25023,Litoral Sul,PB,maize,2001,80,6
+25023,Litoral Sul,PB,maize,2002,30,30
+25023,Litoral Sul,PB,maize,2003,25,30
+25023,Litoral Sul,PB,maize,2004,230,138
+25023,Litoral Sul,PB,maize,2005,230,207
+25023,Litoral Sul,PB,maize,2006,300,360
+25023,Litoral Sul,PB,maize,2007,300,360
+25023,Litoral Sul,PB,maize,2008,300,360
+25023,Litoral Sul,PB,maize,2009,300,288
+25023,Litoral Sul,PB,maize,2010,50,11
+25023,Litoral Sul,PB,maize,2011,300,270
+25023,Litoral Sul,PB,maize,2012,200,100
+25023,Litoral Sul,PB,maize,2013,450,360
+25023,Litoral Sul,PB,maize,2014,50,50
+25023,Litoral Sul,PB,maize,2015,20,10
+25023,Litoral Sul,PB,maize,2016,100,80
+25023,Litoral Sul,PB,maize,2017,30,30
+25023,Litoral Sul,PB,maize,2018,50,30
+25023,Litoral Sul,PB,maize,2019,300,300
+25023,Litoral Sul,PB,maize,2020,240,288
+25023,Litoral Sul,PB,maize,2021,325,325
+25023,Litoral Sul,PB,maize,2022,305,366
+25023,Litoral Sul,PB,maize,2023,325,390
+25023,Litoral Sul,PB,maize,2024,310,374
+26001,Araripina,PE,beans,1990,40035,3597
+26001,Araripina,PE,beans,1991,64725,14122
+26001,Araripina,PE,beans,1992,79249,11472
+26001,Araripina,PE,beans,1993,61602,63
+26001,Araripina,PE,beans,1994,62466,24663
+26001,Araripina,PE,beans,1995,60198,18752
+26001,Araripina,PE,beans,1996,62061,19229
+26001,Araripina,PE,beans,1997,55880,10181
+26001,Araripina,PE,beans,1998,56629,3027
+26001,Araripina,PE,beans,1999,60513,7759
+26001,Araripina,PE,beans,2000,59981,10925
+26001,Araripina,PE,beans,2001,50802,2998
+26001,Araripina,PE,beans,2002,53820,9117
+26001,Araripina,PE,beans,2003,54250,4226
+26001,Araripina,PE,beans,2004,48510,4410
+26001,Araripina,PE,beans,2005,55130,5895
+26001,Araripina,PE,beans,2006,47100,3947
+26001,Araripina,PE,beans,2007,26208,5967
+26001,Araripina,PE,beans,2008,56930,17706
+26001,Araripina,PE,beans,2009,55930,10619
+26001,Araripina,PE,beans,2010,54400,9195
+26001,Araripina,PE,beans,2011,53730,5747
+26001,Araripina,PE,beans,2012,42700,102
+26001,Araripina,PE,beans,2013,2250,-
+26001,Araripina,PE,beans,2014,37555,2886
+26001,Araripina,PE,beans,2015,31830,1230
+26001,Araripina,PE,beans,2016,37870,2334
+26001,Araripina,PE,beans,2017,39800,2159
+26001,Araripina,PE,beans,2018,41880,12519
+26001,Araripina,PE,beans,2019,36440,4848
+26001,Araripina,PE,beans,2020,33425,10380
+26001,Araripina,PE,beans,2021,36286,3010
+26001,Araripina,PE,beans,2022,34030,10254
+26001,Araripina,PE,beans,2023,32095,1389
+26001,Araripina,PE,beans,2024,32219,11223
+26001,Araripina,PE,cassava,1990,17620,166240
+26001,Araripina,PE,cassava,1991,12990,120370
+26001,Araripina,PE,cassava,1992,11900,101350
+26001,Araripina,PE,cassava,1993,18602,65858
+26001,Araripina,PE,cassava,1994,4177,26150
+26001,Araripina,PE,cassava,1995,8605,75235
+26001,Araripina,PE,cassava,1996,16605,78850
+26001,Araripina,PE,cassava,1997,15980,72830
+26001,Araripina,PE,cassava,1998,17452,75253
+26001,Araripina,PE,cassava,1999,8470,83260
+26001,Araripina,PE,cassava,2000,7755,81095
+26001,Araripina,PE,cassava,2001,11710,85482
+26001,Araripina,PE,cassava,2002,21420,103580
+26001,Araripina,PE,cassava,2003,10820,100780
+26001,Araripina,PE,cassava,2004,10250,97800
+26001,Araripina,PE,cassava,2005,11950,116700
+26001,Araripina,PE,cassava,2006,15950,170340
+26001,Araripina,PE,cassava,2007,16100,167000
+26001,Araripina,PE,cassava,2008,35750,179950
+26001,Araripina,PE,cassava,2009,17550,190150
+26001,Araripina,PE,cassava,2010,20980,227410
+26001,Araripina,PE,cassava,2011,7360,44370
+26001,Araripina,PE,cassava,2012,7155,10150
+26001,Araripina,PE,cassava,2013,11300,53045
+26001,Araripina,PE,cassava,2014,11379,81595
+26001,Araripina,PE,cassava,2015,19080,133897
+26001,Araripina,PE,cassava,2016,18350,57975
+26001,Araripina,PE,cassava,2017,8030,45445
+26001,Araripina,PE,cassava,2018,26825,161225
+26001,Araripina,PE,cassava,2019,24850,194885
+26001,Araripina,PE,cassava,2020,23945,161588
+26001,Araripina,PE,cassava,2021,16945,131340
+26001,Araripina,PE,cassava,2022,17258,137415
+26001,Araripina,PE,cassava,2023,23410,183940
+26001,Araripina,PE,cassava,2024,27085,273445
+26001,Araripina,PE,maize,1990,32858,6598
+26001,Araripina,PE,maize,1991,65232,17956
+26001,Araripina,PE,maize,1992,80750,13391
+26001,Araripina,PE,maize,1993,62640,0
+26001,Araripina,PE,maize,1994,68920,25185
+26001,Araripina,PE,maize,1995,65500,29268
+26001,Araripina,PE,maize,1996,71680,58185
+26001,Araripina,PE,maize,1997,64200,24022
+26001,Araripina,PE,maize,1998,57200,1096
+26001,Araripina,PE,maize,1999,64100,22032
+26001,Araripina,PE,maize,2000,69440,30260
+26001,Araripina,PE,maize,2001,74000,3540
+26001,Araripina,PE,maize,2002,65500,7966
+26001,Araripina,PE,maize,2003,64200,9366
+26001,Araripina,PE,maize,2004,58600,5805
+26001,Araripina,PE,maize,2005,70500,13310
+26001,Araripina,PE,maize,2006,69600,49467
+26001,Araripina,PE,maize,2007,61400,20371
+26001,Araripina,PE,maize,2008,67500,39665
+26001,Araripina,PE,maize,2009,65800,32145
+26001,Araripina,PE,maize,2010,57550,17256
+26001,Araripina,PE,maize,2011,62000,9190
+26001,Araripina,PE,maize,2012,52200,25
+26001,Araripina,PE,maize,2013,500,-
+26001,Araripina,PE,maize,2014,45720,3025
+26001,Araripina,PE,maize,2015,47500,2916
+26001,Araripina,PE,maize,2016,43902,3070
+26001,Araripina,PE,maize,2017,49300,2211
+26001,Araripina,PE,maize,2018,50750,11716
+26001,Araripina,PE,maize,2019,52600,7679
+26001,Araripina,PE,maize,2020,58450,36848
+26001,Araripina,PE,maize,2021,57550,11308
+26001,Araripina,PE,maize,2022,63620,17941
+26001,Araripina,PE,maize,2023,60600,5175
+26001,Araripina,PE,maize,2024,63640,43754
+26002,Salgueiro,PE,beans,1990,15267,1949
+26002,Salgueiro,PE,beans,1991,17670,4909
+26002,Salgueiro,PE,beans,1992,20910,6143
+26002,Salgueiro,PE,beans,1993,8918,255
+26002,Salgueiro,PE,beans,1994,27550,9882
+26002,Salgueiro,PE,beans,1995,23785,12040
+26002,Salgueiro,PE,beans,1996,23540,13884
+26002,Salgueiro,PE,beans,1997,22660,7320
+26002,Salgueiro,PE,beans,1998,6255,807
+26002,Salgueiro,PE,beans,1999,21390,6218
+26002,Salgueiro,PE,beans,2000,19790,8363
+26002,Salgueiro,PE,beans,2001,17755,2941
+26002,Salgueiro,PE,beans,2002,18470,4771
+26002,Salgueiro,PE,beans,2003,18795,7983
+26002,Salgueiro,PE,beans,2004,18705,5636
+26002,Salgueiro,PE,beans,2005,15625,4659
+26002,Salgueiro,PE,beans,2006,20425,7334
+26002,Salgueiro,PE,beans,2007,20195,4150
+26002,Salgueiro,PE,beans,2008,19225,10251
+26002,Salgueiro,PE,beans,2009,19225,8375
+26002,Salgueiro,PE,beans,2010,17400,2143
+26002,Salgueiro,PE,beans,2011,17055,5445
+26002,Salgueiro,PE,beans,2012,14090,576
+26002,Salgueiro,PE,beans,2013,5780,357
+26002,Salgueiro,PE,beans,2014,7010,1500
+26002,Salgueiro,PE,beans,2015,6300,1077
+26002,Salgueiro,PE,beans,2016,8800,534
+26002,Salgueiro,PE,beans,2017,3950,774
+26002,Salgueiro,PE,beans,2018,5210,1379
+26002,Salgueiro,PE,beans,2019,6243,678
+26002,Salgueiro,PE,beans,2020,10923,2783
+26002,Salgueiro,PE,beans,2021,10384,1195
+26002,Salgueiro,PE,beans,2022,10103,1465
+26002,Salgueiro,PE,beans,2023,6811,392
+26002,Salgueiro,PE,beans,2024,5504,634
+26002,Salgueiro,PE,cassava,1990,724,6768
+26002,Salgueiro,PE,cassava,1991,766,7342
+26002,Salgueiro,PE,cassava,1992,1161,9282
+26002,Salgueiro,PE,cassava,1993,946,2277
+26002,Salgueiro,PE,cassava,1994,260,2600
+26002,Salgueiro,PE,cassava,1995,805,8515
+26002,Salgueiro,PE,cassava,1996,3645,20705
+26002,Salgueiro,PE,cassava,1997,2815,12835
+26002,Salgueiro,PE,cassava,1998,1706,10407
+26002,Salgueiro,PE,cassava,1999,1260,9450
+26002,Salgueiro,PE,cassava,2000,1040,9980
+26002,Salgueiro,PE,cassava,2001,1475,12190
+26002,Salgueiro,PE,cassava,2002,2195,9740
+26002,Salgueiro,PE,cassava,2003,1005,9065
+26002,Salgueiro,PE,cassava,2004,985,9025
+26002,Salgueiro,PE,cassava,2005,990,9070
+26002,Salgueiro,PE,cassava,2006,990,9070
+26002,Salgueiro,PE,cassava,2007,1085,6163
+26002,Salgueiro,PE,cassava,2008,1360,7460
+26002,Salgueiro,PE,cassava,2009,1160,7460
+26002,Salgueiro,PE,cassava,2010,670,6180
+26002,Salgueiro,PE,cassava,2011,625,6020
+26002,Salgueiro,PE,cassava,2012,400,1786
+26002,Salgueiro,PE,cassava,2013,395,480
+26002,Salgueiro,PE,cassava,2014,60,450
+26002,Salgueiro,PE,cassava,2015,200,1560
+26002,Salgueiro,PE,cassava,2016,60,480
+26002,Salgueiro,PE,cassava,2017,50,500
+26002,Salgueiro,PE,cassava,2018,205,2631
+26002,Salgueiro,PE,cassava,2019,326,1744
+26002,Salgueiro,PE,cassava,2020,272,2272
+26002,Salgueiro,PE,cassava,2021,368,3297
+26002,Salgueiro,PE,cassava,2022,257,2500
+26002,Salgueiro,PE,cassava,2023,323,3062
+26002,Salgueiro,PE,cassava,2024,336,3225
+26002,Salgueiro,PE,maize,1990,16690,3450
+26002,Salgueiro,PE,maize,1991,19000,5562
+26002,Salgueiro,PE,maize,1992,20200,6509
+26002,Salgueiro,PE,maize,1993,9200,385
+26002,Salgueiro,PE,maize,1994,27000,15432
+26002,Salgueiro,PE,maize,1995,22000,14920
+26002,Salgueiro,PE,maize,1996,21700,21892
+26002,Salgueiro,PE,maize,1997,22000,15094
+26002,Salgueiro,PE,maize,1998,4300,420
+26002,Salgueiro,PE,maize,1999,21800,1638
+26002,Salgueiro,PE,maize,2000,20900,13870
+26002,Salgueiro,PE,maize,2001,19100,3252
+26002,Salgueiro,PE,maize,2002,16900,6332
+26002,Salgueiro,PE,maize,2003,17600,8145
+26002,Salgueiro,PE,maize,2004,19800,3934
+26002,Salgueiro,PE,maize,2005,12800,2970
+26002,Salgueiro,PE,maize,2006,14820,5516
+26002,Salgueiro,PE,maize,2007,15400,3109
+26002,Salgueiro,PE,maize,2008,15900,12940
+26002,Salgueiro,PE,maize,2009,17400,12645
+26002,Salgueiro,PE,maize,2010,16200,2550
+26002,Salgueiro,PE,maize,2011,17115,9135
+26002,Salgueiro,PE,maize,2012,20015,975
+26002,Salgueiro,PE,maize,2013,5915,1095
+26002,Salgueiro,PE,maize,2014,5270,2190
+26002,Salgueiro,PE,maize,2015,4340,1666
+26002,Salgueiro,PE,maize,2016,7400,270
+26002,Salgueiro,PE,maize,2017,3850,675
+26002,Salgueiro,PE,maize,2018,4720,1425
+26002,Salgueiro,PE,maize,2019,6802,765
+26002,Salgueiro,PE,maize,2020,7730,4042
+26002,Salgueiro,PE,maize,2021,9880,4870
+26002,Salgueiro,PE,maize,2022,10780,2054
+26002,Salgueiro,PE,maize,2023,8763,762
+26002,Salgueiro,PE,maize,2024,8893,1883
+26003,Pajeú,PE,beans,1990,25625,2776
+26003,Pajeú,PE,beans,1991,87160,12397
+26003,Pajeú,PE,beans,1992,98608,10243
+26003,Pajeú,PE,beans,1993,24730,43
+26003,Pajeú,PE,beans,1994,94145,31607
+26003,Pajeú,PE,beans,1995,83415,18409
+26003,Pajeú,PE,beans,1996,82000,16707
+26003,Pajeú,PE,beans,1997,75050,15287
+26003,Pajeú,PE,beans,1998,20036,2236
+26003,Pajeú,PE,beans,1999,62970,675
+26003,Pajeú,PE,beans,2000,72800,11863
+26003,Pajeú,PE,beans,2001,64955,1243
+26003,Pajeú,PE,beans,2002,77510,18799
+26003,Pajeú,PE,beans,2003,80740,18222
+26003,Pajeú,PE,beans,2004,81700,10422
+26003,Pajeú,PE,beans,2005,72726,12536
+26003,Pajeú,PE,beans,2006,72770,23401
+26003,Pajeú,PE,beans,2007,74895,12659
+26003,Pajeú,PE,beans,2008,78237,23843
+26003,Pajeú,PE,beans,2009,78237,14568
+26003,Pajeú,PE,beans,2010,75755,2820
+26003,Pajeú,PE,beans,2011,76890,11856
+26003,Pajeú,PE,beans,2012,77366,-
+26003,Pajeú,PE,beans,2013,2906,164
+26003,Pajeú,PE,beans,2014,54400,8285
+26003,Pajeú,PE,beans,2015,53930,210
+26003,Pajeú,PE,beans,2016,51020,1472
+26003,Pajeú,PE,beans,2017,43544,5838
+26003,Pajeú,PE,beans,2018,42765,8779
+26003,Pajeú,PE,beans,2019,35640,7332
+26003,Pajeú,PE,beans,2020,35272,6844
+26003,Pajeú,PE,beans,2021,35200,5412
+26003,Pajeú,PE,beans,2022,35783,6909
+26003,Pajeú,PE,beans,2023,34889,2245
+26003,Pajeú,PE,beans,2024,32385,4325
+26003,Pajeú,PE,cassava,1990,2495,22910
+26003,Pajeú,PE,cassava,1991,1950,17940
+26003,Pajeú,PE,cassava,1992,2330,15310
+26003,Pajeú,PE,cassava,1993,2240,8020
+26003,Pajeú,PE,cassava,1994,780,5810
+26003,Pajeú,PE,cassava,1995,1050,10255
+26003,Pajeú,PE,cassava,1996,3432,11267
+26003,Pajeú,PE,cassava,1997,2890,12419
+26003,Pajeú,PE,cassava,1998,1905,9590
+26003,Pajeú,PE,cassava,1999,1485,8555
+26003,Pajeú,PE,cassava,2000,1235,9840
+26003,Pajeú,PE,cassava,2001,1718,5700
+26003,Pajeú,PE,cassava,2002,2483,11675
+26003,Pajeú,PE,cassava,2003,805,6700
+26003,Pajeú,PE,cassava,2004,868,7160
+26003,Pajeú,PE,cassava,2005,907,7680
+26003,Pajeú,PE,cassava,2006,941,8325
+26003,Pajeú,PE,cassava,2007,1052,9276
+26003,Pajeú,PE,cassava,2008,1589,7930
+26003,Pajeú,PE,cassava,2009,1055,9328
+26003,Pajeú,PE,cassava,2010,1165,9789
+26003,Pajeú,PE,cassava,2011,1127,9383
+26003,Pajeú,PE,cassava,2012,1074,3689
+26003,Pajeú,PE,cassava,2013,416,1007
+26003,Pajeú,PE,cassava,2014,220,1108
+26003,Pajeú,PE,cassava,2015,566,2695
+26003,Pajeú,PE,cassava,2016,488,2581
+26003,Pajeú,PE,cassava,2017,396,2367
+26003,Pajeú,PE,cassava,2018,450,3537
+26003,Pajeú,PE,cassava,2019,393,3152
+26003,Pajeú,PE,cassava,2020,473,4096
+26003,Pajeú,PE,cassava,2021,450,3516
+26003,Pajeú,PE,cassava,2022,525,4023
+26003,Pajeú,PE,cassava,2023,487,4028
+26003,Pajeú,PE,cassava,2024,737,6149
+26003,Pajeú,PE,maize,1990,23780,4297
+26003,Pajeú,PE,maize,1991,76700,33058
+26003,Pajeú,PE,maize,1992,101800,21382
+26003,Pajeú,PE,maize,1993,23951,57
+26003,Pajeú,PE,maize,1994,92200,95510
+26003,Pajeú,PE,maize,1995,80900,56934
+26003,Pajeú,PE,maize,1996,73600,50638
+26003,Pajeú,PE,maize,1997,74400,38940
+26003,Pajeú,PE,maize,1998,12900,12
+26003,Pajeú,PE,maize,1999,59150,735
+26003,Pajeú,PE,maize,2000,71500,26628
+26003,Pajeú,PE,maize,2001,65050,864
+26003,Pajeú,PE,maize,2002,68400,45817
+26003,Pajeú,PE,maize,2003,80400,48897
+26003,Pajeú,PE,maize,2004,81180,21585
+26003,Pajeú,PE,maize,2005,70800,46275
+26003,Pajeú,PE,maize,2006,70800,69860
+26003,Pajeú,PE,maize,2007,71200,33519
+26003,Pajeú,PE,maize,2008,73950,44714
+26003,Pajeú,PE,maize,2009,74150,50207
+26003,Pajeú,PE,maize,2010,74869,3015
+26003,Pajeú,PE,maize,2011,77480,32912
+26003,Pajeú,PE,maize,2012,76780,-
+26003,Pajeú,PE,maize,2013,1910,182
+26003,Pajeú,PE,maize,2014,56200,18228
+26003,Pajeú,PE,maize,2015,57350,89
+26003,Pajeú,PE,maize,2016,53050,1382
+26003,Pajeú,PE,maize,2017,45800,9408
+26003,Pajeú,PE,maize,2018,50200,16793
+26003,Pajeú,PE,maize,2019,42970,14866
+26003,Pajeú,PE,maize,2020,42420,14266
+26003,Pajeú,PE,maize,2021,43350,15278
+26003,Pajeú,PE,maize,2022,44250,17780
+26003,Pajeú,PE,maize,2023,41650,6055
+26003,Pajeú,PE,maize,2024,38175,12995
+26004,Sertão do Moxotó,PE,beans,1990,15485,1243
+26004,Sertão do Moxotó,PE,beans,1991,21650,1873
+26004,Sertão do Moxotó,PE,beans,1992,22880,5560
+26004,Sertão do Moxotó,PE,beans,1993,3229,183
+26004,Sertão do Moxotó,PE,beans,1994,29200,10556
+26004,Sertão do Moxotó,PE,beans,1995,22500,10605
+26004,Sertão do Moxotó,PE,beans,1996,29575,12218
+26004,Sertão do Moxotó,PE,beans,1997,19550,5368
+26004,Sertão do Moxotó,PE,beans,1998,780,14
+26004,Sertão do Moxotó,PE,beans,1999,4730,132
+26004,Sertão do Moxotó,PE,beans,2000,17240,6425
+26004,Sertão do Moxotó,PE,beans,2001,5010,1137
+26004,Sertão do Moxotó,PE,beans,2002,15870,2397
+26004,Sertão do Moxotó,PE,beans,2003,22861,1971
+26004,Sertão do Moxotó,PE,beans,2004,15490,2938
+26004,Sertão do Moxotó,PE,beans,2005,17640,8317
+26004,Sertão do Moxotó,PE,beans,2006,26340,12429
+26004,Sertão do Moxotó,PE,beans,2007,27940,12211
+26004,Sertão do Moxotó,PE,beans,2008,26590,12056
+26004,Sertão do Moxotó,PE,beans,2009,26590,11260
+26004,Sertão do Moxotó,PE,beans,2010,19770,9850
+26004,Sertão do Moxotó,PE,beans,2011,20000,8340
+26004,Sertão do Moxotó,PE,beans,2012,11400,3070
+26004,Sertão do Moxotó,PE,beans,2013,1200,720
+26004,Sertão do Moxotó,PE,beans,2014,18000,4266
+26004,Sertão do Moxotó,PE,beans,2015,13000,1104
+26004,Sertão do Moxotó,PE,beans,2016,18000,1944
+26004,Sertão do Moxotó,PE,beans,2017,18600,1149
+26004,Sertão do Moxotó,PE,beans,2018,6400,1514
+26004,Sertão do Moxotó,PE,beans,2019,10595,380
+26004,Sertão do Moxotó,PE,beans,2020,11390,2321
+26004,Sertão do Moxotó,PE,beans,2021,8825,703
+26004,Sertão do Moxotó,PE,beans,2022,9368,738
+26004,Sertão do Moxotó,PE,beans,2023,7997,519
+26004,Sertão do Moxotó,PE,beans,2024,8850,1309
+26004,Sertão do Moxotó,PE,cassava,1990,3360,20496
+26004,Sertão do Moxotó,PE,cassava,1991,3900,29140
+26004,Sertão do Moxotó,PE,cassava,1992,3650,32600
+26004,Sertão do Moxotó,PE,cassava,1993,3550,24860
+26004,Sertão do Moxotó,PE,cassava,1994,2370,21100
+26004,Sertão do Moxotó,PE,cassava,1995,3805,34000
+26004,Sertão do Moxotó,PE,cassava,1996,1963,5262
+26004,Sertão do Moxotó,PE,cassava,1997,2138,5092
+26004,Sertão do Moxotó,PE,cassava,1998,410,2030
+26004,Sertão do Moxotó,PE,cassava,1999,200,820
+26004,Sertão do Moxotó,PE,cassava,2000,280,2400
+26004,Sertão do Moxotó,PE,cassava,2001,380,2200
+26004,Sertão do Moxotó,PE,cassava,2002,970,3000
+26004,Sertão do Moxotó,PE,cassava,2003,450,2940
+26004,Sertão do Moxotó,PE,cassava,2004,710,7100
+26004,Sertão do Moxotó,PE,cassava,2005,970,7700
+26004,Sertão do Moxotó,PE,cassava,2006,1030,10300
+26004,Sertão do Moxotó,PE,cassava,2007,1020,10200
+26004,Sertão do Moxotó,PE,cassava,2008,1990,13020
+26004,Sertão do Moxotó,PE,cassava,2009,880,10420
+26004,Sertão do Moxotó,PE,cassava,2010,890,10480
+26004,Sertão do Moxotó,PE,cassava,2011,840,9780
+26004,Sertão do Moxotó,PE,cassava,2012,950,7350
+26004,Sertão do Moxotó,PE,cassava,2013,8,64
+26004,Sertão do Moxotó,PE,cassava,2014,70,575
+26004,Sertão do Moxotó,PE,cassava,2015,155,1590
+26004,Sertão do Moxotó,PE,cassava,2016,65,520
+26004,Sertão do Moxotó,PE,cassava,2017,62,584
+26004,Sertão do Moxotó,PE,cassava,2018,155,1004
+26004,Sertão do Moxotó,PE,cassava,2019,125,1508
+26004,Sertão do Moxotó,PE,cassava,2020,132,1736
+26004,Sertão do Moxotó,PE,cassava,2021,158,2257
+26004,Sertão do Moxotó,PE,cassava,2022,133,1484
+26004,Sertão do Moxotó,PE,cassava,2023,126,1434
+26004,Sertão do Moxotó,PE,cassava,2024,119,2164
+26004,Sertão do Moxotó,PE,maize,1990,23550,2575
+26004,Sertão do Moxotó,PE,maize,1991,33900,6758
+26004,Sertão do Moxotó,PE,maize,1992,39885,8127
+26004,Sertão do Moxotó,PE,maize,1993,1950,51
+26004,Sertão do Moxotó,PE,maize,1994,32800,25870
+26004,Sertão do Moxotó,PE,maize,1995,23100,14588
+26004,Sertão do Moxotó,PE,maize,1996,30592,20518
+26004,Sertão do Moxotó,PE,maize,1997,26760,15443
+26004,Sertão do Moxotó,PE,maize,1998,580,16
+26004,Sertão do Moxotó,PE,maize,1999,5700,209
+26004,Sertão do Moxotó,PE,maize,2000,16750,8700
+26004,Sertão do Moxotó,PE,maize,2001,5830,426
+26004,Sertão do Moxotó,PE,maize,2002,19800,6163
+26004,Sertão do Moxotó,PE,maize,2003,24000,4722
+26004,Sertão do Moxotó,PE,maize,2004,17300,4944
+26004,Sertão do Moxotó,PE,maize,2005,20900,12540
+26004,Sertão do Moxotó,PE,maize,2006,28100,19272
+26004,Sertão do Moxotó,PE,maize,2007,29250,17328
+26004,Sertão do Moxotó,PE,maize,2008,31050,19504
+26004,Sertão do Moxotó,PE,maize,2009,33000,23960
+26004,Sertão do Moxotó,PE,maize,2010,23900,11940
+26004,Sertão do Moxotó,PE,maize,2011,30500,19200
+26004,Sertão do Moxotó,PE,maize,2012,20300,11621
+26004,Sertão do Moxotó,PE,maize,2013,1000,480
+26004,Sertão do Moxotó,PE,maize,2014,24300,4868
+26004,Sertão do Moxotó,PE,maize,2015,13800,202
+26004,Sertão do Moxotó,PE,maize,2016,24000,139
+26004,Sertão do Moxotó,PE,maize,2017,16840,1117
+26004,Sertão do Moxotó,PE,maize,2018,9100,2450
+26004,Sertão do Moxotó,PE,maize,2019,12234,490
+26004,Sertão do Moxotó,PE,maize,2020,14900,5469
+26004,Sertão do Moxotó,PE,maize,2021,14390,2650
+26004,Sertão do Moxotó,PE,maize,2022,13590,2876
+26004,Sertão do Moxotó,PE,maize,2023,10560,1398
+26004,Sertão do Moxotó,PE,maize,2024,9845,3110
+26005,Petrolina,PE,beans,1990,14249,10470
+26005,Petrolina,PE,beans,1991,16109,9450
+26005,Petrolina,PE,beans,1992,11490,6509
+26005,Petrolina,PE,beans,1993,13590,9166
+26005,Petrolina,PE,beans,1994,18279,10622
+26005,Petrolina,PE,beans,1995,16580,12273
+26005,Petrolina,PE,beans,1996,20291,10685
+26005,Petrolina,PE,beans,1997,17440,13746
+26005,Petrolina,PE,beans,1998,6880,2582
+26005,Petrolina,PE,beans,1999,10440,4264
+26005,Petrolina,PE,beans,2000,19150,14805
+26005,Petrolina,PE,beans,2001,17770,6279
+26005,Petrolina,PE,beans,2002,17664,2755
+26005,Petrolina,PE,beans,2003,16486,4928
+26005,Petrolina,PE,beans,2004,16985,5311
+26005,Petrolina,PE,beans,2005,12361,4710
+26005,Petrolina,PE,beans,2006,11995,3851
+26005,Petrolina,PE,beans,2007,11885,2577
+26005,Petrolina,PE,beans,2008,15694,6324
+26005,Petrolina,PE,beans,2009,15434,5615
+26005,Petrolina,PE,beans,2010,10210,1247
+26005,Petrolina,PE,beans,2011,12960,3410
+26005,Petrolina,PE,beans,2012,11460,777
+26005,Petrolina,PE,beans,2013,6110,68
+26005,Petrolina,PE,beans,2014,6120,150
+26005,Petrolina,PE,beans,2015,12210,743
+26005,Petrolina,PE,beans,2016,11680,123
+26005,Petrolina,PE,beans,2017,9685,169
+26005,Petrolina,PE,beans,2018,13170,1045
+26005,Petrolina,PE,beans,2019,11550,324
+26005,Petrolina,PE,beans,2020,13870,2112
+26005,Petrolina,PE,beans,2021,11965,460
+26005,Petrolina,PE,beans,2022,12670,301
+26005,Petrolina,PE,beans,2023,12960,250
+26005,Petrolina,PE,beans,2024,14195,1315
+26005,Petrolina,PE,cassava,1990,509,3857
+26005,Petrolina,PE,cassava,1991,615,5105
+26005,Petrolina,PE,cassava,1992,937,8136
+26005,Petrolina,PE,cassava,1993,1273,8451
+26005,Petrolina,PE,cassava,1994,658,7356
+26005,Petrolina,PE,cassava,1995,913,9565
+26005,Petrolina,PE,cassava,1996,945,6110
+26005,Petrolina,PE,cassava,1997,1435,13750
+26005,Petrolina,PE,cassava,1998,1541,10325
+26005,Petrolina,PE,cassava,1999,1035,5632
+26005,Petrolina,PE,cassava,2000,435,2850
+26005,Petrolina,PE,cassava,2001,424,4393
+26005,Petrolina,PE,cassava,2002,735,5548
+26005,Petrolina,PE,cassava,2003,410,4420
+26005,Petrolina,PE,cassava,2004,950,11605
+26005,Petrolina,PE,cassava,2005,1310,16490
+26005,Petrolina,PE,cassava,2006,990,11510
+26005,Petrolina,PE,cassava,2007,835,8860
+26005,Petrolina,PE,cassava,2008,1425,10220
+26005,Petrolina,PE,cassava,2009,805,9660
+26005,Petrolina,PE,cassava,2010,880,10080
+26005,Petrolina,PE,cassava,2011,1285,12684
+26005,Petrolina,PE,cassava,2012,1415,5574
+26005,Petrolina,PE,cassava,2013,730,4712
+26005,Petrolina,PE,cassava,2014,1190,8450
+26005,Petrolina,PE,cassava,2015,2961,15792
+26005,Petrolina,PE,cassava,2016,1375,10992
+26005,Petrolina,PE,cassava,2017,922,10014
+26005,Petrolina,PE,cassava,2018,1070,11700
+26005,Petrolina,PE,cassava,2019,1160,8200
+26005,Petrolina,PE,cassava,2020,1133,8722
+26005,Petrolina,PE,cassava,2021,1309,10862
+26005,Petrolina,PE,cassava,2022,1305,10632
+26005,Petrolina,PE,cassava,2023,1905,19909
+26005,Petrolina,PE,cassava,2024,2500,30952
+26005,Petrolina,PE,maize,1990,6168,1353
+26005,Petrolina,PE,maize,1991,4385,2196
+26005,Petrolina,PE,maize,1992,9750,721
+26005,Petrolina,PE,maize,1993,8510,389
+26005,Petrolina,PE,maize,1994,9835,2933
+26005,Petrolina,PE,maize,1995,9980,5327
+26005,Petrolina,PE,maize,1996,20731,10432
+26005,Petrolina,PE,maize,1997,13780,11068
+26005,Petrolina,PE,maize,1998,6065,2165
+26005,Petrolina,PE,maize,1999,7650,1440
+26005,Petrolina,PE,maize,2000,17005,15524
+26005,Petrolina,PE,maize,2001,15715,3731
+26005,Petrolina,PE,maize,2002,1200,80
+26005,Petrolina,PE,maize,2003,15900,1616
+26005,Petrolina,PE,maize,2004,15760,2290
+26005,Petrolina,PE,maize,2005,10620,3970
+26005,Petrolina,PE,maize,2006,10200,2372
+26005,Petrolina,PE,maize,2007,10200,1102
+26005,Petrolina,PE,maize,2008,12810,2408
+26005,Petrolina,PE,maize,2009,13470,11382
+26005,Petrolina,PE,maize,2010,5500,681
+26005,Petrolina,PE,maize,2011,15500,5352
+26005,Petrolina,PE,maize,2012,12770,-
+26005,Petrolina,PE,maize,2013,8290,-
+26005,Petrolina,PE,maize,2014,8140,172
+26005,Petrolina,PE,maize,2015,17515,5298
+26005,Petrolina,PE,maize,2016,16600,262
+26005,Petrolina,PE,maize,2017,12275,53
+26005,Petrolina,PE,maize,2018,17550,1607
+26005,Petrolina,PE,maize,2019,16000,104
+26005,Petrolina,PE,maize,2020,18000,6032
+26005,Petrolina,PE,maize,2021,16320,1488
+26005,Petrolina,PE,maize,2022,16210,1454
+26005,Petrolina,PE,maize,2023,18970,1005
+26005,Petrolina,PE,maize,2024,21265,1825
+26006,Itaparica,PE,beans,1990,2755,702
+26006,Itaparica,PE,beans,1991,8680,2662
+26006,Itaparica,PE,beans,1992,8720,4949
+26006,Itaparica,PE,beans,1993,3765,2865
+26006,Itaparica,PE,beans,1994,10440,6907
+26006,Itaparica,PE,beans,1995,10080,6823
+26006,Itaparica,PE,beans,1996,13280,5357
+26006,Itaparica,PE,beans,1997,9750,7492
+26006,Itaparica,PE,beans,1998,7130,3235
+26006,Itaparica,PE,beans,1999,5590,2549
+26006,Itaparica,PE,beans,2000,9230,3389
+26006,Itaparica,PE,beans,2001,8095,1392
+26006,Itaparica,PE,beans,2002,7042,1488
+26006,Itaparica,PE,beans,2003,7040,1378
+26006,Itaparica,PE,beans,2004,6870,2391
+26006,Itaparica,PE,beans,2005,6420,2961
+26006,Itaparica,PE,beans,2006,6540,3596
+26006,Itaparica,PE,beans,2007,6745,1568
+26006,Itaparica,PE,beans,2008,8135,4665
+26006,Itaparica,PE,beans,2009,8135,3094
+26006,Itaparica,PE,beans,2010,7360,1574
+26006,Itaparica,PE,beans,2011,9535,1851
+26006,Itaparica,PE,beans,2012,7320,1683
+26006,Itaparica,PE,beans,2013,1982,183
+26006,Itaparica,PE,beans,2014,6770,660
+26006,Itaparica,PE,beans,2015,6710,335
+26006,Itaparica,PE,beans,2016,7230,233
+26006,Itaparica,PE,beans,2017,4080,712
+26006,Itaparica,PE,beans,2018,5498,391
+26006,Itaparica,PE,beans,2019,4901,205
+26006,Itaparica,PE,beans,2020,5492,513
+26006,Itaparica,PE,beans,2021,5121,695
+26006,Itaparica,PE,beans,2022,5207,571
+26006,Itaparica,PE,beans,2023,5788,344
+26006,Itaparica,PE,beans,2024,5050,561
+26006,Itaparica,PE,cassava,1990,2530,22590
+26006,Itaparica,PE,cassava,1991,2130,19160
+26006,Itaparica,PE,cassava,1992,2450,21960
+26006,Itaparica,PE,cassava,1993,2210,17690
+26006,Itaparica,PE,cassava,1994,1730,15570
+26006,Itaparica,PE,cassava,1995,2830,25470
+26006,Itaparica,PE,cassava,1996,6060,16470
+26006,Itaparica,PE,cassava,1997,7050,32280
+26006,Itaparica,PE,cassava,1998,4440,18990
+26006,Itaparica,PE,cassava,1999,240,1250
+26006,Itaparica,PE,cassava,2000,700,6110
+26006,Itaparica,PE,cassava,2001,610,4590
+26006,Itaparica,PE,cassava,2002,900,3210
+26006,Itaparica,PE,cassava,2003,480,4140
+26006,Itaparica,PE,cassava,2004,310,2740
+26006,Itaparica,PE,cassava,2005,510,2540
+26006,Itaparica,PE,cassava,2006,510,4340
+26006,Itaparica,PE,cassava,2007,340,2680
+26006,Itaparica,PE,cassava,2008,690,4440
+26006,Itaparica,PE,cassava,2009,440,3680
+26006,Itaparica,PE,cassava,2010,565,4850
+26006,Itaparica,PE,cassava,2011,598,5401
+26006,Itaparica,PE,cassava,2012,495,3304
+26006,Itaparica,PE,cassava,2013,337,936
+26006,Itaparica,PE,cassava,2014,133,1093
+26006,Itaparica,PE,cassava,2015,133,1128
+26006,Itaparica,PE,cassava,2016,126,1120
+26006,Itaparica,PE,cassava,2017,75,644
+26006,Itaparica,PE,cassava,2018,266,1626
+26006,Itaparica,PE,cassava,2019,143,1416
+26006,Itaparica,PE,cassava,2020,133,1318
+26006,Itaparica,PE,cassava,2021,167,1637
+26006,Itaparica,PE,cassava,2022,201,1941
+26006,Itaparica,PE,cassava,2023,258,4444
+26006,Itaparica,PE,cassava,2024,339,7170
+26006,Itaparica,PE,maize,1990,1980,113
+26006,Itaparica,PE,maize,1991,4344,218
+26006,Itaparica,PE,maize,1992,9510,1363
+26006,Itaparica,PE,maize,1993,860,54
+26006,Itaparica,PE,maize,1994,6935,1431
+26006,Itaparica,PE,maize,1995,6820,3357
+26006,Itaparica,PE,maize,1996,8870,4156
+26006,Itaparica,PE,maize,1997,6220,3098
+26006,Itaparica,PE,maize,1998,2080,1170
+26006,Itaparica,PE,maize,1999,5050,425
+26006,Itaparica,PE,maize,2000,7850,3544
+26006,Itaparica,PE,maize,2001,5700,496
+26006,Itaparica,PE,maize,2002,4310,387
+26006,Itaparica,PE,maize,2003,4650,322
+26006,Itaparica,PE,maize,2004,5100,1665
+26006,Itaparica,PE,maize,2005,5150,3658
+26006,Itaparica,PE,maize,2006,5250,3534
+26006,Itaparica,PE,maize,2007,5350,857
+26006,Itaparica,PE,maize,2008,6250,2677
+26006,Itaparica,PE,maize,2009,6600,3241
+26006,Itaparica,PE,maize,2010,3450,423
+26006,Itaparica,PE,maize,2011,8560,2066
+26006,Itaparica,PE,maize,2012,5950,-
+26006,Itaparica,PE,maize,2013,2000,-
+26006,Itaparica,PE,maize,2014,5380,375
+26006,Itaparica,PE,maize,2015,5800,217
+26006,Itaparica,PE,maize,2016,5520,96
+26006,Itaparica,PE,maize,2017,2850,207
+26006,Itaparica,PE,maize,2018,4000,189
+26006,Itaparica,PE,maize,2019,3495,94
+26006,Itaparica,PE,maize,2020,5490,453
+26006,Itaparica,PE,maize,2021,5610,935
+26006,Itaparica,PE,maize,2022,5870,905
+26006,Itaparica,PE,maize,2023,5680,274
+26006,Itaparica,PE,maize,2024,4769,752
+26007,Vale do Ipanema,PE,beans,1990,33550,6925
+26007,Vale do Ipanema,PE,beans,1991,40900,12111
+26007,Vale do Ipanema,PE,beans,1992,15618,3767
+26007,Vale do Ipanema,PE,beans,1993,7150,349
+26007,Vale do Ipanema,PE,beans,1994,33000,16587
+26007,Vale do Ipanema,PE,beans,1995,27700,11258
+26007,Vale do Ipanema,PE,beans,1996,32506,12837
+26007,Vale do Ipanema,PE,beans,1997,30887,11526
+26007,Vale do Ipanema,PE,beans,1998,2415,110
+26007,Vale do Ipanema,PE,beans,1999,12565,474
+26007,Vale do Ipanema,PE,beans,2000,21520,7620
+26007,Vale do Ipanema,PE,beans,2001,8002,4744
+26007,Vale do Ipanema,PE,beans,2002,19180,5572
+26007,Vale do Ipanema,PE,beans,2003,20580,1016
+26007,Vale do Ipanema,PE,beans,2004,17750,9729
+26007,Vale do Ipanema,PE,beans,2005,22650,12237
+26007,Vale do Ipanema,PE,beans,2006,29950,16638
+26007,Vale do Ipanema,PE,beans,2007,31350,18582
+26007,Vale do Ipanema,PE,beans,2008,31800,17724
+26007,Vale do Ipanema,PE,beans,2009,31700,15770
+26007,Vale do Ipanema,PE,beans,2010,19520,10422
+26007,Vale do Ipanema,PE,beans,2011,23400,13840
+26007,Vale do Ipanema,PE,beans,2012,10600,2190
+26007,Vale do Ipanema,PE,beans,2013,8200,4050
+26007,Vale do Ipanema,PE,beans,2014,21100,4824
+26007,Vale do Ipanema,PE,beans,2015,11200,2037
+26007,Vale do Ipanema,PE,beans,2016,20950,197
+26007,Vale do Ipanema,PE,beans,2017,22400,3516
+26007,Vale do Ipanema,PE,beans,2018,9950,4098
+26007,Vale do Ipanema,PE,beans,2019,5022,914
+26007,Vale do Ipanema,PE,beans,2020,10582,2558
+26007,Vale do Ipanema,PE,beans,2021,5743,1296
+26007,Vale do Ipanema,PE,beans,2022,5852,787
+26007,Vale do Ipanema,PE,beans,2023,5828,645
+26007,Vale do Ipanema,PE,beans,2024,5140,558
+26007,Vale do Ipanema,PE,cassava,1990,11200,77600
+26007,Vale do Ipanema,PE,cassava,1991,11200,111200
+26007,Vale do Ipanema,PE,cassava,1992,11390,114490
+26007,Vale do Ipanema,PE,cassava,1993,10440,58140
+26007,Vale do Ipanema,PE,cassava,1994,8480,84800
+26007,Vale do Ipanema,PE,cassava,1995,8100,79700
+26007,Vale do Ipanema,PE,cassava,1996,5720,36274
+26007,Vale do Ipanema,PE,cassava,1997,10690,23145
+26007,Vale do Ipanema,PE,cassava,1998,1350,6880
+26007,Vale do Ipanema,PE,cassava,1999,870,4255
+26007,Vale do Ipanema,PE,cassava,2000,970,7900
+26007,Vale do Ipanema,PE,cassava,2001,1340,11440
+26007,Vale do Ipanema,PE,cassava,2002,1910,11900
+26007,Vale do Ipanema,PE,cassava,2003,1220,11120
+26007,Vale do Ipanema,PE,cassava,2004,1870,20900
+26007,Vale do Ipanema,PE,cassava,2005,1840,20600
+26007,Vale do Ipanema,PE,cassava,2006,4880,57000
+26007,Vale do Ipanema,PE,cassava,2007,4880,57000
+26007,Vale do Ipanema,PE,cassava,2008,10550,58460
+26007,Vale do Ipanema,PE,cassava,2009,5730,67860
+26007,Vale do Ipanema,PE,cassava,2010,5780,68960
+26007,Vale do Ipanema,PE,cassava,2011,4780,56960
+26007,Vale do Ipanema,PE,cassava,2012,10280,95240
+26007,Vale do Ipanema,PE,cassava,2013,4150,49700
+26007,Vale do Ipanema,PE,cassava,2014,2160,9880
+26007,Vale do Ipanema,PE,cassava,2015,2210,10380
+26007,Vale do Ipanema,PE,cassava,2016,2160,9640
+26007,Vale do Ipanema,PE,cassava,2017,2160,17080
+26007,Vale do Ipanema,PE,cassava,2018,394,3971
+26007,Vale do Ipanema,PE,cassava,2019,349,3602
+26007,Vale do Ipanema,PE,cassava,2020,399,4078
+26007,Vale do Ipanema,PE,cassava,2021,499,4648
+26007,Vale do Ipanema,PE,cassava,2022,441,4081
+26007,Vale do Ipanema,PE,cassava,2023,476,4570
+26007,Vale do Ipanema,PE,cassava,2024,465,4926
+26007,Vale do Ipanema,PE,maize,1990,35700,7478
+26007,Vale do Ipanema,PE,maize,1991,45700,16480
+26007,Vale do Ipanema,PE,maize,1992,31400,5368
+26007,Vale do Ipanema,PE,maize,1993,6700,196
+26007,Vale do Ipanema,PE,maize,1994,37700,24936
+26007,Vale do Ipanema,PE,maize,1995,29450,13740
+26007,Vale do Ipanema,PE,maize,1996,27560,13615
+26007,Vale do Ipanema,PE,maize,1997,29745,13706
+26007,Vale do Ipanema,PE,maize,1998,2170,78
+26007,Vale do Ipanema,PE,maize,1999,13200,167
+26007,Vale do Ipanema,PE,maize,2000,20200,10133
+26007,Vale do Ipanema,PE,maize,2001,6790,534
+26007,Vale do Ipanema,PE,maize,2002,18800,3797
+26007,Vale do Ipanema,PE,maize,2003,17600,498
+26007,Vale do Ipanema,PE,maize,2004,15900,5214
+26007,Vale do Ipanema,PE,maize,2005,22500,12500
+26007,Vale do Ipanema,PE,maize,2006,27400,17832
+26007,Vale do Ipanema,PE,maize,2007,29500,17190
+26007,Vale do Ipanema,PE,maize,2008,30700,18420
+26007,Vale do Ipanema,PE,maize,2009,29400,16476
+26007,Vale do Ipanema,PE,maize,2010,15900,9090
+26007,Vale do Ipanema,PE,maize,2011,21500,12900
+26007,Vale do Ipanema,PE,maize,2012,6500,1210
+26007,Vale do Ipanema,PE,maize,2013,4300,2259
+26007,Vale do Ipanema,PE,maize,2014,22500,6756
+26007,Vale do Ipanema,PE,maize,2015,10000,1060
+26007,Vale do Ipanema,PE,maize,2016,23500,78
+26007,Vale do Ipanema,PE,maize,2017,19500,2675
+26007,Vale do Ipanema,PE,maize,2018,4500,3828
+26007,Vale do Ipanema,PE,maize,2019,9300,1333
+26007,Vale do Ipanema,PE,maize,2020,6053,1749
+26007,Vale do Ipanema,PE,maize,2021,5410,691
+26007,Vale do Ipanema,PE,maize,2022,6550,826
+26007,Vale do Ipanema,PE,maize,2023,4023,708
+26007,Vale do Ipanema,PE,maize,2024,3921,508
+26008,Vale do Ipojuca,PE,beans,1990,26125,9230
+26008,Vale do Ipojuca,PE,beans,1991,32280,10974
+26008,Vale do Ipojuca,PE,beans,1992,31534,4011
+26008,Vale do Ipojuca,PE,beans,1993,25380,296
+26008,Vale do Ipojuca,PE,beans,1994,33700,15265
+26008,Vale do Ipojuca,PE,beans,1995,33225,9877
+26008,Vale do Ipojuca,PE,beans,1996,30578,9552
+26008,Vale do Ipojuca,PE,beans,1997,29140,11304
+26008,Vale do Ipojuca,PE,beans,1998,6640,1083
+26008,Vale do Ipojuca,PE,beans,1999,21725,772
+26008,Vale do Ipojuca,PE,beans,2000,19079,5618
+26008,Vale do Ipojuca,PE,beans,2001,19780,3080
+26008,Vale do Ipojuca,PE,beans,2002,14095,5229
+26008,Vale do Ipojuca,PE,beans,2003,13190,1209
+26008,Vale do Ipojuca,PE,beans,2004,17013,6811
+26008,Vale do Ipojuca,PE,beans,2005,16388,6486
+26008,Vale do Ipojuca,PE,beans,2006,16900,7630
+26008,Vale do Ipojuca,PE,beans,2007,19255,10531
+26008,Vale do Ipojuca,PE,beans,2008,21655,13605
+26008,Vale do Ipojuca,PE,beans,2009,20515,9582
+26008,Vale do Ipojuca,PE,beans,2010,18765,5153
+26008,Vale do Ipojuca,PE,beans,2011,22779,10568
+26008,Vale do Ipojuca,PE,beans,2012,18070,420
+26008,Vale do Ipojuca,PE,beans,2013,10301,5358
+26008,Vale do Ipojuca,PE,beans,2014,14010,3996
+26008,Vale do Ipojuca,PE,beans,2015,7670,2933
+26008,Vale do Ipojuca,PE,beans,2016,14650,1402
+26008,Vale do Ipojuca,PE,beans,2017,12700,4066
+26008,Vale do Ipojuca,PE,beans,2018,14740,3947
+26008,Vale do Ipojuca,PE,beans,2019,13436,2735
+26008,Vale do Ipojuca,PE,beans,2020,13263,6809
+26008,Vale do Ipojuca,PE,beans,2021,12745,5531
+26008,Vale do Ipojuca,PE,beans,2022,13911,2492
+26008,Vale do Ipojuca,PE,beans,2023,13663,4255
+26008,Vale do Ipojuca,PE,beans,2024,13467,4987
+26008,Vale do Ipojuca,PE,cassava,1990,14093,150924
+26008,Vale do Ipojuca,PE,cassava,1991,14605,155730
+26008,Vale do Ipojuca,PE,cassava,1992,11280,107800
+26008,Vale do Ipojuca,PE,cassava,1993,14650,113044
+26008,Vale do Ipojuca,PE,cassava,1994,11350,112960
+26008,Vale do Ipojuca,PE,cassava,1995,11760,111660
+26008,Vale do Ipojuca,PE,cassava,1996,12959,91303
+26008,Vale do Ipojuca,PE,cassava,1997,15970,120280
+26008,Vale do Ipojuca,PE,cassava,1998,7290,37510
+26008,Vale do Ipojuca,PE,cassava,1999,3195,15701
+26008,Vale do Ipojuca,PE,cassava,2000,3963,31135
+26008,Vale do Ipojuca,PE,cassava,2001,3550,27140
+26008,Vale do Ipojuca,PE,cassava,2002,3270,31605
+26008,Vale do Ipojuca,PE,cassava,2003,2675,25323
+26008,Vale do Ipojuca,PE,cassava,2004,5481,59518
+26008,Vale do Ipojuca,PE,cassava,2005,5365,57638
+26008,Vale do Ipojuca,PE,cassava,2006,5640,60220
+26008,Vale do Ipojuca,PE,cassava,2007,5895,65250
+26008,Vale do Ipojuca,PE,cassava,2008,10730,64265
+26008,Vale do Ipojuca,PE,cassava,2009,6125,67485
+26008,Vale do Ipojuca,PE,cassava,2010,7385,80194
+26008,Vale do Ipojuca,PE,cassava,2011,10325,116144
+26008,Vale do Ipojuca,PE,cassava,2012,7580,37390
+26008,Vale do Ipojuca,PE,cassava,2013,5870,37205
+26008,Vale do Ipojuca,PE,cassava,2014,5620,57048
+26008,Vale do Ipojuca,PE,cassava,2015,5610,63225
+26008,Vale do Ipojuca,PE,cassava,2016,5455,11598
+26008,Vale do Ipojuca,PE,cassava,2017,3065,26976
+26008,Vale do Ipojuca,PE,cassava,2018,2845,17615
+26008,Vale do Ipojuca,PE,cassava,2019,3162,19214
+26008,Vale do Ipojuca,PE,cassava,2020,3010,29394
+26008,Vale do Ipojuca,PE,cassava,2021,3247,33786
+26008,Vale do Ipojuca,PE,cassava,2022,2765,30913
+26008,Vale do Ipojuca,PE,cassava,2023,3265,42899
+26008,Vale do Ipojuca,PE,cassava,2024,3230,39750
+26008,Vale do Ipojuca,PE,maize,1990,29210,15796
+26008,Vale do Ipojuca,PE,maize,1991,33130,17401
+26008,Vale do Ipojuca,PE,maize,1992,32320,8054
+26008,Vale do Ipojuca,PE,maize,1993,24470,110
+26008,Vale do Ipojuca,PE,maize,1994,33105,24697
+26008,Vale do Ipojuca,PE,maize,1995,32200,12690
+26008,Vale do Ipojuca,PE,maize,1996,28994,13377
+26008,Vale do Ipojuca,PE,maize,1997,29780,15633
+26008,Vale do Ipojuca,PE,maize,1998,5720,745
+26008,Vale do Ipojuca,PE,maize,1999,20120,370
+26008,Vale do Ipojuca,PE,maize,2000,15760,5377
+26008,Vale do Ipojuca,PE,maize,2001,20500,849
+26008,Vale do Ipojuca,PE,maize,2002,14730,5401
+26008,Vale do Ipojuca,PE,maize,2003,12272,745
+26008,Vale do Ipojuca,PE,maize,2004,16150,5478
+26008,Vale do Ipojuca,PE,maize,2005,14910,5038
+26008,Vale do Ipojuca,PE,maize,2006,15830,6116
+26008,Vale do Ipojuca,PE,maize,2007,18550,9180
+26008,Vale do Ipojuca,PE,maize,2008,19000,10310
+26008,Vale do Ipojuca,PE,maize,2009,18600,8505
+26008,Vale do Ipojuca,PE,maize,2010,17610,6528
+26008,Vale do Ipojuca,PE,maize,2011,17008,5998
+26008,Vale do Ipojuca,PE,maize,2012,15908,115
+26008,Vale do Ipojuca,PE,maize,2013,6850,3806
+26008,Vale do Ipojuca,PE,maize,2014,13450,3027
+26008,Vale do Ipojuca,PE,maize,2015,8900,2559
+26008,Vale do Ipojuca,PE,maize,2016,13650,1339
+26008,Vale do Ipojuca,PE,maize,2017,14450,8328
+26008,Vale do Ipojuca,PE,maize,2018,14670,3027
+26008,Vale do Ipojuca,PE,maize,2019,5590,1102
+26008,Vale do Ipojuca,PE,maize,2020,5300,3040
+26008,Vale do Ipojuca,PE,maize,2021,7500,3590
+26008,Vale do Ipojuca,PE,maize,2022,8390,2571
+26008,Vale do Ipojuca,PE,maize,2023,8100,2709
+26008,Vale do Ipojuca,PE,maize,2024,6945,2859
+26009,Alto Capibaribe,PE,beans,1990,14108,2957
+26009,Alto Capibaribe,PE,beans,1991,14420,2711
+26009,Alto Capibaribe,PE,beans,1992,14550,343
+26009,Alto Capibaribe,PE,beans,1993,8930,57
+26009,Alto Capibaribe,PE,beans,1994,11900,6217
+26009,Alto Capibaribe,PE,beans,1995,10580,5176
+26009,Alto Capibaribe,PE,beans,1996,10320,1817
+26009,Alto Capibaribe,PE,beans,1997,7200,3490
+26009,Alto Capibaribe,PE,beans,1998,2130,467
+26009,Alto Capibaribe,PE,beans,1999,1940,174
+26009,Alto Capibaribe,PE,beans,2000,5726,1628
+26009,Alto Capibaribe,PE,beans,2001,5291,156
+26009,Alto Capibaribe,PE,beans,2002,4061,1046
+26009,Alto Capibaribe,PE,beans,2003,2150,314
+26009,Alto Capibaribe,PE,beans,2004,2680,352
+26009,Alto Capibaribe,PE,beans,2005,2585,480
+26009,Alto Capibaribe,PE,beans,2006,2290,492
+26009,Alto Capibaribe,PE,beans,2007,2730,561
+26009,Alto Capibaribe,PE,beans,2008,4270,2311
+26009,Alto Capibaribe,PE,beans,2009,4270,2305
+26009,Alto Capibaribe,PE,beans,2010,1675,395
+26009,Alto Capibaribe,PE,beans,2011,3910,1425
+26009,Alto Capibaribe,PE,beans,2012,2967,765
+26009,Alto Capibaribe,PE,beans,2013,1320,302
+26009,Alto Capibaribe,PE,beans,2014,1685,505
+26009,Alto Capibaribe,PE,beans,2015,1385,175
+26009,Alto Capibaribe,PE,beans,2016,3840,60
+26009,Alto Capibaribe,PE,beans,2017,3300,1232
+26009,Alto Capibaribe,PE,beans,2018,5120,448
+26009,Alto Capibaribe,PE,beans,2019,4070,97
+26009,Alto Capibaribe,PE,beans,2020,5210,1823
+26009,Alto Capibaribe,PE,beans,2021,5170,164
+26009,Alto Capibaribe,PE,beans,2022,5170,356
+26009,Alto Capibaribe,PE,beans,2023,5170,646
+26009,Alto Capibaribe,PE,beans,2024,5500,825
+26009,Alto Capibaribe,PE,cassava,1990,3620,20525
+26009,Alto Capibaribe,PE,cassava,1991,3845,25815
+26009,Alto Capibaribe,PE,cassava,1992,3420,18140
+26009,Alto Capibaribe,PE,cassava,1993,4330,11108
+26009,Alto Capibaribe,PE,cassava,1994,1860,14400
+26009,Alto Capibaribe,PE,cassava,1995,1170,7640
+26009,Alto Capibaribe,PE,cassava,1996,2448,12814
+26009,Alto Capibaribe,PE,cassava,1997,1240,8010
+26009,Alto Capibaribe,PE,cassava,1998,1020,3440
+26009,Alto Capibaribe,PE,cassava,1999,658,3366
+26009,Alto Capibaribe,PE,cassava,2000,476,2148
+26009,Alto Capibaribe,PE,cassava,2001,285,1705
+26009,Alto Capibaribe,PE,cassava,2002,291,1240
+26009,Alto Capibaribe,PE,cassava,2003,120,725
+26009,Alto Capibaribe,PE,cassava,2004,125,800
+26009,Alto Capibaribe,PE,cassava,2005,115,784
+26009,Alto Capibaribe,PE,cassava,2006,148,1039
+26009,Alto Capibaribe,PE,cassava,2007,161,1122
+26009,Alto Capibaribe,PE,cassava,2008,331,1080
+26009,Alto Capibaribe,PE,cassava,2009,296,2550
+26009,Alto Capibaribe,PE,cassava,2010,396,3405
+26009,Alto Capibaribe,PE,cassava,2011,370,3295
+26009,Alto Capibaribe,PE,cassava,2012,182,1576
+26009,Alto Capibaribe,PE,cassava,2013,102,900
+26009,Alto Capibaribe,PE,cassava,2014,110,858
+26009,Alto Capibaribe,PE,cassava,2015,140,284
+26009,Alto Capibaribe,PE,cassava,2016,125,917
+26009,Alto Capibaribe,PE,cassava,2017,45,270
+26009,Alto Capibaribe,PE,cassava,2018,65,370
+26009,Alto Capibaribe,PE,cassava,2019,145,549
+26009,Alto Capibaribe,PE,cassava,2020,145,863
+26009,Alto Capibaribe,PE,cassava,2021,145,614
+26009,Alto Capibaribe,PE,cassava,2022,145,690
+26009,Alto Capibaribe,PE,cassava,2023,155,945
+26009,Alto Capibaribe,PE,cassava,2024,165,1114
+26009,Alto Capibaribe,PE,maize,1990,12520,7058
+26009,Alto Capibaribe,PE,maize,1991,13550,4732
+26009,Alto Capibaribe,PE,maize,1992,14550,330
+26009,Alto Capibaribe,PE,maize,1993,9740,59
+26009,Alto Capibaribe,PE,maize,1994,12930,10096
+26009,Alto Capibaribe,PE,maize,1995,10820,7505
+26009,Alto Capibaribe,PE,maize,1996,10705,3322
+26009,Alto Capibaribe,PE,maize,1997,7500,4837
+26009,Alto Capibaribe,PE,maize,1998,2150,601
+26009,Alto Capibaribe,PE,maize,1999,1870,234
+26009,Alto Capibaribe,PE,maize,2000,5830,2335
+26009,Alto Capibaribe,PE,maize,2001,1780,42
+26009,Alto Capibaribe,PE,maize,2002,4940,682
+26009,Alto Capibaribe,PE,maize,2003,2780,111
+26009,Alto Capibaribe,PE,maize,2004,3200,760
+26009,Alto Capibaribe,PE,maize,2005,2760,1004
+26009,Alto Capibaribe,PE,maize,2006,2490,941
+26009,Alto Capibaribe,PE,maize,2007,3200,825
+26009,Alto Capibaribe,PE,maize,2008,3100,1578
+26009,Alto Capibaribe,PE,maize,2009,5850,4342
+26009,Alto Capibaribe,PE,maize,2010,3450,1521
+26009,Alto Capibaribe,PE,maize,2011,6210,3835
+26009,Alto Capibaribe,PE,maize,2012,7570,1887
+26009,Alto Capibaribe,PE,maize,2013,3270,1988
+26009,Alto Capibaribe,PE,maize,2014,3300,1041
+26009,Alto Capibaribe,PE,maize,2015,3000,268
+26009,Alto Capibaribe,PE,maize,2016,5050,61
+26009,Alto Capibaribe,PE,maize,2017,3580,1946
+26009,Alto Capibaribe,PE,maize,2018,6100,903
+26009,Alto Capibaribe,PE,maize,2019,6400,238
+26009,Alto Capibaribe,PE,maize,2020,7250,6183
+26009,Alto Capibaribe,PE,maize,2021,7550,695
+26009,Alto Capibaribe,PE,maize,2022,7550,914
+26009,Alto Capibaribe,PE,maize,2023,7850,2453
+26009,Alto Capibaribe,PE,maize,2024,7850,2716
+26010,Médio Capibaribe,PE,beans,1990,12175,3885
+26010,Médio Capibaribe,PE,beans,1991,18600,4789
+26010,Médio Capibaribe,PE,beans,1992,17490,822
+26010,Médio Capibaribe,PE,beans,1993,12475,208
+26010,Médio Capibaribe,PE,beans,1994,23275,7266
+26010,Médio Capibaribe,PE,beans,1995,19660,9125
+26010,Médio Capibaribe,PE,beans,1996,18780,8873
+26010,Médio Capibaribe,PE,beans,1997,16615,6888
+26010,Médio Capibaribe,PE,beans,1998,7400,337
+26010,Médio Capibaribe,PE,beans,1999,3955,792
+26010,Médio Capibaribe,PE,beans,2000,8780,3912
+26010,Médio Capibaribe,PE,beans,2001,7987,754
+26010,Médio Capibaribe,PE,beans,2002,7150,764
+26010,Médio Capibaribe,PE,beans,2003,6557,788
+26010,Médio Capibaribe,PE,beans,2004,3688,760
+26010,Médio Capibaribe,PE,beans,2005,3190,1108
+26010,Médio Capibaribe,PE,beans,2006,3460,1186
+26010,Médio Capibaribe,PE,beans,2007,3770,1943
+26010,Médio Capibaribe,PE,beans,2008,3750,2477
+26010,Médio Capibaribe,PE,beans,2009,4250,2777
+26010,Médio Capibaribe,PE,beans,2010,2815,1254
+26010,Médio Capibaribe,PE,beans,2011,8760,4180
+26010,Médio Capibaribe,PE,beans,2012,8725,3451
+26010,Médio Capibaribe,PE,beans,2013,2700,1035
+26010,Médio Capibaribe,PE,beans,2014,3130,1009
+26010,Médio Capibaribe,PE,beans,2015,3130,522
+26010,Médio Capibaribe,PE,beans,2016,5730,1438
+26010,Médio Capibaribe,PE,beans,2017,3730,846
+26010,Médio Capibaribe,PE,beans,2018,3256,911
+26010,Médio Capibaribe,PE,beans,2019,2935,111
+26010,Médio Capibaribe,PE,beans,2020,3745,1469
+26010,Médio Capibaribe,PE,beans,2021,3849,706
+26010,Médio Capibaribe,PE,beans,2022,3850,681
+26010,Médio Capibaribe,PE,beans,2023,3980,790
+26010,Médio Capibaribe,PE,beans,2024,3980,886
+26010,Médio Capibaribe,PE,cassava,1990,5950,57020
+26010,Médio Capibaribe,PE,cassava,1991,6880,76360
+26010,Médio Capibaribe,PE,cassava,1992,4620,45160
+26010,Médio Capibaribe,PE,cassava,1993,5470,25710
+26010,Médio Capibaribe,PE,cassava,1994,3705,38460
+26010,Médio Capibaribe,PE,cassava,1995,5000,41470
+26010,Médio Capibaribe,PE,cassava,1996,2694,12300
+26010,Médio Capibaribe,PE,cassava,1997,925,7030
+26010,Médio Capibaribe,PE,cassava,1998,1215,5550
+26010,Médio Capibaribe,PE,cassava,1999,915,5490
+26010,Médio Capibaribe,PE,cassava,2000,877,8712
+26010,Médio Capibaribe,PE,cassava,2001,903,6231
+26010,Médio Capibaribe,PE,cassava,2002,1584,8550
+26010,Médio Capibaribe,PE,cassava,2003,849,8420
+26010,Médio Capibaribe,PE,cassava,2004,758,4886
+26010,Médio Capibaribe,PE,cassava,2005,843,7813
+26010,Médio Capibaribe,PE,cassava,2006,848,7853
+26010,Médio Capibaribe,PE,cassava,2007,778,7829
+26010,Médio Capibaribe,PE,cassava,2008,1603,7079
+26010,Médio Capibaribe,PE,cassava,2009,783,7129
+26010,Médio Capibaribe,PE,cassava,2010,885,8935
+26010,Médio Capibaribe,PE,cassava,2011,910,9195
+26010,Médio Capibaribe,PE,cassava,2012,835,5320
+26010,Médio Capibaribe,PE,cassava,2013,365,3450
+26010,Médio Capibaribe,PE,cassava,2014,194,1802
+26010,Médio Capibaribe,PE,cassava,2015,819,5653
+26010,Médio Capibaribe,PE,cassava,2016,414,3833
+26010,Médio Capibaribe,PE,cassava,2017,414,4289
+26010,Médio Capibaribe,PE,cassava,2018,307,2696
+26010,Médio Capibaribe,PE,cassava,2019,607,2506
+26010,Médio Capibaribe,PE,cassava,2020,620,4964
+26010,Médio Capibaribe,PE,cassava,2021,636,4367
+26010,Médio Capibaribe,PE,cassava,2022,636,4262
+26010,Médio Capibaribe,PE,cassava,2023,561,3615
+26010,Médio Capibaribe,PE,cassava,2024,1351,13388
+26010,Médio Capibaribe,PE,maize,1990,16136,12818
+26010,Médio Capibaribe,PE,maize,1991,21150,17436
+26010,Médio Capibaribe,PE,maize,1992,18380,1795
+26010,Médio Capibaribe,PE,maize,1993,11990,261
+26010,Médio Capibaribe,PE,maize,1994,23855,19861
+26010,Médio Capibaribe,PE,maize,1995,21410,17758
+26010,Médio Capibaribe,PE,maize,1996,20550,16339
+26010,Médio Capibaribe,PE,maize,1997,19360,18300
+26010,Médio Capibaribe,PE,maize,1998,8680,573
+26010,Médio Capibaribe,PE,maize,1999,4310,1084
+26010,Médio Capibaribe,PE,maize,2000,13030,8196
+26010,Médio Capibaribe,PE,maize,2001,4730,3707
+26010,Médio Capibaribe,PE,maize,2002,11460,2584
+26010,Médio Capibaribe,PE,maize,2003,11462,5221
+26010,Médio Capibaribe,PE,maize,2004,9115,4682
+26010,Médio Capibaribe,PE,maize,2005,8590,6494
+26010,Médio Capibaribe,PE,maize,2006,10585,8211
+26010,Médio Capibaribe,PE,maize,2007,10405,7319
+26010,Médio Capibaribe,PE,maize,2008,10705,11439
+26010,Médio Capibaribe,PE,maize,2009,11405,13359
+26010,Médio Capibaribe,PE,maize,2010,8800,6335
+26010,Médio Capibaribe,PE,maize,2011,14140,11072
+26010,Médio Capibaribe,PE,maize,2012,13890,4605
+26010,Médio Capibaribe,PE,maize,2013,7560,5871
+26010,Médio Capibaribe,PE,maize,2014,11820,6957
+26010,Médio Capibaribe,PE,maize,2015,11820,2430
+26010,Médio Capibaribe,PE,maize,2016,11120,4099
+26010,Médio Capibaribe,PE,maize,2017,9820,8210
+26010,Médio Capibaribe,PE,maize,2018,8010,5852
+26010,Médio Capibaribe,PE,maize,2019,5315,150
+26010,Médio Capibaribe,PE,maize,2020,7050,9366
+26010,Médio Capibaribe,PE,maize,2021,6770,3778
+26010,Médio Capibaribe,PE,maize,2022,6770,4392
+26010,Médio Capibaribe,PE,maize,2023,6974,4511
+26010,Médio Capibaribe,PE,maize,2024,7050,4617
+26011,Garanhuns,PE,beans,1990,47161,21711
+26011,Garanhuns,PE,beans,1991,56320,16134
+26011,Garanhuns,PE,beans,1992,40530,6358
+26011,Garanhuns,PE,beans,1993,44330,4499
+26011,Garanhuns,PE,beans,1994,56020,25126
+26011,Garanhuns,PE,beans,1995,62195,29721
+26011,Garanhuns,PE,beans,1996,62135,26273
+26011,Garanhuns,PE,beans,1997,59595,26400
+26011,Garanhuns,PE,beans,1998,35700,11336
+26011,Garanhuns,PE,beans,1999,53610,9692
+26011,Garanhuns,PE,beans,2000,56364,27238
+26011,Garanhuns,PE,beans,2001,53400,21472
+26011,Garanhuns,PE,beans,2002,70100,27817
+26011,Garanhuns,PE,beans,2003,63690,14341
+26011,Garanhuns,PE,beans,2004,69680,41846
+26011,Garanhuns,PE,beans,2005,69075,30663
+26011,Garanhuns,PE,beans,2006,67860,41199
+26011,Garanhuns,PE,beans,2007,67320,40485
+26011,Garanhuns,PE,beans,2008,67898,38180
+26011,Garanhuns,PE,beans,2009,70850,42919
+26011,Garanhuns,PE,beans,2010,56018,22133
+26011,Garanhuns,PE,beans,2011,64037,38675
+26011,Garanhuns,PE,beans,2012,54795,4796
+26011,Garanhuns,PE,beans,2013,42275,28305
+26011,Garanhuns,PE,beans,2014,56040,23677
+26011,Garanhuns,PE,beans,2015,39400,22452
+26011,Garanhuns,PE,beans,2016,56450,14427
+26011,Garanhuns,PE,beans,2017,58270,25569
+26011,Garanhuns,PE,beans,2018,42332,14390
+26011,Garanhuns,PE,beans,2019,44427,28990
+26011,Garanhuns,PE,beans,2020,44195,25827
+26011,Garanhuns,PE,beans,2021,48790,50778
+26011,Garanhuns,PE,beans,2022,47752,18752
+26011,Garanhuns,PE,beans,2023,47385,35786
+26011,Garanhuns,PE,beans,2024,46287,31561
+26011,Garanhuns,PE,cassava,1990,27200,260875
+26011,Garanhuns,PE,cassava,1991,23450,237730
+26011,Garanhuns,PE,cassava,1992,22550,227680
+26011,Garanhuns,PE,cassava,1993,22940,161740
+26011,Garanhuns,PE,cassava,1994,17035,160245
+26011,Garanhuns,PE,cassava,1995,23685,228715
+26011,Garanhuns,PE,cassava,1996,24840,185258
+26011,Garanhuns,PE,cassava,1997,41590,201320
+26011,Garanhuns,PE,cassava,1998,17630,115400
+26011,Garanhuns,PE,cassava,1999,14272,91475
+26011,Garanhuns,PE,cassava,2000,15760,135533
+26011,Garanhuns,PE,cassava,2001,15710,140845
+26011,Garanhuns,PE,cassava,2002,14870,174035
+26011,Garanhuns,PE,cassava,2003,14290,168780
+26011,Garanhuns,PE,cassava,2004,15390,182160
+26011,Garanhuns,PE,cassava,2005,16605,193100
+26011,Garanhuns,PE,cassava,2006,16020,183530
+26011,Garanhuns,PE,cassava,2007,14620,160320
+26011,Garanhuns,PE,cassava,2008,32970,167830
+26011,Garanhuns,PE,cassava,2009,13600,159070
+26011,Garanhuns,PE,cassava,2010,15720,183830
+26011,Garanhuns,PE,cassava,2011,14860,176170
+26011,Garanhuns,PE,cassava,2012,18573,137125
+26011,Garanhuns,PE,cassava,2013,12290,121168
+26011,Garanhuns,PE,cassava,2014,11950,114380
+26011,Garanhuns,PE,cassava,2015,12400,121236
+26011,Garanhuns,PE,cassava,2016,11630,20005
+26011,Garanhuns,PE,cassava,2017,6435,69300
+26011,Garanhuns,PE,cassava,2018,10940,102475
+26011,Garanhuns,PE,cassava,2019,6965,79520
+26011,Garanhuns,PE,cassava,2020,11575,137050
+26011,Garanhuns,PE,cassava,2021,12204,140249
+26011,Garanhuns,PE,cassava,2022,7554,77343
+26011,Garanhuns,PE,cassava,2023,11878,173212
+26011,Garanhuns,PE,cassava,2024,11930,182344
+26011,Garanhuns,PE,maize,1990,32110,13981
+26011,Garanhuns,PE,maize,1991,30580,10733
+26011,Garanhuns,PE,maize,1992,24183,3128
+26011,Garanhuns,PE,maize,1993,32150,894
+26011,Garanhuns,PE,maize,1994,39000,14935
+26011,Garanhuns,PE,maize,1995,38680,14898
+26011,Garanhuns,PE,maize,1996,37962,16868
+26011,Garanhuns,PE,maize,1997,36045,16391
+26011,Garanhuns,PE,maize,1998,20300,6311
+26011,Garanhuns,PE,maize,1999,29070,4625
+26011,Garanhuns,PE,maize,2000,31540,13091
+26011,Garanhuns,PE,maize,2001,31990,2482
+26011,Garanhuns,PE,maize,2002,31480,6355
+26011,Garanhuns,PE,maize,2003,28360,1166
+26011,Garanhuns,PE,maize,2004,27760,7764
+26011,Garanhuns,PE,maize,2005,27440,6644
+26011,Garanhuns,PE,maize,2006,25740,10644
+26011,Garanhuns,PE,maize,2007,24960,10134
+26011,Garanhuns,PE,maize,2008,26310,12249
+26011,Garanhuns,PE,maize,2009,25130,13193
+26011,Garanhuns,PE,maize,2010,18434,7588
+26011,Garanhuns,PE,maize,2011,18040,9819
+26011,Garanhuns,PE,maize,2012,18870,1176
+26011,Garanhuns,PE,maize,2013,12260,7115
+26011,Garanhuns,PE,maize,2014,16410,4948
+26011,Garanhuns,PE,maize,2015,13360,8611
+26011,Garanhuns,PE,maize,2016,15920,1828
+26011,Garanhuns,PE,maize,2017,17775,9452
+26011,Garanhuns,PE,maize,2018,11760,1622
+26011,Garanhuns,PE,maize,2019,6010,2782
+26011,Garanhuns,PE,maize,2020,2753,3609
+26011,Garanhuns,PE,maize,2021,6470,18073
+26011,Garanhuns,PE,maize,2022,7080,13060
+26011,Garanhuns,PE,maize,2023,8925,26686
+26011,Garanhuns,PE,maize,2024,8245,18274
+26012,Brejo Pernambucano,PE,beans,1990,6888,2825
+26012,Brejo Pernambucano,PE,beans,1991,8460,3985
+26012,Brejo Pernambucano,PE,beans,1992,9041,1046
+26012,Brejo Pernambucano,PE,beans,1993,4995,681
+26012,Brejo Pernambucano,PE,beans,1994,7565,3810
+26012,Brejo Pernambucano,PE,beans,1995,7820,3556
+26012,Brejo Pernambucano,PE,beans,1996,12987,3921
+26012,Brejo Pernambucano,PE,beans,1997,7916,3463
+26012,Brejo Pernambucano,PE,beans,1998,1320,249
+26012,Brejo Pernambucano,PE,beans,1999,8160,1054
+26012,Brejo Pernambucano,PE,beans,2000,5875,671
+26012,Brejo Pernambucano,PE,beans,2001,7000,324
+26012,Brejo Pernambucano,PE,beans,2002,6850,1792
+26012,Brejo Pernambucano,PE,beans,2003,4552,144
+26012,Brejo Pernambucano,PE,beans,2004,4340,2181
+26012,Brejo Pernambucano,PE,beans,2005,4490,2133
+26012,Brejo Pernambucano,PE,beans,2006,5330,2429
+26012,Brejo Pernambucano,PE,beans,2007,4180,605
+26012,Brejo Pernambucano,PE,beans,2008,5630,1565
+26012,Brejo Pernambucano,PE,beans,2009,5710,1323
+26012,Brejo Pernambucano,PE,beans,2010,3955,1686
+26012,Brejo Pernambucano,PE,beans,2011,4460,989
+26012,Brejo Pernambucano,PE,beans,2012,3660,103
+26012,Brejo Pernambucano,PE,beans,2013,2310,217
+26012,Brejo Pernambucano,PE,beans,2014,2725,697
+26012,Brejo Pernambucano,PE,beans,2015,2705,820
+26012,Brejo Pernambucano,PE,beans,2016,3015,354
+26012,Brejo Pernambucano,PE,beans,2017,3350,807
+26012,Brejo Pernambucano,PE,beans,2018,4710,966
+26012,Brejo Pernambucano,PE,beans,2019,3075,676
+26012,Brejo Pernambucano,PE,beans,2020,2951,1123
+26012,Brejo Pernambucano,PE,beans,2021,2950,1050
+26012,Brejo Pernambucano,PE,beans,2022,2523,700
+26012,Brejo Pernambucano,PE,beans,2023,2645,839
+26012,Brejo Pernambucano,PE,beans,2024,2025,768
+26012,Brejo Pernambucano,PE,cassava,1990,5130,61812
+26012,Brejo Pernambucano,PE,cassava,1991,5250,61150
+26012,Brejo Pernambucano,PE,cassava,1992,5270,63610
+26012,Brejo Pernambucano,PE,cassava,1993,5640,53790
+26012,Brejo Pernambucano,PE,cassava,1994,4840,55580
+26012,Brejo Pernambucano,PE,cassava,1995,4820,54440
+26012,Brejo Pernambucano,PE,cassava,1996,8714,48926
+26012,Brejo Pernambucano,PE,cassava,1997,5990,42850
+26012,Brejo Pernambucano,PE,cassava,1998,940,7012
+26012,Brejo Pernambucano,PE,cassava,1999,1360,7955
+26012,Brejo Pernambucano,PE,cassava,2000,2500,14775
+26012,Brejo Pernambucano,PE,cassava,2001,1895,18235
+26012,Brejo Pernambucano,PE,cassava,2002,2245,12665
+26012,Brejo Pernambucano,PE,cassava,2003,1005,8780
+26012,Brejo Pernambucano,PE,cassava,2004,1345,10959
+26012,Brejo Pernambucano,PE,cassava,2005,1445,12275
+26012,Brejo Pernambucano,PE,cassava,2006,1440,13455
+26012,Brejo Pernambucano,PE,cassava,2007,1455,12000
+26012,Brejo Pernambucano,PE,cassava,2008,2840,14180
+26012,Brejo Pernambucano,PE,cassava,2009,1775,15060
+26012,Brejo Pernambucano,PE,cassava,2010,975,9500
+26012,Brejo Pernambucano,PE,cassava,2011,955,9260
+26012,Brejo Pernambucano,PE,cassava,2012,1025,9770
+26012,Brejo Pernambucano,PE,cassava,2013,379,1847
+26012,Brejo Pernambucano,PE,cassava,2014,770,5422
+26012,Brejo Pernambucano,PE,cassava,2015,660,5297
+26012,Brejo Pernambucano,PE,cassava,2016,620,4390
+26012,Brejo Pernambucano,PE,cassava,2017,733,3430
+26012,Brejo Pernambucano,PE,cassava,2018,1108,9329
+26012,Brejo Pernambucano,PE,cassava,2019,1708,16758
+26012,Brejo Pernambucano,PE,cassava,2020,1498,15027
+26012,Brejo Pernambucano,PE,cassava,2021,980,11905
+26012,Brejo Pernambucano,PE,cassava,2022,1050,12435
+26012,Brejo Pernambucano,PE,cassava,2023,1217,12729
+26012,Brejo Pernambucano,PE,cassava,2024,1152,13134
+26012,Brejo Pernambucano,PE,maize,1990,6785,2826
+26012,Brejo Pernambucano,PE,maize,1991,8065,4289
+26012,Brejo Pernambucano,PE,maize,1992,8510,2053
+26012,Brejo Pernambucano,PE,maize,1993,5440,410
+26012,Brejo Pernambucano,PE,maize,1994,7020,4917
+26012,Brejo Pernambucano,PE,maize,1995,6890,2626
+26012,Brejo Pernambucano,PE,maize,1996,11767,4414
+26012,Brejo Pernambucano,PE,maize,1997,6644,3456
+26012,Brejo Pernambucano,PE,maize,1998,1550,423
+26012,Brejo Pernambucano,PE,maize,1999,6890,1020
+26012,Brejo Pernambucano,PE,maize,2000,6015,905
+26012,Brejo Pernambucano,PE,maize,2001,6690,289
+26012,Brejo Pernambucano,PE,maize,2002,4048,565
+26012,Brejo Pernambucano,PE,maize,2003,2630,36
+26012,Brejo Pernambucano,PE,maize,2004,2865,1143
+26012,Brejo Pernambucano,PE,maize,2005,2930,1213
+26012,Brejo Pernambucano,PE,maize,2006,3880,1374
+26012,Brejo Pernambucano,PE,maize,2007,4480,1281
+26012,Brejo Pernambucano,PE,maize,2008,4870,1794
+26012,Brejo Pernambucano,PE,maize,2009,5030,1892
+26012,Brejo Pernambucano,PE,maize,2010,3730,1644
+26012,Brejo Pernambucano,PE,maize,2011,3880,964
+26012,Brejo Pernambucano,PE,maize,2012,3680,63
+26012,Brejo Pernambucano,PE,maize,2013,1700,190
+26012,Brejo Pernambucano,PE,maize,2014,2100,840
+26012,Brejo Pernambucano,PE,maize,2015,2000,805
+26012,Brejo Pernambucano,PE,maize,2016,2000,98
+26012,Brejo Pernambucano,PE,maize,2017,2100,683
+26012,Brejo Pernambucano,PE,maize,2018,4185,1513
+26012,Brejo Pernambucano,PE,maize,2019,2410,825
+26012,Brejo Pernambucano,PE,maize,2020,2491,1372
+26012,Brejo Pernambucano,PE,maize,2021,2760,2810
+26012,Brejo Pernambucano,PE,maize,2022,2825,3062
+26012,Brejo Pernambucano,PE,maize,2023,2562,2792
+26012,Brejo Pernambucano,PE,maize,2024,2505,1976
+26013,Mata Setentrional Pernambucana,PE,beans,1990,3340,1180
+26013,Mata Setentrional Pernambucana,PE,beans,1991,3139,1307
+26013,Mata Setentrional Pernambucana,PE,beans,1992,4101,1022
+26013,Mata Setentrional Pernambucana,PE,beans,1993,3699,452
+26013,Mata Setentrional Pernambucana,PE,beans,1994,5030,1568
+26013,Mata Setentrional Pernambucana,PE,beans,1995,5320,1827
+26013,Mata Setentrional Pernambucana,PE,beans,1996,3425,1286
+26013,Mata Setentrional Pernambucana,PE,beans,1997,5540,2059
+26013,Mata Setentrional Pernambucana,PE,beans,1998,692,192
+26013,Mata Setentrional Pernambucana,PE,beans,1999,1367,413
+26013,Mata Setentrional Pernambucana,PE,beans,2000,2222,817
+26013,Mata Setentrional Pernambucana,PE,beans,2001,1669,451
+26013,Mata Setentrional Pernambucana,PE,beans,2002,1712,563
+26013,Mata Setentrional Pernambucana,PE,beans,2003,1777,649
+26013,Mata Setentrional Pernambucana,PE,beans,2004,1490,582
+26013,Mata Setentrional Pernambucana,PE,beans,2005,844,321
+26013,Mata Setentrional Pernambucana,PE,beans,2006,868,337
+26013,Mata Setentrional Pernambucana,PE,beans,2007,880,355
+26013,Mata Setentrional Pernambucana,PE,beans,2008,917,384
+26013,Mata Setentrional Pernambucana,PE,beans,2009,917,384
+26013,Mata Setentrional Pernambucana,PE,beans,2010,748,308
+26013,Mata Setentrional Pernambucana,PE,beans,2011,876,341
+26013,Mata Setentrional Pernambucana,PE,beans,2012,645,115
+26013,Mata Setentrional Pernambucana,PE,beans,2013,789,339
+26013,Mata Setentrional Pernambucana,PE,beans,2014,783,324
+26013,Mata Setentrional Pernambucana,PE,beans,2015,783,329
+26013,Mata Setentrional Pernambucana,PE,beans,2016,783,329
+26013,Mata Setentrional Pernambucana,PE,beans,2017,801,923
+26013,Mata Setentrional Pernambucana,PE,beans,2018,32,13
+26013,Mata Setentrional Pernambucana,PE,beans,2019,21,12
+26013,Mata Setentrional Pernambucana,PE,beans,2020,12,6
+26013,Mata Setentrional Pernambucana,PE,beans,2021,18,8
+26013,Mata Setentrional Pernambucana,PE,beans,2022,18,9
+26013,Mata Setentrional Pernambucana,PE,beans,2023,19,10
+26013,Mata Setentrional Pernambucana,PE,beans,2024,15,12
+26013,Mata Setentrional Pernambucana,PE,cassava,1990,3390,28750
+26013,Mata Setentrional Pernambucana,PE,cassava,1991,2728,27545
+26013,Mata Setentrional Pernambucana,PE,cassava,1992,2715,26677
+26013,Mata Setentrional Pernambucana,PE,cassava,1993,2689,18057
+26013,Mata Setentrional Pernambucana,PE,cassava,1994,2220,23360
+26013,Mata Setentrional Pernambucana,PE,cassava,1995,2468,27520
+26013,Mata Setentrional Pernambucana,PE,cassava,1996,3107,21091
+26013,Mata Setentrional Pernambucana,PE,cassava,1997,3275,22550
+26013,Mata Setentrional Pernambucana,PE,cassava,1998,1905,10670
+26013,Mata Setentrional Pernambucana,PE,cassava,1999,1371,8599
+26013,Mata Setentrional Pernambucana,PE,cassava,2000,1316,12442
+26013,Mata Setentrional Pernambucana,PE,cassava,2001,2461,22828
+26013,Mata Setentrional Pernambucana,PE,cassava,2002,2635,24845
+26013,Mata Setentrional Pernambucana,PE,cassava,2003,1639,16430
+26013,Mata Setentrional Pernambucana,PE,cassava,2004,1787,17317
+26013,Mata Setentrional Pernambucana,PE,cassava,2005,920,8273
+26013,Mata Setentrional Pernambucana,PE,cassava,2006,1009,9355
+26013,Mata Setentrional Pernambucana,PE,cassava,2007,855,8157
+26013,Mata Setentrional Pernambucana,PE,cassava,2008,1053,8184
+26013,Mata Setentrional Pernambucana,PE,cassava,2009,858,8184
+26013,Mata Setentrional Pernambucana,PE,cassava,2010,823,8324
+26013,Mata Setentrional Pernambucana,PE,cassava,2011,763,7409
+26013,Mata Setentrional Pernambucana,PE,cassava,2012,536,4307
+26013,Mata Setentrional Pernambucana,PE,cassava,2013,455,3571
+26013,Mata Setentrional Pernambucana,PE,cassava,2014,455,3651
+26013,Mata Setentrional Pernambucana,PE,cassava,2015,540,4331
+26013,Mata Setentrional Pernambucana,PE,cassava,2016,455,3651
+26013,Mata Setentrional Pernambucana,PE,cassava,2017,705,5651
+26013,Mata Setentrional Pernambucana,PE,cassava,2018,831,7685
+26013,Mata Setentrional Pernambucana,PE,cassava,2019,1739,14577
+26013,Mata Setentrional Pernambucana,PE,cassava,2020,990,9181
+26013,Mata Setentrional Pernambucana,PE,cassava,2021,1103,9824
+26013,Mata Setentrional Pernambucana,PE,cassava,2022,1141,10330
+26013,Mata Setentrional Pernambucana,PE,cassava,2023,1205,11008
+26013,Mata Setentrional Pernambucana,PE,cassava,2024,1283,12098
+26013,Mata Setentrional Pernambucana,PE,maize,1990,1110,452
+26013,Mata Setentrional Pernambucana,PE,maize,1991,1406,639
+26013,Mata Setentrional Pernambucana,PE,maize,1992,1930,486
+26013,Mata Setentrional Pernambucana,PE,maize,1993,1750,263
+26013,Mata Setentrional Pernambucana,PE,maize,1994,2760,950
+26013,Mata Setentrional Pernambucana,PE,maize,1995,2990,1169
+26013,Mata Setentrional Pernambucana,PE,maize,1996,2670,1051
+26013,Mata Setentrional Pernambucana,PE,maize,1997,3157,1286
+26013,Mata Setentrional Pernambucana,PE,maize,1998,417,228
+26013,Mata Setentrional Pernambucana,PE,maize,1999,995,328
+26013,Mata Setentrional Pernambucana,PE,maize,2000,1585,631
+26013,Mata Setentrional Pernambucana,PE,maize,2001,1150,302
+26013,Mata Setentrional Pernambucana,PE,maize,2002,1170,347
+26013,Mata Setentrional Pernambucana,PE,maize,2003,1394,484
+26013,Mata Setentrional Pernambucana,PE,maize,2004,1170,455
+26013,Mata Setentrional Pernambucana,PE,maize,2005,676,254
+26013,Mata Setentrional Pernambucana,PE,maize,2006,725,273
+26013,Mata Setentrional Pernambucana,PE,maize,2007,794,319
+26013,Mata Setentrional Pernambucana,PE,maize,2008,822,356
+26013,Mata Setentrional Pernambucana,PE,maize,2009,822,356
+26013,Mata Setentrional Pernambucana,PE,maize,2010,802,341
+26013,Mata Setentrional Pernambucana,PE,maize,2011,942,412
+26013,Mata Setentrional Pernambucana,PE,maize,2012,718,152
+26013,Mata Setentrional Pernambucana,PE,maize,2013,777,936
+26013,Mata Setentrional Pernambucana,PE,maize,2014,802,642
+26013,Mata Setentrional Pernambucana,PE,maize,2015,802,372
+26013,Mata Setentrional Pernambucana,PE,maize,2016,802,642
+26013,Mata Setentrional Pernambucana,PE,maize,2017,760,569
+26013,Mata Setentrional Pernambucana,PE,maize,2018,-,-
+26013,Mata Setentrional Pernambucana,PE,maize,2019,30,11
+26013,Mata Setentrional Pernambucana,PE,maize,2020,34,13
+26013,Mata Setentrional Pernambucana,PE,maize,2021,60,16
+26013,Mata Setentrional Pernambucana,PE,maize,2022,60,23
+26013,Mata Setentrional Pernambucana,PE,maize,2023,60,23
+26013,Mata Setentrional Pernambucana,PE,maize,2024,20,15
+26014,Vitória de Santo Antão,PE,beans,1990,305,110
+26014,Vitória de Santo Antão,PE,beans,1991,855,322
+26014,Vitória de Santo Antão,PE,beans,1992,875,273
+26014,Vitória de Santo Antão,PE,beans,1993,755,132
+26014,Vitória de Santo Antão,PE,beans,1994,1044,409
+26014,Vitória de Santo Antão,PE,beans,1995,1530,574
+26014,Vitória de Santo Antão,PE,beans,1996,1457,669
+26014,Vitória de Santo Antão,PE,beans,1997,1457,613
+26014,Vitória de Santo Antão,PE,beans,1998,1330,561
+26014,Vitória de Santo Antão,PE,beans,1999,265,78
+26014,Vitória de Santo Antão,PE,beans,2000,120,8
+26014,Vitória de Santo Antão,PE,beans,2001,-,-
+26014,Vitória de Santo Antão,PE,beans,2002,248,135
+26014,Vitória de Santo Antão,PE,beans,2003,36,12
+26014,Vitória de Santo Antão,PE,beans,2004,25,12
+26014,Vitória de Santo Antão,PE,beans,2005,60,35
+26014,Vitória de Santo Antão,PE,beans,2006,60,35
+26014,Vitória de Santo Antão,PE,beans,2007,60,35
+26014,Vitória de Santo Antão,PE,beans,2008,240,37
+26014,Vitória de Santo Antão,PE,beans,2009,560,293
+26014,Vitória de Santo Antão,PE,beans,2010,560,147
+26014,Vitória de Santo Antão,PE,beans,2011,510,123
+26014,Vitória de Santo Antão,PE,beans,2012,730,143
+26014,Vitória de Santo Antão,PE,beans,2013,-,-
+26014,Vitória de Santo Antão,PE,beans,2014,-,-
+26014,Vitória de Santo Antão,PE,beans,2015,-,-
+26014,Vitória de Santo Antão,PE,beans,2016,-,-
+26014,Vitória de Santo Antão,PE,beans,2017,200,80
+26014,Vitória de Santo Antão,PE,beans,2018,380,150
+26014,Vitória de Santo Antão,PE,beans,2019,300,134
+26014,Vitória de Santo Antão,PE,beans,2020,230,90
+26014,Vitória de Santo Antão,PE,beans,2021,295,123
+26014,Vitória de Santo Antão,PE,beans,2022,310,145
+26014,Vitória de Santo Antão,PE,beans,2023,85,32
+26014,Vitória de Santo Antão,PE,beans,2024,185,81
+26014,Vitória de Santo Antão,PE,cassava,1990,14100,142200
+26014,Vitória de Santo Antão,PE,cassava,1991,13800,139200
+26014,Vitória de Santo Antão,PE,cassava,1992,13800,139200
+26014,Vitória de Santo Antão,PE,cassava,1993,11200,109200
+26014,Vitória de Santo Antão,PE,cassava,1994,6370,74340
+26014,Vitória de Santo Antão,PE,cassava,1995,7360,82900
+26014,Vitória de Santo Antão,PE,cassava,1996,10325,65293
+26014,Vitória de Santo Antão,PE,cassava,1997,10642,60325
+26014,Vitória de Santo Antão,PE,cassava,1998,3820,30360
+26014,Vitória de Santo Antão,PE,cassava,1999,4570,31252
+26014,Vitória de Santo Antão,PE,cassava,2000,2050,7300
+26014,Vitória de Santo Antão,PE,cassava,2001,2080,20600
+26014,Vitória de Santo Antão,PE,cassava,2002,1840,18330
+26014,Vitória de Santo Antão,PE,cassava,2003,1785,17657
+26014,Vitória de Santo Antão,PE,cassava,2004,1276,11984
+26014,Vitória de Santo Antão,PE,cassava,2005,1220,11100
+26014,Vitória de Santo Antão,PE,cassava,2006,760,7120
+26014,Vitória de Santo Antão,PE,cassava,2007,760,7240
+26014,Vitória de Santo Antão,PE,cassava,2008,490,5080
+26014,Vitória de Santo Antão,PE,cassava,2009,920,9260
+26014,Vitória de Santo Antão,PE,cassava,2010,1920,20460
+26014,Vitória de Santo Antão,PE,cassava,2011,1920,20060
+26014,Vitória de Santo Antão,PE,cassava,2012,1100,9440
+26014,Vitória de Santo Antão,PE,cassava,2013,710,3640
+26014,Vitória de Santo Antão,PE,cassava,2014,135,1078
+26014,Vitória de Santo Antão,PE,cassava,2015,665,5578
+26014,Vitória de Santo Antão,PE,cassava,2016,265,2243
+26014,Vitória de Santo Antão,PE,cassava,2017,375,3298
+26014,Vitória de Santo Antão,PE,cassava,2018,672,7830
+26014,Vitória de Santo Antão,PE,cassava,2019,664,6432
+26014,Vitória de Santo Antão,PE,cassava,2020,715,7550
+26014,Vitória de Santo Antão,PE,cassava,2021,840,9440
+26014,Vitória de Santo Antão,PE,cassava,2022,810,9154
+26014,Vitória de Santo Antão,PE,cassava,2023,820,8880
+26014,Vitória de Santo Antão,PE,cassava,2024,865,10532
+26014,Vitória de Santo Antão,PE,maize,1990,380,191
+26014,Vitória de Santo Antão,PE,maize,1991,870,428
+26014,Vitória de Santo Antão,PE,maize,1992,870,357
+26014,Vitória de Santo Antão,PE,maize,1993,825,117
+26014,Vitória de Santo Antão,PE,maize,1994,1316,642
+26014,Vitória de Santo Antão,PE,maize,1995,1850,850
+26014,Vitória de Santo Antão,PE,maize,1996,1880,953
+26014,Vitória de Santo Antão,PE,maize,1997,4910,4901
+26014,Vitória de Santo Antão,PE,maize,1998,1700,835
+26014,Vitória de Santo Antão,PE,maize,1999,365,179
+26014,Vitória de Santo Antão,PE,maize,2000,175,81
+26014,Vitória de Santo Antão,PE,maize,2001,-,-
+26014,Vitória de Santo Antão,PE,maize,2002,10,4
+26014,Vitória de Santo Antão,PE,maize,2003,28,9
+26014,Vitória de Santo Antão,PE,maize,2004,25,10
+26014,Vitória de Santo Antão,PE,maize,2005,30,15
+26014,Vitória de Santo Antão,PE,maize,2006,30,15
+26014,Vitória de Santo Antão,PE,maize,2007,45,23
+26014,Vitória de Santo Antão,PE,maize,2008,45,26
+26014,Vitória de Santo Antão,PE,maize,2009,50,25
+26014,Vitória de Santo Antão,PE,maize,2010,50,25
+26014,Vitória de Santo Antão,PE,maize,2011,50,25
+26014,Vitória de Santo Antão,PE,maize,2012,700,175
+26014,Vitória de Santo Antão,PE,maize,2013,-,-
+26014,Vitória de Santo Antão,PE,maize,2014,-,-
+26014,Vitória de Santo Antão,PE,maize,2015,-,-
+26014,Vitória de Santo Antão,PE,maize,2016,-,-
+26014,Vitória de Santo Antão,PE,maize,2017,105,63
+26014,Vitória de Santo Antão,PE,maize,2018,150,115
+26014,Vitória de Santo Antão,PE,maize,2019,90,50
+26014,Vitória de Santo Antão,PE,maize,2020,50,30
+26014,Vitória de Santo Antão,PE,maize,2021,115,63
+26014,Vitória de Santo Antão,PE,maize,2022,130,80
+26014,Vitória de Santo Antão,PE,maize,2023,70,43
+26014,Vitória de Santo Antão,PE,maize,2024,1045,749
+26015,Mata Meridional Pernambucana,PE,beans,1990,550,120
+26015,Mata Meridional Pernambucana,PE,beans,1991,570,163
+26015,Mata Meridional Pernambucana,PE,beans,1992,520,39
+26015,Mata Meridional Pernambucana,PE,beans,1993,480,76
+26015,Mata Meridional Pernambucana,PE,beans,1994,500,187
+26015,Mata Meridional Pernambucana,PE,beans,1995,2475,813
+26015,Mata Meridional Pernambucana,PE,beans,1996,700,245
+26015,Mata Meridional Pernambucana,PE,beans,1997,555,199
+26015,Mata Meridional Pernambucana,PE,beans,1998,355,141
+26015,Mata Meridional Pernambucana,PE,beans,1999,3735,879
+26015,Mata Meridional Pernambucana,PE,beans,2000,2410,511
+26015,Mata Meridional Pernambucana,PE,beans,2001,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2002,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2003,215,141
+26015,Mata Meridional Pernambucana,PE,beans,2004,253,157
+26015,Mata Meridional Pernambucana,PE,beans,2005,229,148
+26015,Mata Meridional Pernambucana,PE,beans,2006,214,149
+26015,Mata Meridional Pernambucana,PE,beans,2007,185,129
+26015,Mata Meridional Pernambucana,PE,beans,2008,792,487
+26015,Mata Meridional Pernambucana,PE,beans,2009,777,477
+26015,Mata Meridional Pernambucana,PE,beans,2010,957,364
+26015,Mata Meridional Pernambucana,PE,beans,2011,1192,565
+26015,Mata Meridional Pernambucana,PE,beans,2012,140,36
+26015,Mata Meridional Pernambucana,PE,beans,2013,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2014,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2015,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2016,18,6
+26015,Mata Meridional Pernambucana,PE,beans,2017,10,4
+26015,Mata Meridional Pernambucana,PE,beans,2018,110,44
+26015,Mata Meridional Pernambucana,PE,beans,2019,140,62
+26015,Mata Meridional Pernambucana,PE,beans,2020,30,14
+26015,Mata Meridional Pernambucana,PE,beans,2021,36,17
+26015,Mata Meridional Pernambucana,PE,beans,2022,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2023,-,-
+26015,Mata Meridional Pernambucana,PE,beans,2024,-,-
+26015,Mata Meridional Pernambucana,PE,cassava,1990,4538,50413
+26015,Mata Meridional Pernambucana,PE,cassava,1991,4795,50536
+26015,Mata Meridional Pernambucana,PE,cassava,1992,4195,46814
+26015,Mata Meridional Pernambucana,PE,cassava,1993,4335,44400
+26015,Mata Meridional Pernambucana,PE,cassava,1994,3495,38381
+26015,Mata Meridional Pernambucana,PE,cassava,1995,3218,35772
+26015,Mata Meridional Pernambucana,PE,cassava,1996,4327,24144
+26015,Mata Meridional Pernambucana,PE,cassava,1997,5350,38152
+26015,Mata Meridional Pernambucana,PE,cassava,1998,4738,32107
+26015,Mata Meridional Pernambucana,PE,cassava,1999,2187,20256
+26015,Mata Meridional Pernambucana,PE,cassava,2000,2926,26182
+26015,Mata Meridional Pernambucana,PE,cassava,2001,3739,38340
+26015,Mata Meridional Pernambucana,PE,cassava,2002,4314,49191
+26015,Mata Meridional Pernambucana,PE,cassava,2003,2568,35777
+26015,Mata Meridional Pernambucana,PE,cassava,2004,3553,50621
+26015,Mata Meridional Pernambucana,PE,cassava,2005,5063,78160
+26015,Mata Meridional Pernambucana,PE,cassava,2006,4335,65294
+26015,Mata Meridional Pernambucana,PE,cassava,2007,4073,53510
+26015,Mata Meridional Pernambucana,PE,cassava,2008,6066,64808
+26015,Mata Meridional Pernambucana,PE,cassava,2009,5413,75743
+26015,Mata Meridional Pernambucana,PE,cassava,2010,5533,76863
+26015,Mata Meridional Pernambucana,PE,cassava,2011,1557,18485
+26015,Mata Meridional Pernambucana,PE,cassava,2012,1253,6610
+26015,Mata Meridional Pernambucana,PE,cassava,2013,1828,5943
+26015,Mata Meridional Pernambucana,PE,cassava,2014,1493,8911
+26015,Mata Meridional Pernambucana,PE,cassava,2015,1561,11497
+26015,Mata Meridional Pernambucana,PE,cassava,2016,1434,6906
+26015,Mata Meridional Pernambucana,PE,cassava,2017,1442,8975
+26015,Mata Meridional Pernambucana,PE,cassava,2018,2660,18510
+26015,Mata Meridional Pernambucana,PE,cassava,2019,2515,24195
+26015,Mata Meridional Pernambucana,PE,cassava,2020,3187,25475
+26015,Mata Meridional Pernambucana,PE,cassava,2021,2616,32377
+26015,Mata Meridional Pernambucana,PE,cassava,2022,2543,26734
+26015,Mata Meridional Pernambucana,PE,cassava,2023,2514,27798
+26015,Mata Meridional Pernambucana,PE,cassava,2024,2565,28965
+26015,Mata Meridional Pernambucana,PE,maize,1990,580,132
+26015,Mata Meridional Pernambucana,PE,maize,1991,530,276
+26015,Mata Meridional Pernambucana,PE,maize,1992,475,98
+26015,Mata Meridional Pernambucana,PE,maize,1993,425,136
+26015,Mata Meridional Pernambucana,PE,maize,1994,430,178
+26015,Mata Meridional Pernambucana,PE,maize,1995,415,167
+26015,Mata Meridional Pernambucana,PE,maize,1996,665,305
+26015,Mata Meridional Pernambucana,PE,maize,1997,775,263
+26015,Mata Meridional Pernambucana,PE,maize,1998,480,234
+26015,Mata Meridional Pernambucana,PE,maize,1999,2620,432
+26015,Mata Meridional Pernambucana,PE,maize,2000,2023,413
+26015,Mata Meridional Pernambucana,PE,maize,2001,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2002,325,195
+26015,Mata Meridional Pernambucana,PE,maize,2003,200,120
+26015,Mata Meridional Pernambucana,PE,maize,2004,53,17
+26015,Mata Meridional Pernambucana,PE,maize,2005,83,64
+26015,Mata Meridional Pernambucana,PE,maize,2006,118,98
+26015,Mata Meridional Pernambucana,PE,maize,2007,148,119
+26015,Mata Meridional Pernambucana,PE,maize,2008,565,351
+26015,Mata Meridional Pernambucana,PE,maize,2009,1580,982
+26015,Mata Meridional Pernambucana,PE,maize,2010,1770,549
+26015,Mata Meridional Pernambucana,PE,maize,2011,3130,919
+26015,Mata Meridional Pernambucana,PE,maize,2012,615,50
+26015,Mata Meridional Pernambucana,PE,maize,2013,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2014,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2015,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2016,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2017,3,1
+26015,Mata Meridional Pernambucana,PE,maize,2018,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2019,-,-
+26015,Mata Meridional Pernambucana,PE,maize,2020,20,36
+26015,Mata Meridional Pernambucana,PE,maize,2021,20,36
+26015,Mata Meridional Pernambucana,PE,maize,2022,60,108
+26015,Mata Meridional Pernambucana,PE,maize,2023,70,126
+26015,Mata Meridional Pernambucana,PE,maize,2024,-,-
+26016,Itamaracá,PE,beans,1990,210,88
+26016,Itamaracá,PE,beans,1991,170,73
+26016,Itamaracá,PE,beans,1992,200,96
+26016,Itamaracá,PE,beans,1993,200,96
+26016,Itamaracá,PE,beans,1994,200,90
+26016,Itamaracá,PE,beans,1995,200,96
+26016,Itamaracá,PE,beans,1996,200,96
+26016,Itamaracá,PE,beans,1997,290,140
+26016,Itamaracá,PE,beans,1998,290,140
+26016,Itamaracá,PE,beans,1999,50,20
+26016,Itamaracá,PE,beans,2000,-,-
+26016,Itamaracá,PE,beans,2001,-,-
+26016,Itamaracá,PE,beans,2002,-,-
+26016,Itamaracá,PE,beans,2003,-,-
+26016,Itamaracá,PE,beans,2004,-,-
+26016,Itamaracá,PE,beans,2005,-,-
+26016,Itamaracá,PE,beans,2006,300,300
+26016,Itamaracá,PE,beans,2007,732,706
+26016,Itamaracá,PE,beans,2008,336,285
+26016,Itamaracá,PE,beans,2009,276,204
+26016,Itamaracá,PE,beans,2010,126,36
+26016,Itamaracá,PE,beans,2011,136,28
+26016,Itamaracá,PE,beans,2012,10,1
+26016,Itamaracá,PE,beans,2013,-,-
+26016,Itamaracá,PE,beans,2014,15,8
+26016,Itamaracá,PE,beans,2015,-,-
+26016,Itamaracá,PE,beans,2016,-,-
+26016,Itamaracá,PE,beans,2017,-,-
+26016,Itamaracá,PE,beans,2018,-,-
+26016,Itamaracá,PE,beans,2019,-,-
+26016,Itamaracá,PE,beans,2020,9,6
+26016,Itamaracá,PE,beans,2021,8,5
+26016,Itamaracá,PE,beans,2022,-,-
+26016,Itamaracá,PE,beans,2023,-,-
+26016,Itamaracá,PE,beans,2024,-,-
+26016,Itamaracá,PE,cassava,1990,2015,20150
+26016,Itamaracá,PE,cassava,1991,1915,19150
+26016,Itamaracá,PE,cassava,1992,1915,19150
+26016,Itamaracá,PE,cassava,1993,2540,25400
+26016,Itamaracá,PE,cassava,1994,2230,26300
+26016,Itamaracá,PE,cassava,1995,2130,21300
+26016,Itamaracá,PE,cassava,1996,1140,6400
+26016,Itamaracá,PE,cassava,1997,4200,21500
+26016,Itamaracá,PE,cassava,1998,4200,21500
+26016,Itamaracá,PE,cassava,1999,3385,33850
+26016,Itamaracá,PE,cassava,2000,355,3550
+26016,Itamaracá,PE,cassava,2001,-,-
+26016,Itamaracá,PE,cassava,2002,510,2080
+26016,Itamaracá,PE,cassava,2003,430,5320
+26016,Itamaracá,PE,cassava,2004,1680,21110
+26016,Itamaracá,PE,cassava,2005,1680,21110
+26016,Itamaracá,PE,cassava,2006,1720,21590
+26016,Itamaracá,PE,cassava,2007,1902,19740
+26016,Itamaracá,PE,cassava,2008,2002,18840
+26016,Itamaracá,PE,cassava,2009,708,4880
+26016,Itamaracá,PE,cassava,2010,468,3480
+26016,Itamaracá,PE,cassava,2011,365,3910
+26016,Itamaracá,PE,cassava,2012,307,820
+26016,Itamaracá,PE,cassava,2013,262,1198
+26016,Itamaracá,PE,cassava,2014,252,2860
+26016,Itamaracá,PE,cassava,2015,112,1000
+26016,Itamaracá,PE,cassava,2016,140,1285
+26016,Itamaracá,PE,cassava,2017,212,1875
+26016,Itamaracá,PE,cassava,2018,203,2416
+26016,Itamaracá,PE,cassava,2019,277,3238
+26016,Itamaracá,PE,cassava,2020,282,2946
+26016,Itamaracá,PE,cassava,2021,279,2709
+26016,Itamaracá,PE,cassava,2022,287,2944
+26016,Itamaracá,PE,cassava,2023,278,2899
+26016,Itamaracá,PE,cassava,2024,278,2899
+26016,Itamaracá,PE,maize,1990,90,42
+26016,Itamaracá,PE,maize,1991,110,48
+26016,Itamaracá,PE,maize,1992,-,-
+26016,Itamaracá,PE,maize,1993,-,-
+26016,Itamaracá,PE,maize,1994,-,-
+26016,Itamaracá,PE,maize,1995,-,-
+26016,Itamaracá,PE,maize,1996,-,-
+26016,Itamaracá,PE,maize,1997,-,-
+26016,Itamaracá,PE,maize,1998,-,-
+26016,Itamaracá,PE,maize,1999,-,-
+26016,Itamaracá,PE,maize,2000,-,-
+26016,Itamaracá,PE,maize,2001,-,-
+26016,Itamaracá,PE,maize,2002,-,-
+26016,Itamaracá,PE,maize,2003,-,-
+26016,Itamaracá,PE,maize,2004,-,-
+26016,Itamaracá,PE,maize,2005,-,-
+26016,Itamaracá,PE,maize,2006,40,48
+26016,Itamaracá,PE,maize,2007,950,1140
+26016,Itamaracá,PE,maize,2008,120,138
+26016,Itamaracá,PE,maize,2009,250,211
+26016,Itamaracá,PE,maize,2010,240,105
+26016,Itamaracá,PE,maize,2011,210,105
+26016,Itamaracá,PE,maize,2012,-,-
+26016,Itamaracá,PE,maize,2013,-,-
+26016,Itamaracá,PE,maize,2014,15,5
+26016,Itamaracá,PE,maize,2015,-,-
+26016,Itamaracá,PE,maize,2016,-,-
+26016,Itamaracá,PE,maize,2017,-,-
+26016,Itamaracá,PE,maize,2018,-,-
+26016,Itamaracá,PE,maize,2019,-,-
+26016,Itamaracá,PE,maize,2020,30,130
+26016,Itamaracá,PE,maize,2021,-,-
+26016,Itamaracá,PE,maize,2022,-,-
+26016,Itamaracá,PE,maize,2023,-,-
+26016,Itamaracá,PE,maize,2024,-,-
+26017,Recife,PE,beans,1990,256,89
+26017,Recife,PE,beans,1991,269,130
+26017,Recife,PE,beans,1992,225,84
+26017,Recife,PE,beans,1993,356,106
+26017,Recife,PE,beans,1994,674,170
+26017,Recife,PE,beans,1995,820,346
+26017,Recife,PE,beans,1996,820,346
+26017,Recife,PE,beans,1997,793,365
+26017,Recife,PE,beans,1998,745,348
+26017,Recife,PE,beans,1999,111,28
+26017,Recife,PE,beans,2000,78,34
+26017,Recife,PE,beans,2001,10,5
+26017,Recife,PE,beans,2002,-,-
+26017,Recife,PE,beans,2003,-,-
+26017,Recife,PE,beans,2004,-,-
+26017,Recife,PE,beans,2005,-,-
+26017,Recife,PE,beans,2006,160,160
+26017,Recife,PE,beans,2007,632,632
+26017,Recife,PE,beans,2008,415,400
+26017,Recife,PE,beans,2009,415,400
+26017,Recife,PE,beans,2010,30,15
+26017,Recife,PE,beans,2011,230,35
+26017,Recife,PE,beans,2012,200,12
+26017,Recife,PE,beans,2013,-,-
+26017,Recife,PE,beans,2014,-,-
+26017,Recife,PE,beans,2015,-,-
+26017,Recife,PE,beans,2016,-,-
+26017,Recife,PE,beans,2017,-,-
+26017,Recife,PE,beans,2018,43,7
+26017,Recife,PE,beans,2019,-,-
+26017,Recife,PE,beans,2020,5,6
+26017,Recife,PE,beans,2021,-,-
+26017,Recife,PE,beans,2022,-,-
+26017,Recife,PE,beans,2023,-,-
+26017,Recife,PE,beans,2024,-,-
+26017,Recife,PE,cassava,1990,1770,16280
+26017,Recife,PE,cassava,1991,1940,18730
+26017,Recife,PE,cassava,1992,1600,16410
+26017,Recife,PE,cassava,1993,2030,16190
+26017,Recife,PE,cassava,1994,1620,16742
+26017,Recife,PE,cassava,1995,1705,16460
+26017,Recife,PE,cassava,1996,2705,24260
+26017,Recife,PE,cassava,1997,3250,18263
+26017,Recife,PE,cassava,1998,3250,18263
+26017,Recife,PE,cassava,1999,2586,19665
+26017,Recife,PE,cassava,2000,1400,12205
+26017,Recife,PE,cassava,2001,385,3530
+26017,Recife,PE,cassava,2002,1000,7040
+26017,Recife,PE,cassava,2003,885,7230
+26017,Recife,PE,cassava,2004,1700,20880
+26017,Recife,PE,cassava,2005,1720,20880
+26017,Recife,PE,cassava,2006,1685,18890
+26017,Recife,PE,cassava,2007,2450,24370
+26017,Recife,PE,cassava,2008,2505,18140
+26017,Recife,PE,cassava,2009,1050,6780
+26017,Recife,PE,cassava,2010,1285,9368
+26017,Recife,PE,cassava,2011,1100,10404
+26017,Recife,PE,cassava,2012,360,2450
+26017,Recife,PE,cassava,2013,325,3900
+26017,Recife,PE,cassava,2014,320,3200
+26017,Recife,PE,cassava,2015,320,3200
+26017,Recife,PE,cassava,2016,300,2400
+26017,Recife,PE,cassava,2017,380,3800
+26017,Recife,PE,cassava,2018,845,9640
+26017,Recife,PE,cassava,2019,950,11400
+26017,Recife,PE,cassava,2020,1100,12560
+26017,Recife,PE,cassava,2021,1125,11783
+26017,Recife,PE,cassava,2022,1105,11510
+26017,Recife,PE,cassava,2023,960,10033
+26017,Recife,PE,cassava,2024,901,8824
+26017,Recife,PE,maize,1990,314,174
+26017,Recife,PE,maize,1991,369,261
+26017,Recife,PE,maize,1992,-,-
+26017,Recife,PE,maize,1993,-,-
+26017,Recife,PE,maize,1994,210,105
+26017,Recife,PE,maize,1995,660,300
+26017,Recife,PE,maize,1996,450,196
+26017,Recife,PE,maize,1997,445,213
+26017,Recife,PE,maize,1998,445,213
+26017,Recife,PE,maize,1999,39,8
+26017,Recife,PE,maize,2000,73,41
+26017,Recife,PE,maize,2001,-,-
+26017,Recife,PE,maize,2002,-,-
+26017,Recife,PE,maize,2003,-,-
+26017,Recife,PE,maize,2004,-,-
+26017,Recife,PE,maize,2005,-,-
+26017,Recife,PE,maize,2006,-,-
+26017,Recife,PE,maize,2007,-,-
+26017,Recife,PE,maize,2008,20,24
+26017,Recife,PE,maize,2009,400,138
+26017,Recife,PE,maize,2010,400,124
+26017,Recife,PE,maize,2011,400,124
+26017,Recife,PE,maize,2012,-,-
+26017,Recife,PE,maize,2013,-,-
+26017,Recife,PE,maize,2014,-,-
+26017,Recife,PE,maize,2015,-,-
+26017,Recife,PE,maize,2016,-,-
+26017,Recife,PE,maize,2017,-,-
+26017,Recife,PE,maize,2018,-,-
+26017,Recife,PE,maize,2019,-,-
+26017,Recife,PE,maize,2020,-,-
+26017,Recife,PE,maize,2021,-,-
+26017,Recife,PE,maize,2022,-,-
+26017,Recife,PE,maize,2023,-,-
+26017,Recife,PE,maize,2024,-,-
+26018,Suape,PE,beans,1990,60,28
+26018,Suape,PE,beans,1991,85,50
+26018,Suape,PE,beans,1992,85,45
+26018,Suape,PE,beans,1993,88,29
+26018,Suape,PE,beans,1994,101,37
+26018,Suape,PE,beans,1995,110,53
+26018,Suape,PE,beans,1996,110,53
+26018,Suape,PE,beans,1997,110,66
+26018,Suape,PE,beans,1998,110,66
+26018,Suape,PE,beans,1999,30,5
+26018,Suape,PE,beans,2000,36,14
+26018,Suape,PE,beans,2001,-,-
+26018,Suape,PE,beans,2002,-,-
+26018,Suape,PE,beans,2003,-,-
+26018,Suape,PE,beans,2004,-,-
+26018,Suape,PE,beans,2005,-,-
+26018,Suape,PE,beans,2006,-,-
+26018,Suape,PE,beans,2007,-,-
+26018,Suape,PE,beans,2008,-,-
+26018,Suape,PE,beans,2009,-,-
+26018,Suape,PE,beans,2010,-,-
+26018,Suape,PE,beans,2011,-,-
+26018,Suape,PE,beans,2012,-,-
+26018,Suape,PE,beans,2013,-,-
+26018,Suape,PE,beans,2014,-,-
+26018,Suape,PE,beans,2015,-,-
+26018,Suape,PE,beans,2016,-,-
+26018,Suape,PE,beans,2017,-,-
+26018,Suape,PE,beans,2018,-,-
+26018,Suape,PE,beans,2019,-,-
+26018,Suape,PE,beans,2020,-,-
+26018,Suape,PE,beans,2021,-,-
+26018,Suape,PE,beans,2022,-,-
+26018,Suape,PE,beans,2023,-,-
+26018,Suape,PE,beans,2024,-,-
+26018,Suape,PE,cassava,1990,190,1712
+26018,Suape,PE,cassava,1991,430,3808
+26018,Suape,PE,cassava,1992,310,3052
+26018,Suape,PE,cassava,1993,370,5232
+26018,Suape,PE,cassava,1994,368,5196
+26018,Suape,PE,cassava,1995,380,4152
+26018,Suape,PE,cassava,1996,484,4782
+26018,Suape,PE,cassava,1997,350,4040
+26018,Suape,PE,cassava,1998,350,4040
+26018,Suape,PE,cassava,1999,480,2600
+26018,Suape,PE,cassava,2000,550,3600
+26018,Suape,PE,cassava,2001,510,5400
+26018,Suape,PE,cassava,2002,450,5400
+26018,Suape,PE,cassava,2003,570,6840
+26018,Suape,PE,cassava,2004,570,6840
+26018,Suape,PE,cassava,2005,570,6840
+26018,Suape,PE,cassava,2006,350,1220
+26018,Suape,PE,cassava,2007,350,1220
+26018,Suape,PE,cassava,2008,350,1220
+26018,Suape,PE,cassava,2009,350,1220
+26018,Suape,PE,cassava,2010,350,1220
+26018,Suape,PE,cassava,2011,150,1400
+26018,Suape,PE,cassava,2012,-,-
+26018,Suape,PE,cassava,2013,-,-
+26018,Suape,PE,cassava,2014,-,-
+26018,Suape,PE,cassava,2015,-,-
+26018,Suape,PE,cassava,2016,-,-
+26018,Suape,PE,cassava,2017,-,-
+26018,Suape,PE,cassava,2018,600,8100
+26018,Suape,PE,cassava,2019,600,7200
+26018,Suape,PE,cassava,2020,570,6040
+26018,Suape,PE,cassava,2021,600,6700
+26018,Suape,PE,cassava,2022,700,10050
+26018,Suape,PE,cassava,2023,700,11400
+26018,Suape,PE,cassava,2024,720,9550
+26018,Suape,PE,maize,1990,70,42
+26018,Suape,PE,maize,1991,90,54
+26018,Suape,PE,maize,1992,-,-
+26018,Suape,PE,maize,1993,-,-
+26018,Suape,PE,maize,1994,-,-
+26018,Suape,PE,maize,1995,100,45
+26018,Suape,PE,maize,1996,100,45
+26018,Suape,PE,maize,1997,90,46
+26018,Suape,PE,maize,1998,90,46
+26018,Suape,PE,maize,1999,25,4
+26018,Suape,PE,maize,2000,-,-
+26018,Suape,PE,maize,2001,-,-
+26018,Suape,PE,maize,2002,-,-
+26018,Suape,PE,maize,2003,-,-
+26018,Suape,PE,maize,2004,-,-
+26018,Suape,PE,maize,2005,-,-
+26018,Suape,PE,maize,2006,-,-
+26018,Suape,PE,maize,2007,-,-
+26018,Suape,PE,maize,2008,-,-
+26018,Suape,PE,maize,2009,-,-
+26018,Suape,PE,maize,2010,-,-
+26018,Suape,PE,maize,2011,-,-
+26018,Suape,PE,maize,2012,-,-
+26018,Suape,PE,maize,2013,-,-
+26018,Suape,PE,maize,2014,-,-
+26018,Suape,PE,maize,2015,-,-
+26018,Suape,PE,maize,2016,-,-
+26018,Suape,PE,maize,2017,-,-
+26018,Suape,PE,maize,2018,-,-
+26018,Suape,PE,maize,2019,-,-
+26018,Suape,PE,maize,2020,-,-
+26018,Suape,PE,maize,2021,-,-
+26018,Suape,PE,maize,2022,-,-
+26018,Suape,PE,maize,2023,-,-
+26018,Suape,PE,maize,2024,-,-
+26019,Fernando de Noronha,PE,beans,1990,...,...
+26019,Fernando de Noronha,PE,beans,1991,20,10
+26019,Fernando de Noronha,PE,beans,1992,...,...
+26019,Fernando de Noronha,PE,beans,1993,...,...
+26019,Fernando de Noronha,PE,beans,1994,...,...
+26019,Fernando de Noronha,PE,beans,1995,...,...
+26019,Fernando de Noronha,PE,beans,1996,...,...
+26019,Fernando de Noronha,PE,beans,1997,...,...
+26019,Fernando de Noronha,PE,beans,1998,...,...
+26019,Fernando de Noronha,PE,beans,1999,...,...
+26019,Fernando de Noronha,PE,beans,2000,...,...
+26019,Fernando de Noronha,PE,beans,2001,...,...
+26019,Fernando de Noronha,PE,beans,2002,...,...
+26019,Fernando de Noronha,PE,beans,2003,...,...
+26019,Fernando de Noronha,PE,beans,2004,...,...
+26019,Fernando de Noronha,PE,beans,2005,...,...
+26019,Fernando de Noronha,PE,beans,2006,...,...
+26019,Fernando de Noronha,PE,beans,2007,...,...
+26019,Fernando de Noronha,PE,beans,2008,...,...
+26019,Fernando de Noronha,PE,beans,2009,...,...
+26019,Fernando de Noronha,PE,beans,2010,...,...
+26019,Fernando de Noronha,PE,beans,2011,...,...
+26019,Fernando de Noronha,PE,beans,2012,...,...
+26019,Fernando de Noronha,PE,beans,2013,...,...
+26019,Fernando de Noronha,PE,beans,2014,...,...
+26019,Fernando de Noronha,PE,beans,2015,...,...
+26019,Fernando de Noronha,PE,beans,2016,...,...
+26019,Fernando de Noronha,PE,beans,2017,...,...
+26019,Fernando de Noronha,PE,beans,2018,...,...
+26019,Fernando de Noronha,PE,beans,2019,...,...
+26019,Fernando de Noronha,PE,beans,2020,...,...
+26019,Fernando de Noronha,PE,beans,2021,...,...
+26019,Fernando de Noronha,PE,beans,2022,...,...
+26019,Fernando de Noronha,PE,beans,2023,...,...
+26019,Fernando de Noronha,PE,beans,2024,...,...
+26019,Fernando de Noronha,PE,cassava,1990,...,...
+26019,Fernando de Noronha,PE,cassava,1991,7,150
+26019,Fernando de Noronha,PE,cassava,1992,...,...
+26019,Fernando de Noronha,PE,cassava,1993,...,...
+26019,Fernando de Noronha,PE,cassava,1994,...,...
+26019,Fernando de Noronha,PE,cassava,1995,...,...
+26019,Fernando de Noronha,PE,cassava,1996,...,...
+26019,Fernando de Noronha,PE,cassava,1997,...,...
+26019,Fernando de Noronha,PE,cassava,1998,...,...
+26019,Fernando de Noronha,PE,cassava,1999,...,...
+26019,Fernando de Noronha,PE,cassava,2000,...,...
+26019,Fernando de Noronha,PE,cassava,2001,...,...
+26019,Fernando de Noronha,PE,cassava,2002,...,...
+26019,Fernando de Noronha,PE,cassava,2003,...,...
+26019,Fernando de Noronha,PE,cassava,2004,...,...
+26019,Fernando de Noronha,PE,cassava,2005,...,...
+26019,Fernando de Noronha,PE,cassava,2006,...,...
+26019,Fernando de Noronha,PE,cassava,2007,...,...
+26019,Fernando de Noronha,PE,cassava,2008,...,...
+26019,Fernando de Noronha,PE,cassava,2009,...,...
+26019,Fernando de Noronha,PE,cassava,2010,...,...
+26019,Fernando de Noronha,PE,cassava,2011,...,...
+26019,Fernando de Noronha,PE,cassava,2012,...,...
+26019,Fernando de Noronha,PE,cassava,2013,...,...
+26019,Fernando de Noronha,PE,cassava,2014,...,...
+26019,Fernando de Noronha,PE,cassava,2015,...,...
+26019,Fernando de Noronha,PE,cassava,2016,...,...
+26019,Fernando de Noronha,PE,cassava,2017,...,...
+26019,Fernando de Noronha,PE,cassava,2018,...,...
+26019,Fernando de Noronha,PE,cassava,2019,...,...
+26019,Fernando de Noronha,PE,cassava,2020,...,...
+26019,Fernando de Noronha,PE,cassava,2021,...,...
+26019,Fernando de Noronha,PE,cassava,2022,...,...
+26019,Fernando de Noronha,PE,cassava,2023,...,...
+26019,Fernando de Noronha,PE,cassava,2024,...,...
+26019,Fernando de Noronha,PE,maize,1990,...,...
+26019,Fernando de Noronha,PE,maize,1991,15,15
+26019,Fernando de Noronha,PE,maize,1992,...,...
+26019,Fernando de Noronha,PE,maize,1993,...,...
+26019,Fernando de Noronha,PE,maize,1994,...,...
+26019,Fernando de Noronha,PE,maize,1995,...,...
+26019,Fernando de Noronha,PE,maize,1996,...,...
+26019,Fernando de Noronha,PE,maize,1997,...,...
+26019,Fernando de Noronha,PE,maize,1998,...,...
+26019,Fernando de Noronha,PE,maize,1999,...,...
+26019,Fernando de Noronha,PE,maize,2000,...,...
+26019,Fernando de Noronha,PE,maize,2001,...,...
+26019,Fernando de Noronha,PE,maize,2002,...,...
+26019,Fernando de Noronha,PE,maize,2003,...,...
+26019,Fernando de Noronha,PE,maize,2004,...,...
+26019,Fernando de Noronha,PE,maize,2005,...,...
+26019,Fernando de Noronha,PE,maize,2006,...,...
+26019,Fernando de Noronha,PE,maize,2007,...,...
+26019,Fernando de Noronha,PE,maize,2008,...,...
+26019,Fernando de Noronha,PE,maize,2009,...,...
+26019,Fernando de Noronha,PE,maize,2010,...,...
+26019,Fernando de Noronha,PE,maize,2011,...,...
+26019,Fernando de Noronha,PE,maize,2012,...,...
+26019,Fernando de Noronha,PE,maize,2013,...,...
+26019,Fernando de Noronha,PE,maize,2014,...,...
+26019,Fernando de Noronha,PE,maize,2015,...,...
+26019,Fernando de Noronha,PE,maize,2016,...,...
+26019,Fernando de Noronha,PE,maize,2017,...,...
+26019,Fernando de Noronha,PE,maize,2018,...,...
+26019,Fernando de Noronha,PE,maize,2019,...,...
+26019,Fernando de Noronha,PE,maize,2020,...,...
+26019,Fernando de Noronha,PE,maize,2021,...,...
+26019,Fernando de Noronha,PE,maize,2022,...,...
+26019,Fernando de Noronha,PE,maize,2023,...,...
+26019,Fernando de Noronha,PE,maize,2024,...,...

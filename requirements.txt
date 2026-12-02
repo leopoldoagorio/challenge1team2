@@ -1,0 +1,12 @@
+# analysis (EDA, QUBO, figures)
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+jupyter
+
+# QAOA (same pins as the Dockerfile)
+qiskit==2.6.2
+qiskit-aer==0.18.4

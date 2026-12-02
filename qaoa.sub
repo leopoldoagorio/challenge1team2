@@ -1,0 +1,25 @@
+# HTCondor submit file: QAOA on the medium instance (params.py) in the Docker image built from ./Dockerfile.
+#   1. docker build -t <registry>/<user>/qaoa-run:latest . && docker push <registry>/<user>/qaoa-run:latest
+#   2. set docker_image below, then:  mkdir -p logs && condor_submit qaoa.sub
+# Outputs come back into ./results/ (result.json, circuit.qasm, state.npz, plots/).
+
+universe                = docker
+docker_image            = <registry>/<user>/qaoa-run:latest
+
+executable              = run_qaoa.sh
+transfer_executable     = true
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = run.py, params.py, qaoa_circuit.py, grafics.py, test_circuit.py, hamiltonian_medium_xy.npz
+transfer_output_files   = results
+
+# 26 qubits: statevector 1 GB + energies 0.5 GB + one probability vector (0.5 GB) per evaluation
+request_cpus            = 8
+request_memory          = 8 GB
+request_disk            = 4 GB
+
+output                  = logs/qaoa_$(Cluster).$(Process).out
+error                   = logs/qaoa_$(Cluster).$(Process).err
+log                     = logs/qaoa_$(Cluster).log
+
+queue
